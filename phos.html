@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Phos – Desktop, Mobile, Nextcloud</title>
-<meta name="title-de" content="Phos – Desktop, Mobile, Nextcloud">
-<meta name="title-en" content="Phos – desktop, mobile, Nextcloud">
+<title>Phos φῶς – Desktop, Mobile, Nextcloud</title>
+<meta name="title-de" content="Phos φῶς – Desktop, Mobile, Nextcloud">
+<meta name="title-en" content="Phos φῶς – desktop, mobile, Nextcloud">
 <meta name="description" content="Phos Desktop, Phos Mobile und Phos Nextcloud: freie Bibelstudien-Software mit Synchronisation über die eigene Nextcloud.">
-<meta property="og:title" content="Phos – Desktop, Mobile, Nextcloud">
+<meta property="og:title" content="Phos φῶς – Desktop, Mobile, Nextcloud">
 <meta property="og:description" content="Phos Desktop, Phos Mobile und Phos Nextcloud: freie Bibelstudien-Software mit Synchronisation über die eigene Nextcloud.">
 <meta property="og:image" content="https://germanswordmodules.github.io/assets/img/og-icon.png">
-<meta name="theme-color" content="#e08b1c">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b7a75">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/style.css">
 <script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='de'&&l!=='en')l=/^de\b/i.test(navigator.language||'de')?'de':'en';d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
 <script src="assets/site.js" defer></script>
@@ -22,8 +22,8 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">
-      <span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 16.2c0-1.6-2.7-3-2.7-6.2a5.5 5.5 0 0 1 11 0c0 3.2-2.7 4.6-2.7 6.2z"/><path d="M9.4 18.4h5.2M10 20.6h4M11 22.6h2"/><path d="M12 1.2v2M4.4 4.2l1.4 1.4M19.6 4.2l-1.4 1.4M1.6 10.6h2M20.4 10.6h2"/></svg></span>
-      <span>Phos<small>German Sword Modules</small></span>
+      <span class="logo"><img src="assets/img/phos-icon.png" width="38" height="38" alt=""></span>
+      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span></small></span>
     </a>
     <nav class="nav" id="nav" aria-label="Hauptnavigation">
       <a href="index.html"><span data-l="de">Start</span><span data-l="en">Home</span></a>
@@ -42,8 +42,9 @@
 <section class="hero" style="padding-bottom:24px">
   <div class="wrap" style="grid-template-columns:1fr">
     <div>
-      <div class="eyebrow">Phos · φῶς</div>
-      <h1><span data-l="de">Bibelstudium ohne Grenzen</span><span data-l="en">Bible study without borders</span></h1>
+      <div class="eyebrow"><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span></div>
+      <h1>Phos <span class="greek">φῶς</span></h1>
+      <p class="tagline"><span data-l="de">Desktop, Smartphone und Nextcloud</span><span data-l="en">Desktop, phone and Nextcloud</span></p>
       <p class="lead"><span data-l="de">Phos ist freie Software und läuft auf dem Rechner, auf dem Smartphone und in der eigenen Nextcloud. Alle drei teilen dieselben Module, dieselben Daten und dieselbe Oberfläche in Hell, Dunkel oder Sepia, auf Deutsch oder Englisch.</span><span data-l="en">Phos is free software and runs on your computer, your phone and your own Nextcloud. All three share the same modules, the same data and the same light, dark or sepia look, in German or English.</span></p>
       <div class="btn-row">
         <a class="btn ghost" href="#desktop">Desktop</a>
@@ -136,7 +137,12 @@
       <p class="small muted" style="margin-top:12px"><span data-l="de">Phos Mobile wird ebenfalls über Codeberg veröffentlicht.</span><span data-l="en">Phos Mobile is also published through Codeberg.</span></p>
     </div>
     <div>
-      <div class="placeholder"><div><b>Phos Mobile</b><br><span data-l="de">Screenshots folgen</span><span data-l="en">Screenshots coming soon</span></div></div>
+      <div class="phone-row">
+        <div class="phone-shot"><img src="assets/img/mobile-reader.webp" width="540" height="1200" alt="Phos Mobile: Johannes 1 / John 1" loading="lazy"></div>
+        <div class="phone-shot"><img src="assets/img/mobile-strongs.webp" width="540" height="1200" alt="Phos Mobile: Strong G5457 φῶς" loading="lazy"></div>
+        <div class="phone-shot"><img src="assets/img/mobile-facts.webp" width="540" height="1200" alt="Phos Mobile: Fakten / facts" loading="lazy"></div>
+      </div>
+      <p class="small muted center" style="margin-top:12px"><span data-l="de">Lesen mit Strong-Nummern, Wortbedeutung per Tipp, Faktenseiten zu Themen.</span><span data-l="en">Reading with Strong's numbers, word meaning on tap, fact pages for topics.</span></p>
     </div>
   </div>
 </section>
@@ -177,7 +183,23 @@
       </div>
     </div>
     <div>
-      <div class="placeholder wide"><div><b>Phos Nextcloud</b><br><span data-l="de">Screenshots folgen</span><span data-l="en">Screenshots coming soon</span></div></div>
+      <div class="gallery">
+        <div class="gallery-tabs" role="tablist">
+          <button type="button" role="tab" aria-selected="true" data-shot="assets/img/nextcloud-parallel.webp"><span data-l="de">Paralleltexte</span><span data-l="en">Parallel texts</span></button>
+          <button type="button" role="tab" aria-selected="false" data-shot="assets/img/nextcloud-wordstudy.webp"><span data-l="de">Wortstudie</span><span data-l="en">Word study</span></button>
+          <button type="button" role="tab" aria-selected="false" data-shot="assets/img/nextcloud-commentary.webp"><span data-l="de">Kommentar</span><span data-l="en">Commentary</span></button>
+        </div>
+        <figure>
+          <div class="window"><div class="bar"><i></i><i></i><i></i><span>Nextcloud · Phos</span></div>
+            <img src="assets/img/nextcloud-parallel.webp" width="1440" height="900" alt="Phos Nextcloud" loading="lazy">
+          </div>
+          <figcaption>
+            <span data-cap="0"><span data-l="de">Elberfelder und Luther 1912 nebeneinander im Browser.</span><span data-l="en">Elberfelder and Luther 1912 side by side in the browser.</span></span>
+            <span data-cap="1" hidden><span data-l="de">Wortstudie zu φῶς (G5457) mit Verteilung, Übersetzungen und Stellen.</span><span data-l="en">Word study for φῶς (G5457) with distribution, translations and passages.</span></span>
+            <span data-cap="2" hidden><span data-l="de">Calvins Kommentar zu Johannes 1, eines der German Sword Modules.</span><span data-l="en">Calvin's commentary on John 1, one of the German Sword Modules.</span></span>
+          </figcaption>
+        </figure>
+      </div>
     </div>
   </div>
 </section>
@@ -186,7 +208,7 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <a class="brand" href="index.html"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 16.2c0-1.6-2.7-3-2.7-6.2a5.5 5.5 0 0 1 11 0c0 3.2-2.7 4.6-2.7 6.2z"/><path d="M9.4 18.4h5.2M10 20.6h4M11 22.6h2"/><path d="M12 1.2v2M4.4 4.2l1.4 1.4M19.6 4.2l-1.4 1.4M1.6 10.6h2M20.4 10.6h2"/></svg></span><span>Phos</span></a>
+        <a class="brand" href="index.html"><span class="logo"><img src="assets/img/phos-icon.png" width="38" height="38" alt=""></span><span>Phos <span class="greek">φῶς</span></span></a>
         <p style="margin-top:12px">
           <span data-l="de">Freie Bibelstudien-Software und deutsche SWORD-Module aus gemeinfreien und frei lizenzierten Quellen.</span>
           <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span>
