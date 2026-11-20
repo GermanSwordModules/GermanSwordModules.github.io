@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mitmachen · German Sword Modules</title>
+<meta name="title-de" content="Mitmachen · German Sword Modules">
+<meta name="title-en" content="Contribute · German Sword Modules">
+<meta name="description" content="Fehler melden, Korrektur lesen, Module bauen: so hilfst du bei den German Sword Modules und bei Phos.">
+<meta property="og:title" content="Mitmachen · German Sword Modules">
+<meta property="og:description" content="Fehler melden, Korrektur lesen, Module bauen: so hilfst du bei den German Sword Modules und bei Phos.">
+<meta property="og:image" content="https://germanswordmodules.github.io/assets/img/og-icon.png">
+<meta name="theme-color" content="#e08b1c">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='de'&&l!=='en')l=/^de\b/i.test(navigator.language||'de')?'de':'en';d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
+<script src="assets/site.js" defer></script>
+
+</head>
+<body>
+<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span></a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 16.2c0-1.6-2.7-3-2.7-6.2a5.5 5.5 0 0 1 11 0c0 3.2-2.7 4.6-2.7 6.2z"/><path d="M9.4 18.4h5.2M10 20.6h4M11 22.6h2"/><path d="M12 1.2v2M4.4 4.2l1.4 1.4M19.6 4.2l-1.4 1.4M1.6 10.6h2M20.4 10.6h2"/></svg></span>
+      <span>Phos<small>German Sword Modules</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="index.html"><span data-l="de">Start</span><span data-l="en">Home</span></a>
+      <a href="phos.html">Phos</a>
+      <a href="modules.html"><span data-l="de">Module</span><span data-l="en">Modules</span></a>
+      <a href="contribute.html" aria-current="page"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a>
+    </nav>
+    <div class="tools">
+      <button type="button" id="lang-btn" class="icon-btn" aria-label="Switch to English">EN</button>
+      <button type="button" id="theme-btn" class="icon-btn" data-t="theme" aria-label="Darstellung wechseln">◐</button>
+      <button type="button" id="menu-btn" class="icon-btn menu-btn" data-t="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero" style="padding-bottom:8px">
+  <div class="wrap" style="grid-template-columns:1fr">
+    <div>
+      <div class="eyebrow"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></div>
+      <h1><span data-l="de">Gemeinsam besser lesen</span><span data-l="en">Better texts, together</span></h1>
+      <p class="lead"><span data-l="de">Die Module entstehen aus alten Drucken, Digitalisaten und freien Texten. Jede gemeldete Ungenauigkeit und jede Korrektur macht sie für alle Leserinnen und Leser zuverlässiger.</span><span data-l="en">The modules are made from old prints, scans and free texts. Every reported mistake and every correction makes them more reliable for all readers.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:32px">
+  <div class="wrap grid two" style="align-items:start">
+    <div>
+      <h2><span data-l="de">Reifegrade</span><span data-l="en">Maturity levels</span></h2>
+      <div class="tier stable"><h3>Stable</h3><p data-l="de">Korrektur gelesen oder aus stabilen Quellen gebaut.</p><p data-l="en">Proofread or built from stable sources.</p></div>
+      <div class="tier"><h3>Alpha</h3><p data-l="de">Fertig, aber noch nicht sorgfältig Korrektur gelesen. Fehlende Verweise, Tippfehler oder OCR-Fehler sind möglich.</p><p data-l="en">Finished, but not yet carefully proofread. Missing links, typos or OCR errors are possible.</p></div>
+      <div class="tier beta"><h3>Beta</h3><p data-l="de">Ein erster Entwurf direkt nach der Texterkennung.</p><p data-l="en">A first draft straight after OCR.</p></div>
+    </div>
+    <div>
+      <h2><span data-l="de">So kannst du helfen</span><span data-l="en">How you can help</span></h2>
+      <ul class="checks">
+        <li data-l="de"><strong>Fehler melden:</strong> ein Ticket mit Modulname und Stelle genügt.</li>
+        <li data-l="en"><strong>Report errors:</strong> a ticket with the module name and passage is enough.</li>
+        <li data-l="de"><strong>Selbst korrigieren:</strong> die OSIS/XML-Dateien unter <code>alpha/</code> oder <code>beta/</code> bearbeiten und einen Pull Request stellen.</li>
+        <li data-l="en"><strong>Fix it yourself:</strong> edit the OSIS/XML files under <code>alpha/</code> or <code>beta/</code> and open a pull request.</li>
+        <li data-l="de"><strong>Korrektur lesen und testen:</strong> besonders gesucht für OCR-Texte in Fraktur und griechische Passagen, die als <code>x-ocr-unverified</code> markiert sind.</li>
+        <li data-l="en"><strong>Proofread and test:</strong> especially wanted for Fraktur OCR texts and Greek passages marked <code>x-ocr-unverified</code>.</li>
+        <li data-l="de"><strong>Quellen vorschlagen:</strong> gemeinfreie oder frei lizenzierte Texte, die als Modul fehlen.</li>
+        <li data-l="en"><strong>Suggest sources:</strong> public-domain or freely licensed texts that are missing as a module.</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn primary" href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Ticket öffnen</span><span data-l="en">Open a ticket</span></a>
+        <a class="btn ghost" href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte auf GitHub</span><span data-l="en">Sources on GitHub</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap grid two" style="align-items:start">
+    <div>
+      <h2><span data-l="de">Module selbst bauen</span><span data-l="en">Build the modules yourself</span></h2>
+      <p class="muted"><span data-l="de">Das Repository enthält die Quelltexte und ein Skript, das alle Module mit den SWORD-Werkzeugen nach <code>build/</code> baut.</span><span data-l="en">The repository contains the sources and a script that builds every module with the SWORD tools into <code>build/</code>.</span></p>
+<pre class="card" style="overflow-x:auto;font:14px/1.6 var(--mono);margin:0 0 16px"><code>git clone https://github.com/GermanSwordModules/GermanSwordModules.git
+cd GermanSwordModules
+./buildAll.sh</code></pre>
+      <p class="small muted"><span data-l="de">Mehr zum Modulformat im</span><span data-l="en">More about the module format in the</span> <a href="https://wiki.crosswire.org/Main_Page" rel="noopener">CrossWire Wiki</a>.</p>
+    </div>
+    <div>
+      <h2><span data-l="de">Phos weiterentwickeln</span><span data-l="en">Develop Phos</span></h2>
+      <p class="muted"><span data-l="de">Fehlerberichte, Übersetzungen und Code für Phos Desktop und Phos Mobile sind auf Codeberg willkommen, für Phos Nextcloud auf GitHub.</span><span data-l="en">Bug reports, translations and code for Phos Desktop and Phos Mobile are welcome on Codeberg, for Phos Nextcloud on GitHub.</span></p>
+      <div class="btn-row">
+        <a class="btn ghost" href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg: Phos</a>
+        <a class="btn ghost" href="https://github.com/GermanSwordModules/Phos-Nextcloud" rel="noopener">GitHub: Phos Nextcloud</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="sources">
+  <div class="wrap">
+    <h2><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span></h2>
+    <p class="lead"><span data-l="de">Die Module bauen auf der Arbeit vieler auf, die Texte digitalisiert und frei zugänglich gemacht haben. Die genaue Vorlage und Lizenz steht bei jedem Modul im Katalog.</span><span data-l="en">The modules build on the work of many who digitised texts and made them freely available. The exact source and licence is given for each module in the catalogue.</span></p>
+    <div class="grid three" style="margin-top:24px">
+      <div class="card"><h3>lesekammer.de</h3><p class="small" data-l="de">Der größte Teil der Bücher und Predigten, gemeinfreie Texte aus der Glaubensstimme.</p><p class="small" data-l="en">Most of the books and sermons, public-domain texts from the Glaubensstimme.</p></div>
+      <div class="card"><h3>Sefaria</h3><p class="small" data-l="de">Mischna, Talmud Bavli und Midraschim im hebräischen Original.</p><p class="small" data-l="en">Mishnah, Talmud Bavli and midrashim in the Hebrew original.</p></div>
+      <div class="card"><h3>Bibliothek der Kirchenväter</h3><p class="small" data-l="de">Griechische Texte der Apostolischen Väter, Apologeten und Kirchenväter (bkv.unifr.ch).</p><p class="small" data-l="en">Greek texts of the Apostolic Fathers, apologists and church fathers (bkv.unifr.ch).</p></div>
+      <div class="card"><h3>CrossLoad</h3><p class="small" data-l="de">Kommentare, das Calwer Bibellexikon und Grafiken.</p><p class="small" data-l="en">Commentaries, the Calwer Bibellexikon and graphics.</p></div>
+      <div class="card"><h3><span data-l="de">Digitale Bibliotheken</span><span data-l="en">Digital libraries</span></h3><p class="small" data-l="de">archive.org, Digitale Bibliothek Mecklenburg-Vorpommern, Share_it Halle, Wikisource und zeno.org für Lexika und Atlanten.</p><p class="small" data-l="en">archive.org, Digitale Bibliothek Mecklenburg-Vorpommern, Share_it Halle, Wikisource and zeno.org for lexicons and atlases.</p></div>
+      <div class="card"><h3>LUKI e.V.</h3><p class="small" data-l="de">Hostet die Repositorien. Herzlichen Dank für die Unterstützung!</p><p class="small" data-l="en">Hosts the repositories. Many thanks for the support!</p><a class="more small" href="https://luki.org/" rel="noopener">luki.org →</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 16.2c0-1.6-2.7-3-2.7-6.2a5.5 5.5 0 0 1 11 0c0 3.2-2.7 4.6-2.7 6.2z"/><path d="M9.4 18.4h5.2M10 20.6h4M11 22.6h2"/><path d="M12 1.2v2M4.4 4.2l1.4 1.4M19.6 4.2l-1.4 1.4M1.6 10.6h2M20.4 10.6h2"/></svg></span><span>Phos</span></a>
+        <p style="margin-top:12px">
+          <span data-l="de">Freie Bibelstudien-Software und deutsche SWORD-Module aus gemeinfreien und frei lizenzierten Quellen.</span>
+          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span>
+        </p>
+        <p class="small">
+          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span>
+          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span>
+        </p>
+      </div>
+      <div>
+        <h4>Phos</h4>
+        <ul>
+          <li><a href="phos.html#desktop">Phos Desktop</a></li>
+          <li><a href="phos.html#mobile">Phos Mobile</a></li>
+          <li><a href="phos.html#nextcloud">Phos Nextcloud</a></li>
+          <li><a href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span data-l="de">Module</span><span data-l="en">Modules</span></h4>
+        <ul>
+          <li><a href="modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span></a></li>
+          <li><a href="modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span></h4>
+        <ul>
+          <li><a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a></li>
+          <li><a href="contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span></a></li>
+          <li><a href="https://crosswire.org/sword/" rel="noopener">The SWORD Project</a></li>
+          <li><a href="https://wiki.crosswire.org/Main_Page" rel="noopener">CrossWire Wiki</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span data-l="de">Phos ist freie Software (AGPLv3 / GPLv2). Die Lizenz jedes Moduls steht im Katalog.</span>
+      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

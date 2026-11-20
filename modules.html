@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modulkatalog · German Sword Modules</title>
+<meta name="title-de" content="Modulkatalog · German Sword Modules">
+<meta name="title-en" content="Module catalogue · German Sword Modules">
+<meta name="description" content="Katalog aller German Sword Modules: Bibeln, Kommentare, Lexika, Bücher, Karten und Lesepläne für AndBible, BibleTime, Xiphos und Phos.">
+<meta property="og:title" content="Modulkatalog · German Sword Modules">
+<meta property="og:description" content="Katalog aller German Sword Modules: Bibeln, Kommentare, Lexika, Bücher, Karten und Lesepläne für AndBible, BibleTime, Xiphos und Phos.">
+<meta property="og:image" content="https://germanswordmodules.github.io/assets/img/og-icon.png">
+<meta name="theme-color" content="#e08b1c">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='de'&&l!=='en')l=/^de\b/i.test(navigator.language||'de')?'de':'en';d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
+<script src="assets/site.js" defer></script>
+<script src="assets/catalog.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span></a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 16.2c0-1.6-2.7-3-2.7-6.2a5.5 5.5 0 0 1 11 0c0 3.2-2.7 4.6-2.7 6.2z"/><path d="M9.4 18.4h5.2M10 20.6h4M11 22.6h2"/><path d="M12 1.2v2M4.4 4.2l1.4 1.4M19.6 4.2l-1.4 1.4M1.6 10.6h2M20.4 10.6h2"/></svg></span>
+      <span>Phos<small>German Sword Modules</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="index.html"><span data-l="de">Start</span><span data-l="en">Home</span></a>
+      <a href="phos.html">Phos</a>
+      <a href="modules.html" aria-current="page"><span data-l="de">Module</span><span data-l="en">Modules</span></a>
+      <a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a>
+    </nav>
+    <div class="tools">
+      <button type="button" id="lang-btn" class="icon-btn" aria-label="Switch to English">EN</button>
+      <button type="button" id="theme-btn" class="icon-btn" data-t="theme" aria-label="Darstellung wechseln">◐</button>
+      <button type="button" id="menu-btn" class="icon-btn menu-btn" data-t="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero" style="padding-bottom:8px">
+  <div class="wrap" style="grid-template-columns:1fr">
+    <div>
+      <div class="eyebrow">German Sword Modules</div>
+      <h1><span data-l="de">Modulkatalog</span><span data-l="en">Module catalogue</span></h1>
+      <p class="lead"><span data-l="de">Alle Module, die derzeit in den Repositorien bei LUKI veröffentlicht sind. Ein Klick auf ein Modul zeigt Beschreibung, Lizenz, Vorlage und den Download.</span><span data-l="en">Every module currently published in the repositories at LUKI. Click a module for its description, licence, original source and download.</span></p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-bottom:72px">
+  <div class="wrap">
+    <div class="filters" role="search">
+      <div class="search"><input id="f-q" type="search" autocomplete="off" aria-label="Suche / Search" placeholder="Titel, Autor oder Modulname …" data-ph-de="Titel, Autor oder Modulname …" data-ph-en="Title, author or module name …"></div>
+      <select id="f-repo" aria-label="Stufe / Stage"></select>
+      <select id="f-lang" aria-label="Sprache / Language"></select>
+      <select id="f-lic" aria-label="Lizenz / Licence"></select>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between">
+      <div class="chips" id="kind-chips" style="margin:0"></div>
+      <select id="f-sort" aria-label="Sortierung / Sort" style="height:36px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 8px"></select>
+    </div>
+    <p class="result-info" id="result-info" aria-live="polite" style="margin-top:16px">…</p>
+    <div class="mods" id="mods"></div>
+    <div class="more-wrap"><button type="button" class="btn ghost" id="more" hidden></button></div>
+  </div>
+</section>
+
+<section class="section alt" id="install">
+  <div class="wrap grid two" style="align-items:start">
+    <div>
+      <div class="eyebrow"><span data-l="de">Installation</span><span data-l="en">Installation</span></div>
+      <h2><span data-l="de">Repository einrichten</span><span data-l="en">Set up the repository</span></h2>
+      <ol class="steps">
+        <li data-l="de">In der Bibelsoftware die <b>Modulverwaltung</b> bzw. die Liste der <b>Repositorien</b> öffnen.</li>
+        <li data-l="en">Open the <b>module manager</b> or the list of <b>repositories</b> in your Bible app.</li>
+        <li data-l="de">Eine neue Quelle per <b>HTTPS</b> anlegen und die Adresse unten eintragen. Beta nur, wer auch unfertige Module sehen möchte.</li>
+        <li data-l="en">Add a new <b>HTTPS</b> source and enter the address below. Add beta only if you also want unfinished modules.</li>
+        <li data-l="de">Quelle aktualisieren und die gewünschten Module installieren.</li>
+        <li data-l="en">Refresh the source and install the modules you want.</li>
+      </ol>
+      <p class="small muted"><span data-l="de">In Phos sind beide Repositorien schon eingetragen. Einzelne Pakete lassen sich auch direkt im Katalog als ZIP laden und in den SWORD-Ordner entpacken.</span><span data-l="en">Both repositories are already set up in Phos. Single packages can also be downloaded as ZIP from the catalogue and unpacked into the SWORD folder.</span></p>
+    </div>
+    <div>
+      <div class="repo"><span class="tag">Alpha</span><code>https://sword.luki.org/alpha</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/alpha"><span data-l="de">Kopieren</span><span data-l="en">Copy</span></button></div>
+      <div class="repo"><span class="tag">Beta</span><code>https://sword.luki.org/beta</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/beta"><span data-l="de">Kopieren</span><span data-l="en">Copy</span></button></div>
+      <div class="card" style="margin-top:18px">
+        <h3 style="font-size:1.05rem"><span data-l="de">Server, Pfad, Protokoll</span><span data-l="en">Server, path, protocol</span></h3>
+        <p class="small" style="margin:0"><span data-l="de">Programme, die die Angaben einzeln abfragen:</span><span data-l="en">For apps that ask for each field separately:</span><br>
+        <code>HTTPS</code> · <code>sword.luki.org</code> · <code>/alpha</code> <span data-l="de">bzw.</span><span data-l="en">or</span> <code>/beta</code></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog class="detail" id="detail" aria-labelledby="detail-body">
+  <button type="button" class="icon-btn close" id="detail-close" aria-label="Schließen">✕</button>
+  <div class="in" id="detail-body"></div>
+</dialog>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 16.2c0-1.6-2.7-3-2.7-6.2a5.5 5.5 0 0 1 11 0c0 3.2-2.7 4.6-2.7 6.2z"/><path d="M9.4 18.4h5.2M10 20.6h4M11 22.6h2"/><path d="M12 1.2v2M4.4 4.2l1.4 1.4M19.6 4.2l-1.4 1.4M1.6 10.6h2M20.4 10.6h2"/></svg></span><span>Phos</span></a>
+        <p style="margin-top:12px">
+          <span data-l="de">Freie Bibelstudien-Software und deutsche SWORD-Module aus gemeinfreien und frei lizenzierten Quellen.</span>
+          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span>
+        </p>
+        <p class="small">
+          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span>
+          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span>
+        </p>
+      </div>
+      <div>
+        <h4>Phos</h4>
+        <ul>
+          <li><a href="phos.html#desktop">Phos Desktop</a></li>
+          <li><a href="phos.html#mobile">Phos Mobile</a></li>
+          <li><a href="phos.html#nextcloud">Phos Nextcloud</a></li>
+          <li><a href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span data-l="de">Module</span><span data-l="en">Modules</span></h4>
+        <ul>
+          <li><a href="modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span></a></li>
+          <li><a href="modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span></h4>
+        <ul>
+          <li><a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a></li>
+          <li><a href="contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span></a></li>
+          <li><a href="https://crosswire.org/sword/" rel="noopener">The SWORD Project</a></li>
+          <li><a href="https://wiki.crosswire.org/Main_Page" rel="noopener">CrossWire Wiki</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span data-l="de">Phos ist freie Software (AGPLv3 / GPLv2). Die Lizenz jedes Moduls steht im Katalog.</span>
+      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
