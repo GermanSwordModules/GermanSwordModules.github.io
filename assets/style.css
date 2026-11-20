@@ -278,3 +278,14 @@ dialog.detail { max-height: calc(100dvh - 32px); overflow: auto; }
 .phone-row { display: flex; gap: 18px; justify-content: center; }
 .phone-row .phone-shot { flex: 1; max-width: 240px; }
 @media (max-width: 560px) { .phone-row .phone-shot:nth-child(n+2) { display: none; } }
+
+/* direct downloads */
+.dl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.dl { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-radius: 12px; text-decoration: none;
+  background: var(--accent); color: var(--surface); box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 28%, transparent); transition: transform .15s; }
+.dl:hover { transform: translateY(-1px); background: var(--accent-strong); color: var(--surface); }
+.dl-os { font-weight: 700; font-size: 1.02rem; }
+.dl-os::before { content: "↓ "; }
+.dl-meta { font-size: .8rem; opacity: .85; }
+.quick-dl { margin-top: 18px; color: var(--ink-mute); }
+.quick-dl a { font-weight: 600; }
