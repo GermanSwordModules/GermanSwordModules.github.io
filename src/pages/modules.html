@@ -1,0 +1,59 @@
+<section class="hero" style="padding-bottom:8px">
+  <div class="wrap" style="grid-template-columns:1fr">
+    <div>
+      <div class="eyebrow">German Sword Modules</div>
+      <h1><span data-l="de">Modulkatalog</span><span data-l="en">Module catalogue</span></h1>
+      <p class="lead"><span data-l="de">Alle Module, die derzeit in den Repositorien bei LUKI veröffentlicht sind. Ein Klick auf ein Modul zeigt Beschreibung, Lizenz, Vorlage und den Download.</span><span data-l="en">Every module currently published in the repositories at LUKI. Click a module for its description, licence, original source and download.</span></p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-bottom:72px">
+  <div class="wrap">
+    <div class="filters" role="search">
+      <div class="search"><input id="f-q" type="search" autocomplete="off" aria-label="Suche / Search" placeholder="Titel, Autor oder Modulname …" data-ph-de="Titel, Autor oder Modulname …" data-ph-en="Title, author or module name …"></div>
+      <select id="f-repo" aria-label="Stufe / Stage"></select>
+      <select id="f-lang" aria-label="Sprache / Language"></select>
+      <select id="f-lic" aria-label="Lizenz / Licence"></select>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between">
+      <div class="chips" id="kind-chips" style="margin:0"></div>
+      <select id="f-sort" aria-label="Sortierung / Sort" style="height:36px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 8px"></select>
+    </div>
+    <p class="result-info" id="result-info" aria-live="polite" style="margin-top:16px">…</p>
+    <div class="mods" id="mods"></div>
+    <div class="more-wrap"><button type="button" class="btn ghost" id="more" hidden></button></div>
+  </div>
+</section>
+
+<section class="section alt" id="install">
+  <div class="wrap grid two" style="align-items:start">
+    <div>
+      <div class="eyebrow"><span data-l="de">Installation</span><span data-l="en">Installation</span></div>
+      <h2><span data-l="de">Repository einrichten</span><span data-l="en">Set up the repository</span></h2>
+      <ol class="steps">
+        <li data-l="de">In der Bibelsoftware die <b>Modulverwaltung</b> bzw. die Liste der <b>Repositorien</b> öffnen.</li>
+        <li data-l="en">Open the <b>module manager</b> or the list of <b>repositories</b> in your Bible app.</li>
+        <li data-l="de">Eine neue Quelle per <b>HTTPS</b> anlegen und die Adresse unten eintragen. Beta nur, wer auch unfertige Module sehen möchte.</li>
+        <li data-l="en">Add a new <b>HTTPS</b> source and enter the address below. Add beta only if you also want unfinished modules.</li>
+        <li data-l="de">Quelle aktualisieren und die gewünschten Module installieren.</li>
+        <li data-l="en">Refresh the source and install the modules you want.</li>
+      </ol>
+      <p class="small muted"><span data-l="de">In Phos sind beide Repositorien schon eingetragen. Einzelne Pakete lassen sich auch direkt im Katalog als ZIP laden und in den SWORD-Ordner entpacken.</span><span data-l="en">Both repositories are already set up in Phos. Single packages can also be downloaded as ZIP from the catalogue and unpacked into the SWORD folder.</span></p>
+    </div>
+    <div>
+      <div class="repo"><span class="tag">Alpha</span><code>https://sword.luki.org/alpha</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/alpha"><span data-l="de">Kopieren</span><span data-l="en">Copy</span></button></div>
+      <div class="repo"><span class="tag">Beta</span><code>https://sword.luki.org/beta</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/beta"><span data-l="de">Kopieren</span><span data-l="en">Copy</span></button></div>
+      <div class="card" style="margin-top:18px">
+        <h3 style="font-size:1.05rem"><span data-l="de">Server, Pfad, Protokoll</span><span data-l="en">Server, path, protocol</span></h3>
+        <p class="small" style="margin:0"><span data-l="de">Programme, die die Angaben einzeln abfragen:</span><span data-l="en">For apps that ask for each field separately:</span><br>
+        <code>HTTPS</code> · <code>sword.luki.org</code> · <code>/alpha</code> <span data-l="de">bzw.</span><span data-l="en">or</span> <code>/beta</code></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog class="detail" id="detail" aria-labelledby="detail-body">
+  <button type="button" class="icon-btn close" id="detail-close" aria-label="Schließen">✕</button>
+  <div class="in" id="detail-body"></div>
+</dialog>

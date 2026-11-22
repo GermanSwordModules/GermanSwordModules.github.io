@@ -1,0 +1,65 @@
+<h1><span data-l="de">Installation (Admin)</span><span data-l="en">Installation (admin)</span></h1>
+
+<div data-l="de">
+<p class="lead">Phos Nextcloud ist eine normale Nextcloud-App. Sie braucht keine Zusatzprogramme, keine externen Dienste und keine eigene Datenbank.</p>
+
+<h2>Voraussetzungen</h2>
+<ul>
+  <li>Nextcloud 30 bis 34</li>
+  <li>PHP 8.1 oder neuer</li>
+  <li>jede Datenbank, die Nextcloud unterstützt</li>
+</ul>
+
+<h2>Installieren</h2>
+<ol>
+  <li>Das Archiv <code>phos-&lt;version&gt;.tar.gz</code> aus den <a href="https://github.com/GermanSwordModules/Phos-Nextcloud/releases" rel="noopener">Releases</a> herunterladen. Es enthält die fertig gebaute Oberfläche; auf dem Server sind weder Node noch Composer nötig.</li>
+  <li>Nach <code>custom_apps/</code> entpacken.</li>
+  <li>Die App aktivieren:</li>
+</ol>
+<pre>cd /var/www/nextcloud/custom_apps
+tar xzf ~/phos-0.4.4.tar.gz
+sudo -u www-data php ../occ app:enable phos</pre>
+<p>Danach erscheint „Phos“ im App-Menü der Nextcloud. Ein Eintrag im Nextcloud App Store ist geplant.</p>
+
+<h2>Was die App auf dem Server ablegt</h2>
+<ul>
+  <li><b>Sync-Daten</b> (Lesezeichen, Notizen, Projekte …) in der Nextcloud-Datenbank, pro Nutzer.</li>
+  <li><b>Module, E-Books und Präsentationsmedien</b> als normale Dateien im Ordner <code>Phos/</code> des Nutzers. Kontingent, Backup, Versionierung und die normalen Nextcloud-Clients gelten wie für alle anderen Dateien.</li>
+</ul>
+<p>Die Bibeltexte liest die App direkt in PHP aus den SWORD-Moduldateien, auch verschlüsselte Module mit hinterlegtem Schlüssel.</p>
+
+<h2>Aktualisieren</h2>
+<p>Neues Archiv über das alte entpacken; Nextcloud führt nötige Datenbank-Änderungen beim nächsten Aufruf bzw. mit <code>occ upgrade</code> aus.</p>
+</div>
+
+<div data-l="en">
+<p class="lead">Phos Nextcloud is a regular Nextcloud app. It needs no extra binaries, no external services and no database of its own.</p>
+
+<h2>Requirements</h2>
+<ul>
+  <li>Nextcloud 30 to 34</li>
+  <li>PHP 8.1 or newer</li>
+  <li>any database Nextcloud supports</li>
+</ul>
+
+<h2>Install</h2>
+<ol>
+  <li>Download <code>phos-&lt;version&gt;.tar.gz</code> from the <a href="https://github.com/GermanSwordModules/Phos-Nextcloud/releases" rel="noopener">releases</a>. It contains the built frontend; the server needs neither Node nor Composer.</li>
+  <li>Unpack it into <code>custom_apps/</code>.</li>
+  <li>Enable the app:</li>
+</ol>
+<pre>cd /var/www/nextcloud/custom_apps
+tar xzf ~/phos-0.4.4.tar.gz
+sudo -u www-data php ../occ app:enable phos</pre>
+<p>“Phos” then appears in the Nextcloud app menu. A Nextcloud App Store listing is planned.</p>
+
+<h2>What the app stores on the server</h2>
+<ul>
+  <li><b>Sync data</b> (bookmarks, notes, projects …) in the Nextcloud database, per user.</li>
+  <li><b>Modules, e-books and presentation media</b> as ordinary files in the user's <code>Phos/</code> folder. Quota, backup, versioning and the regular Nextcloud clients apply as for any other file.</li>
+</ul>
+<p>The app reads Bible texts directly in PHP from the SWORD module files, including encrypted modules with a stored key.</p>
+
+<h2>Updating</h2>
+<p>Unpack the new archive over the old one; Nextcloud applies any database changes on the next request or with <code>occ upgrade</code>.</p>
+</div>

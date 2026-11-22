@@ -75,6 +75,9 @@
       var cur = store("theme") || "auto", next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
       store("theme", next); setTheme(next);
     });
+    var dn = document.querySelector(".docs-nav details");
+    if (dn && window.matchMedia && window.matchMedia("(max-width: 900px)").matches) dn.removeAttribute("open");
+
     var mb = document.getElementById("menu-btn"), nav = document.querySelector(".nav");
     if (mb && nav) mb.addEventListener("click", function () {
       var open = nav.classList.toggle("open"); mb.setAttribute("aria-expanded", open ? "true" : "false");

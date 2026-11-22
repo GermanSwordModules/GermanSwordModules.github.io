@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE_DE}}</title>
+<meta name="title-de" content="{{TITLE_DE}}">
+<meta name="title-en" content="{{TITLE_EN}}">
+<meta name="description" content="{{DESC}}">
+<meta property="og:title" content="{{TITLE_DE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:image" content="https://germanswordmodules.github.io/assets/img/og-icon.png">
+<meta name="theme-color" content="#0b7a75">
+<link rel="icon" href="{{ROOT}}assets/img/favicon.png" type="image/png">
+<link rel="stylesheet" href="{{ROOT}}assets/style.css">
+<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='de'&&l!=='en')l=/^de\b/i.test(navigator.language||'de')?'de':'en';d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
+<script src="{{ROOT}}assets/site.js" defer></script>
+{{EXTRA_HEAD}}
+</head>
+<body>
+<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span></a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ROOT}}index.html">
+      <span class="logo"><img src="{{ROOT}}assets/img/phos-icon.png" width="38" height="38" alt=""></span>
+      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span></small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="{{ROOT}}index.html"{{CUR_index}}><span data-l="de">Start</span><span data-l="en">Home</span></a>
+      <a href="{{ROOT}}phos.html"{{CUR_phos}}>Phos</a>
+      <a href="{{ROOT}}features.html"{{CUR_features}}><span data-l="de">Funktionen</span><span data-l="en">Features</span></a>
+      <a href="{{ROOT}}docs/index.html"{{CUR_docs}}><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a>
+      <a href="{{ROOT}}modules.html"{{CUR_modules}}><span data-l="de">Module</span><span data-l="en">Modules</span></a>
+      <a href="{{ROOT}}contribute.html"{{CUR_contribute}}><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a>
+    </nav>
+    <div class="tools">
+      <button type="button" id="lang-btn" class="icon-btn" aria-label="Switch to English">EN</button>
+      <button type="button" id="theme-btn" class="icon-btn" data-t="theme" aria-label="Darstellung wechseln">◐</button>
+      <button type="button" id="menu-btn" class="icon-btn menu-btn" data-t="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">

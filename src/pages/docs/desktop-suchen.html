@@ -1,0 +1,87 @@
+<h1><span data-l="de">Suchen &amp; Fakten</span><span data-l="en">Search &amp; facts</span></h1>
+
+<div data-l="de">
+<p class="lead">Von der schnellen Wortsuche über die Abfragesprache bis zur Themenseite, die alles zu einem Begriff zusammenträgt.</p>
+
+<h2>Suche</h2>
+<p><span class="ui">Suche</span> in der Seitenleiste öffnet das Suchfenster. Begriff eingeben, <kbd>Enter</kbd>.</p>
+<ul>
+  <li><b>Suchart:</b> <span class="ui">Alle Wörter</span>, <span class="ui">Einige Wörter</span> oder <span class="ui">Freie Suche</span>.</li>
+  <li><b>Wo:</b> <span class="ui">Alle Module</span> oder eine Auswahl; über <span class="ui">Bücher: Überall</span> grenzt du auf biblische Bücher ein.</li>
+  <li><b>Ergebnisse</b> sind nach <span class="ui">Bibeln</span>, <span class="ui">Kommentare</span>, <span class="ui">Lexika</span>, <span class="ui">Bücher</span> und <span class="ui">Medien</span> gruppiert. Ein Klick öffnet die Stelle.</li>
+  <li><b>Strong-Nummern</b> wie <code>G26</code> oder <code>H430</code> findet die Suche direkt.</li>
+</ul>
+<div class="note"><p>Phos baut einmalig einen Suchindex über Predigten, Bilder, Karten und Bücher auf (einige Minuten). Währenddessen kannst du normal weiterarbeiten; weitere Treffer erscheinen automatisch.</p></div>
+
+<h2>Baukasten und Abfragesprache</h2>
+<p><span class="ui">Baukasten …</span> öffnet einen grafischen Editor: <span class="ui">Bausteine</span> wie <span class="ui">Wort</span>, <span class="ui">Wortanfang</span>, <span class="ui">Lemma</span>, <span class="ui">Strong</span>, <span class="ui">Morph</span>, <span class="ui">Phrase</span>, <span class="ui">Person</span>, <span class="ui">Ort</span>, <span class="ui">Thema</span> per Klick oder Ziehen kombinieren, mit <span class="ui">UND</span>, <span class="ui">ODER</span>, <span class="ui">NAHE</span>, <span class="ui">FOLGT</span> verbinden, einen <span class="ui">Bereich</span> setzen, <span class="ui">Suchen</span>. Dahinter steht die Phos-Abfragesprache (PQL), die du auch direkt eintippen kannst:</p>
+<table>
+  <tr><th>Abfrage</th><th>Bedeutung</th></tr>
+  <tr><td><code>Glaube Werke</code></td><td>beide Wörter im Vers (UND ist Standard)</td></tr>
+  <tr><td><code>Gnade ODER Erbarmen</code></td><td>eines von beiden</td></tr>
+  <tr><td><code>"Reich Gottes"</code></td><td>genaue Wortfolge</td></tr>
+  <tr><td><code>Glaube NAHE/3 Werke</code></td><td>höchstens drei Wörter Abstand, Reihenfolge egal; <code>FOLGT</code> hält die Reihenfolge</td></tr>
+  <tr><td><code>G26</code> · <code>lemma:ἀγάπη</code></td><td>Strong-Nummer bzw. Lemma</td></tr>
+  <tr><td><code>[V-* lemma:λέγω]</code></td><td>ein Wort, das alle Bedingungen erfüllt (hier: Verbform von λέγω)</td></tr>
+  <tr><td><code>Liebe IN Röm-Gal</code> · <code>IN Röm 3,21-26</code></td><td>Bereich einschränken</td></tr>
+  <tr><td><code>ZÄHLE(G26) NACH Buch</code></td><td>Verteilung über die Bücher zählen</td></tr>
+  <tr><td><code>UMFELD(G26)</code></td><td>welche Wörter häufig in der Nähe stehen</td></tr>
+  <tr><td><code>NICHT Gesetz</code> · <code>-Gesetz</code></td><td>ausschließen</td></tr>
+</table>
+<p>Operatoren werden großgeschrieben, damit die Wörter „oder“, „und“, „in“ weiterhin gesucht werden können. Englische Operatoren (<code>OR</code>, <code>NEAR</code>, <code>FOLLOWED</code>, <code>COUNT … BY</code>, <code>COLLOC</code>) gehen ebenso.</p>
+
+<h2>KI-Frage</h2>
+<p>Ist die KI eingerichtet, hat das Suchfenster einen Reiter <span class="ui">KI-Frage</span>: eine Frage in normaler Sprache, die Antwort kommt mit verlinkten <span class="ui">Quellen</span> aus deiner Bibliothek. Siehe <a href="desktop-ki.html">KI-Assistent</a>.</p>
+
+<h2>Fakten</h2>
+<p>Das Werkzeug <span class="ui">Fakten</span> trägt zu einem Thema, einer Person oder einem Ort alles zusammen: Schlüsselstellen, Lexikon-Artikel, Predigten, Bücher, Bilder und Karten, bei Personen auch Stammbaum und Zeitleiste. Mit eingeschalteter KI steht oben eine Zusammenfassung.</p>
+<ul>
+  <li>Thema oben eingeben, z. B. <code>Gebet</code>, oder</li>
+  <li>im Text einen Begriff markieren → <span class="ui">In „Fakten“ öffnen</span>, oder</li>
+  <li>auf einem Wort mit Strong-Nummer <span class="ui">Fakten zu diesem Wort</span>.</li>
+</ul>
+<p>Quelle der Themen und das Aussehen stellst du unter <span class="ui">Einstellungen</span> → <span class="ui">Fakten</span> ein.</p>
+</div>
+
+<div data-l="en">
+<p class="lead">From a quick word search through the query language to a topic page that gathers everything about a term.</p>
+
+<h2>Search</h2>
+<p><span class="ui">Search</span> in the sidebar opens the search window. Enter a term and press <kbd>Enter</kbd>.</p>
+<ul>
+  <li><b>Search type:</b> <span class="ui">All words</span>, <span class="ui">Some words</span> or <span class="ui">Free search</span>.</li>
+  <li><b>Where:</b> <span class="ui">All modules</span> or a selection; <span class="ui">Books: Everywhere</span> narrows down to biblical books.</li>
+  <li><b>Results</b> are grouped into <span class="ui">Bibles</span>, <span class="ui">Commentaries</span>, <span class="ui">Dictionaries</span>, <span class="ui">Books</span> and <span class="ui">Media</span>. Click to open the passage.</li>
+  <li><b>Strong's numbers</b> such as <code>G26</code> or <code>H430</code> work directly.</li>
+</ul>
+<div class="note"><p>Phos builds a search index over sermons, pictures, maps and books once (a few minutes). Keep working meanwhile; more hits appear automatically.</p></div>
+
+<h2>Query builder and query language</h2>
+<p><span class="ui">Builder …</span> opens a graphical editor: combine <span class="ui">Building blocks</span> such as <span class="ui">Word</span>, <span class="ui">Word start</span>, <span class="ui">Lemma</span>, <span class="ui">Strong</span>, <span class="ui">Morph</span>, <span class="ui">Phrase</span>, <span class="ui">Person</span>, <span class="ui">Place</span>, <span class="ui">Topic</span> by clicking or dragging, connect them with <span class="ui">AND</span>, <span class="ui">OR</span>, <span class="ui">NEAR</span>, <span class="ui">FOLLOWED BY</span>, set a <span class="ui">Range</span>, then <span class="ui">Search</span>. Behind it is the Phos query language (PQL), which you can also type directly:</p>
+<table>
+  <tr><th>Query</th><th>Meaning</th></tr>
+  <tr><td><code>faith works</code></td><td>both words in the verse (AND is the default)</td></tr>
+  <tr><td><code>grace OR mercy</code></td><td>either</td></tr>
+  <tr><td><code>"kingdom of God"</code></td><td>exact phrase</td></tr>
+  <tr><td><code>faith NEAR/3 works</code></td><td>at most three words apart, any order; <code>FOLLOWED</code> keeps the order</td></tr>
+  <tr><td><code>G26</code> · <code>lemma:ἀγάπη</code></td><td>Strong's number or lemma</td></tr>
+  <tr><td><code>[V-* lemma:λέγω]</code></td><td>one word meeting all conditions (here: a verb form of λέγω)</td></tr>
+  <tr><td><code>love IN Rom-Gal</code> · <code>IN Rom 3,21-26</code></td><td>limit the range</td></tr>
+  <tr><td><code>COUNT(G26) BY book</code></td><td>count the distribution over books</td></tr>
+  <tr><td><code>COLLOC(G26)</code></td><td>which words often occur nearby</td></tr>
+  <tr><td><code>NOT law</code> · <code>-law</code></td><td>exclude</td></tr>
+</table>
+<p>Operators are upper case so that ordinary words like “or”, “and”, “in” stay searchable. German operators (<code>ODER</code>, <code>NAHE</code>, <code>FOLGT</code>, <code>ZÄHLE … NACH</code>, <code>UMFELD</code>) work as well.</p>
+
+<h2>AI question</h2>
+<p>Once AI is set up, the search window has an <span class="ui">AI question</span> tab: ask in plain language and get an answer with linked <span class="ui">Sources</span> from your library. See <a href="desktop-ki.html">AI assistant</a>.</p>
+
+<h2>Facts</h2>
+<p>The <span class="ui">Facts</span> tool gathers everything about a topic, person or place: key passages, lexicon articles, sermons, books, pictures and maps, and for people also a family tree and timeline. With AI enabled, a summary sits at the top.</p>
+<ul>
+  <li>type a topic at the top, e.g. <code>prayer</code>, or</li>
+  <li>mark a term in the text → <span class="ui">Open in “Facts”</span>, or</li>
+  <li>on a word with a Strong's number choose <span class="ui">Facts about this word</span>.</li>
+</ul>
+<p>Topic source and appearance are under <span class="ui">Settings</span> → <span class="ui">Facts</span>.</p>
+</div>

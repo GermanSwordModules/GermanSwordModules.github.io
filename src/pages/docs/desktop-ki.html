@@ -1,0 +1,81 @@
+<h1><span data-l="de">KI-Assistent</span><span data-l="en">AI assistant</span></h1>
+
+<div data-l="de">
+<p class="lead">KI ist in Phos ein Angebot, keine Pflicht. Am besten läuft sie lokal auf deinem Rechner: privat, kostenlos und offline.</p>
+
+<h2>Einrichten</h2>
+<p>Den Assistenten <span class="ui">KI einrichten</span> startest du im Willkommensassistenten oder unter <span class="ui">Einstellungen</span> → <span class="ui">KI</span>. Er führt in fünf Schritten durch drei Wege:</p>
+<table>
+  <tr><th>Weg</th><th>Wann</th></tr>
+  <tr><td><span class="ui">Lokal auf diesem Rechner mit Ollama (empfohlen)</span></td><td>Grafikkarte mit 6–8 GB Speicher oder ein Mac mit Apple-Chip. Nichts verlässt den Rechner.</td></tr>
+  <tr><td><span class="ui">Cloud-Konto: ChatGPT, Claude, Gemini, Mistral oder ein anderer Dienst</span></td><td>Läuft auf jedem Rechner, braucht einen API-Schlüssel (nach Verbrauch bezahlt) und schickt Texte an den Anbieter.</td></tr>
+  <tr><td><span class="ui">KI-Funktionen ausschalten</span></td><td>Phos funktioniert vollständig ohne KI.</td></tr>
+</table>
+
+<h3>Lokal mit Ollama</h3>
+<ol>
+  <li>Der Assistent sucht Ollama unter der <span class="ui">Ollama-Adresse:</span>. Fehlt es, hilft <span class="ui">Ollama herunterladen</span>; unter Linux steht der Befehl zum Kopieren da, danach <span class="ui">Erneut prüfen</span>.</li>
+  <li>Phos empfiehlt Modelle passend zu deiner Grafikkarte. <span class="ui">Fehlende Modelle herunterladen</span> holt sie.</li>
+  <li><span class="ui">RAG-Suche („Bibliothek fragen“) einrichten</span>: Antwort- und Embedding-Modell wählen. Phos baut daraus einen Index über deine Bibliothek.</li>
+  <li><span class="ui">Probelauf starten</span> prüft, ob alles antwortet.</li>
+</ol>
+
+<h3>Mit einem Cloud-Anbieter</h3>
+<ol>
+  <li><span class="ui">Anbieter:</span> wählen (OpenAI, Anthropic, Google Gemini, Mistral oder eine OpenAI-kompatible Adresse), Modell und API-Schlüssel eintragen. Der Schlüssel wird, wenn vorhanden, im Schlüsselbund des Systems gespeichert.</li>
+  <li>Den Datenschutzhinweis lesen und mit <span class="ui">Verstanden — ich möchte den Cloud-Anbieter verwenden.</span> bestätigen.</li>
+  <li>Optional <span class="ui">Zusätzlich: lokale RAG-Suche („Bibliothek fragen“) mit Ollama aktivieren</span>: dann sucht Ollama lokal in deiner Bibliothek und nur die gefundenen Abschnitte gehen mit der Frage an den Anbieter.</li>
+  <li><span class="ui">Probelauf starten</span>.</li>
+</ol>
+
+<h2>Was die KI in Phos kann</h2>
+<figure><img src="{{ROOT}}assets/img/docs/desktop-ragtool.webp" width="1440" height="900" alt="KI-Wissensbasis" loading="lazy"></figure>
+<ul>
+  <li><b><span class="ui">KI-Wissensbasis</span>:</b> Fragen an die eigene Bibliothek – Bibeln, Kommentare, Lexika, E-Books und eigene Werke. Die Antwort nennt ihre Quellen mit Links zur Stelle. Dieselbe Frage geht auch im Suchfenster unter <span class="ui">KI-Frage</span>.</li>
+  <li><b>Im Text:</b> <span class="ui">KI: Zusammenfassen</span> und <span class="ui">KI: Übersetzen</span> in der Auswahlleiste.</li>
+  <li><b>In Werkzeugen:</b> Zusammenfassung oben in <span class="ui">Fakten</span>, verständliche Erklärung in der Wortstudie, Aktionen unter <span class="ui">KI ▾</span> in der Exegese, Zusammenfassungen in Studienprojekten, Hilfe beim Planer.</li>
+</ul>
+<div class="note"><p><b>Privat bleibt privat.</b> Eigene Werke und andere private Quellen werden in jeder Anfrage als privat gekennzeichnet. Mit lokalem Ollama verlässt nichts den Rechner.</p></div>
+<div class="note warn"><p>KI-Antworten können falsch sein. Prüfe sie an den angegebenen Quellen, besonders bei Grundtext und Textkritik.</p></div>
+<p>Ändern oder ausschalten kannst du alles jederzeit unter <span class="ui">Einstellungen</span> → <span class="ui">KI</span>. Wird der Index mit einem anderen Embedding-Modell neu gebaut, bleiben deine E-Books erhalten.</p>
+</div>
+
+<div data-l="en">
+<p class="lead">In Phos AI is an offer, not a requirement. It works best locally on your own computer: private, free and offline.</p>
+
+<h2>Setting up</h2>
+<p>Start the AI setup from the welcome wizard or under <span class="ui">Settings</span> → <span class="ui">AI</span>. It guides you in five steps along one of three paths:</p>
+<table>
+  <tr><th>Path</th><th>When</th></tr>
+  <tr><td><b>Local with Ollama (recommended)</b></td><td>A graphics card with 6–8 GB memory or a Mac with Apple silicon. Nothing leaves your computer.</td></tr>
+  <tr><td><b>Cloud account</b> (ChatGPT, Claude, Gemini, Mistral or another service)</td><td>Runs on any computer, needs an API key (pay per use) and sends text to the provider.</td></tr>
+  <tr><td><b>Switch AI off</b></td><td>Phos works fully without AI.</td></tr>
+</table>
+
+<h3>Locally with Ollama</h3>
+<ol>
+  <li>The wizard looks for Ollama at the configured address. If it is missing, it offers the download; on Linux it shows the command to copy, then check again.</li>
+  <li>Phos recommends models that fit your graphics card and downloads the missing ones.</li>
+  <li>Set up RAG search (“ask the library”): choose an answer model and an embedding model. Phos builds an index of your library from them.</li>
+  <li>A test run checks that everything answers.</li>
+</ol>
+
+<h3>With a cloud provider</h3>
+<ol>
+  <li>Choose the provider (OpenAI, Anthropic, Google Gemini, Mistral or an OpenAI-compatible address), the model and your API key. The key is stored in the system keyring where one is available.</li>
+  <li>Read the privacy note and confirm it.</li>
+  <li>Optionally also enable local RAG search with Ollama: Ollama then searches your library locally and only the passages it finds go to the provider together with your question.</li>
+  <li>Start the test run.</li>
+</ol>
+
+<h2>What AI does in Phos</h2>
+<figure><img src="{{ROOT}}assets/img/docs/desktop-ragtool.webp" width="1440" height="900" alt="AI knowledge base" loading="lazy"></figure>
+<ul>
+  <li><b><span class="ui">AI knowledge base</span>:</b> questions to your own library – Bibles, commentaries, lexicons, e-books and your own works. The answer lists its sources with links to the passage. The same works in the search window under <span class="ui">AI question</span>.</li>
+  <li><b>In the text:</b> <span class="ui">AI: Summarize</span> and <span class="ui">AI: Translate</span> in the selection bar.</li>
+  <li><b>In tools:</b> a summary at the top of <span class="ui">Facts</span>, a plain explanation in the word study, actions under <span class="ui">AI ▾</span> in the exegesis, summaries in study projects, help in the planner.</li>
+</ul>
+<div class="note"><p><b>Private stays private.</b> Your own works and other private sources are marked as private in every request. With local Ollama nothing leaves your computer.</p></div>
+<div class="note warn"><p>AI answers can be wrong. Check them against the sources given, especially for original-language and text-critical questions.</p></div>
+<p>Change or switch off everything at any time under <span class="ui">Settings</span> → <span class="ui">AI</span>. Rebuilding the index with another embedding model keeps your e-books.</p>
+</div>

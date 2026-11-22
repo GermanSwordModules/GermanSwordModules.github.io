@@ -1,0 +1,71 @@
+<h1><span data-l="de">Geräte verbinden</span><span data-l="en">Connecting devices</span></h1>
+
+<div data-l="de">
+<p class="lead">Ist die App auf der Nextcloud installiert, verbindest du jedes Gerät einmal. Danach arbeiten Desktop, Handy und Browser mit denselben Daten.</p>
+
+<h2>Phos Desktop</h2>
+<ol>
+  <li><span class="ui">Einstellungen</span> → <span class="ui">Sync</span> → <span class="ui">Nextcloud-Synchronisierung …</span>.</li>
+  <li><span class="ui">Server-Adresse:</span> eintragen, <span class="ui">Im Browser anmelden …</span> – Phos bekommt ein eigenes App-Passwort.</li>
+  <li><span class="ui">Gerätename:</span> vergeben, auswählen <span class="ui">Was synchronisiert wird</span>, dann <span class="ui">Jetzt synchronisieren</span>.</li>
+  <li>Beim ersten Abgleich zeigt Phos eine Vorschau, was hoch- und heruntergeladen wird. Erst nach deiner Bestätigung wird etwas geschrieben.</li>
+</ol>
+<p>Damit die Weboberfläche deine Bibeln lesen kann, müssen die Module in der Nextcloud liegen: entweder <span class="ui">Alle Module automatisch in die Nextcloud (braucht viel Speicherplatz)</span> ankreuzen oder einzelne Module in den Ordner <code>Phos/</code> legen.</p>
+
+<h2>Phos Mobile</h2>
+<ol>
+  <li>Menü → <span class="ui">Synchronisierung</span> → <span class="ui">Nextcloud</span>.</li>
+  <li>Server, Benutzername und am besten ein App-Passwort eintragen (Nextcloud → Persönliche Einstellungen → Sicherheit).</li>
+  <li>„Connect“, „Sync now“.</li>
+</ol>
+
+<h2>Browser</h2>
+<p>Nichts einzurichten: in der Nextcloud oben im App-Menü „Phos“ öffnen. Siehe <a href="nextcloud-web.html">Die Weboberfläche</a>.</p>
+
+<h2>Was synchronisiert wird</h2>
+<table>
+  <tr><th>Daten</th><th>Desktop</th><th>Mobile</th><th>Web</th></tr>
+  <tr><td>Lesezeichen, Notizen, Labels, Studienblätter</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Lesepläne und Fortschritt, Leseposition</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Arbeitsbereiche/Layouts, Einstellungen</td><td>✓</td><td>✓</td><td>–</td></tr>
+  <tr><td>Studienprojekte, Exegesen, Predigten</td><td>✓</td><td>lesen</td><td>✓ (Predigten schreiben, Projekte/Exegesen lesen)</td></tr>
+  <tr><td>Präsentationen, Literatur</td><td>✓</td><td>–</td><td>Präsentationen vorführen</td></tr>
+  <tr><td>Module, E-Books, Medien (Dateien unter <code>Phos/</code>)</td><td>✓</td><td>–</td><td>✓</td></tr>
+</table>
+<div class="note"><p><b>Offline ist normal.</b> Jedes Gerät merkt sich Änderungen und gleicht ab, sobald es wieder Verbindung hat. Der Server führt Änderungen feldweise zusammen, bei Texten auch zeilenweise. Was sich nicht zusammenführen lässt, wird als Konflikt aufbewahrt, nie verworfen.</p></div>
+</div>
+
+<div data-l="en">
+<p class="lead">Once the app is installed on your Nextcloud, connect each device once. After that, desktop, phone and browser work with the same data.</p>
+
+<h2>Phos Desktop</h2>
+<ol>
+  <li><span class="ui">Settings</span> → <span class="ui">Sync</span> → the Nextcloud sync button.</li>
+  <li>Enter the server address and sign in in the browser – Phos gets its own app password.</li>
+  <li>Name the device, choose what to sync, then sync now.</li>
+  <li>On the first sync Phos previews what will be uploaded and downloaded. Nothing is written until you confirm.</li>
+</ol>
+<p>For the web interface to read your Bibles, the modules must be in Nextcloud: either tick the option to put all modules into Nextcloud automatically (needs plenty of space) or place single modules in the <code>Phos/</code> folder.</p>
+
+<h2>Phos Mobile</h2>
+<ol>
+  <li>Menu → <span class="ui">Synchronisation</span> → <span class="ui">Nextcloud</span>.</li>
+  <li>Enter server, user name and preferably an app password (Nextcloud → Personal settings → Security).</li>
+  <li>“Connect”, “Sync now”.</li>
+</ol>
+
+<h2>Browser</h2>
+<p>Nothing to set up: open “Phos” from the Nextcloud app menu. See <a href="nextcloud-web.html">The web interface</a>.</p>
+
+<h2>What syncs</h2>
+<table>
+  <tr><th>Data</th><th>Desktop</th><th>Mobile</th><th>Web</th></tr>
+  <tr><td>Bookmarks, notes, labels, study pads</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Reading plans and progress, reading position</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Workspaces/layouts, settings</td><td>✓</td><td>✓</td><td>–</td></tr>
+  <tr><td>Study projects, exegeses, sermons</td><td>✓</td><td>read</td><td>✓ (write sermons, read projects/exegeses)</td></tr>
+  <tr><td>Presentations, literature</td><td>✓</td><td>–</td><td>present slides</td></tr>
+  <tr><td>Modules, e-books, media (files under <code>Phos/</code>)</td><td>✓</td><td>–</td><td>✓</td></tr>
+</table>
+<div class="note"><p><b>Offline is normal.</b> Every device remembers its changes and syncs as soon as it is connected again. The server merges changes field by field, and text line by line. Whatever can't be merged is kept as a conflict, never thrown away.</p></div>
+</div>

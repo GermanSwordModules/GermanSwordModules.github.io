@@ -1,0 +1,57 @@
+<h1><span data-l="de">Synchronisation</span><span data-l="en">Synchronisation</span></h1>
+
+<div data-l="de">
+<p class="lead">Menü → <span class="ui">Synchronisierung</span> bietet drei Wege. Alle sind freiwillig und gehen nur an einen Server, den du selbst einträgst.</p>
+<figure class="phone"><img src="{{ROOT}}assets/img/docs/mobile-synchub.webp" width="540" height="1200" alt="Synchronisierung" loading="lazy"></figure>
+<table>
+  <tr><th>Weg</th><th>Was</th><th>Mit wem</th></tr>
+  <tr><td><span class="ui">Nextcloud</span></td><td>Lesezeichen, Notizen, Labels, Lesepläne, Layouts, Einstellungen, Leseposition; Predigten und Projekte zum Lesen</td><td>Phos Desktop und Web</td></tr>
+  <tr><td><span class="ui">Phos-Ordner (WebDAV)</span></td><td>Lesezeichen und Labels</td><td>Phos Desktop über einen gemeinsamen Ordner</td></tr>
+  <tr><td><span class="ui">AndBible</span></td><td>Lesezeichen und Notizen, Arbeitsbereiche importieren</td><td>die AndBible-App</td></tr>
+</table>
+
+<h2>Nextcloud (empfohlen)</h2>
+<p>Voraussetzung ist die App Phos auf deiner Nextcloud (<a href="nextcloud-installation.html">Installation</a>).</p>
+<ol>
+  <li><span class="ui">Nextcloud</span> antippen.</li>
+  <li>„Server“ (z. B. <code>https://cloud.example.org</code>), „User name“ und „Password or app password“ eintragen. Am besten ein App-Passwort aus den Nextcloud-Sicherheitseinstellungen verwenden.</li>
+  <li>„Connect“, danach „Sync now“.</li>
+  <li>„Sync on start and when leaving the app“ eingeschaltet lassen, dann bleibt alles von selbst aktuell.</li>
+</ol>
+<div class="note warn"><p><b>Konflikte</b> – dieselbe Notiz auf zwei Geräten verschieden geändert – löst du in Phos Desktop oder in der Weboberfläche unter <span class="ui">Konflikte</span>. Das Handy zeigt sie an, entscheidet aber nicht.</p></div>
+<p><b>Schutz vor Versehen:</b> Löschst du auf dem Handy viele Einträge auf einmal, hält Phos das zunächst zurück und zeigt einen Hinweis. Erst „Delete them everywhere“ löscht sie auch auf dem Server und den anderen Geräten.</p>
+
+<h2>Phos-Ordner (WebDAV)</h2>
+<p>Ohne die Phos-App auf dem Server: „WebDAV folder URL“ eines Ordners eintragen (bei Nextcloud z. B. <code>https://cloud.example.org/remote.php/dav/files/NAME/PhosSync</code>), Benutzer und App-Passwort, „Save“, dann „Push now“ bzw. „Pull now“. In Phos Desktop zeigt der <a href="desktop-sync.html">Basisordner</a> auf denselben Ordner.</p>
+
+<h2>AndBible</h2>
+<p>Für den Austausch mit der AndBible-App: „Push now“ und „Pull now“ übertragen Lesezeichen und Notizen über die Sync-Ordner von AndBible. „Import workspaces from a folder…“ übernimmt AndBible-Arbeitsbereiche als Layouts.</p>
+</div>
+
+<div data-l="en">
+<p class="lead">Menu → <span class="ui">Synchronisation</span> offers three ways. All are optional and only talk to a server you enter yourself.</p>
+<figure class="phone"><img src="{{ROOT}}assets/img/docs/mobile-synchub.webp" width="540" height="1200" alt="Synchronisation" loading="lazy"></figure>
+<table>
+  <tr><th>Way</th><th>What</th><th>With whom</th></tr>
+  <tr><td><span class="ui">Nextcloud</span></td><td>bookmarks, notes, labels, reading plans, layouts, settings, reading position; sermons and projects to read</td><td>Phos Desktop and web</td></tr>
+  <tr><td><span class="ui">Phos folder (WebDAV)</span></td><td>bookmarks and labels</td><td>Phos Desktop through a shared folder</td></tr>
+  <tr><td><span class="ui">AndBible</span></td><td>bookmarks and notes, import workspaces</td><td>the AndBible app</td></tr>
+</table>
+
+<h2>Nextcloud (recommended)</h2>
+<p>You need the Phos app on your Nextcloud (<a href="nextcloud-installation.html">installation</a>).</p>
+<ol>
+  <li>Tap <span class="ui">Nextcloud</span>.</li>
+  <li>Enter “Server” (e.g. <code>https://cloud.example.org</code>), “User name” and “Password or app password”. Preferably use an app password from your Nextcloud security settings.</li>
+  <li>“Connect”, then “Sync now”.</li>
+  <li>Keep “Sync on start and when leaving the app” switched on and everything stays up to date by itself.</li>
+</ol>
+<div class="note warn"><p><b>Conflicts</b> – the same note changed differently on two devices – are resolved in Phos Desktop or in the web interface under <span class="ui">Conflicts</span>. The phone shows them but doesn't decide.</p></div>
+<p><b>Safety net:</b> if you delete many entries on the phone at once, Phos holds that back and shows a notice. Only “Delete them everywhere” deletes them on the server and your other devices too.</p>
+
+<h2>Phos folder (WebDAV)</h2>
+<p>Without the Phos app on the server: enter the “WebDAV folder URL” of a folder (on Nextcloud e.g. <code>https://cloud.example.org/remote.php/dav/files/NAME/PhosSync</code>), user and app password, “Save”, then “Push now” or “Pull now”. In Phos Desktop the <a href="desktop-sync.html">base folder</a> points at the same folder.</p>
+
+<h2>AndBible</h2>
+<p>To exchange with the AndBible app: “Push now” and “Pull now” transfer bookmarks and notes through AndBible's sync folders. “Import workspaces from a folder…” takes AndBible workspaces over as layouts.</p>
+</div>

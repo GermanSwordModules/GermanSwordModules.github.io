@@ -1,0 +1,65 @@
+<h1><span data-l="de">Synchronisierung</span><span data-l="en">Synchronisation</span></h1>
+
+<div data-l="de">
+<p class="lead">Phos hält deine Daten auf allen Geräten gleich – über deine eigene Nextcloud oder einen gemeinsamen Ordner, auch zusammen mit AndBible.</p>
+<p>Alles findest du unter <span class="ui">Einstellungen</span> → <span class="ui">Sync</span>.</p>
+
+<h2>Phos Nextcloud (empfohlen)</h2>
+<p>Die vollständige Synchronisation mit Phos Mobile und der Weboberfläche. Voraussetzung: Auf deiner Nextcloud ist die App „Phos“ installiert, siehe <a href="nextcloud-installation.html">Installation</a>.</p>
+<ol>
+  <li><span class="ui">Nextcloud-Synchronisierung …</span> öffnen.</li>
+  <li><span class="ui">Server-Adresse:</span> eintragen, dann <span class="ui">Im Browser anmelden …</span>. Phos erhält ein eigenes App-Passwort; dein Nextcloud-Passwort bleibt geheim.</li>
+  <li><span class="ui">Gerätename:</span> vergeben, z. B. „Arbeitszimmer“.</li>
+  <li>Unter <span class="ui">Was synchronisiert wird</span> auswählen. <span class="ui">Alle Module automatisch in die Nextcloud (braucht viel Speicherplatz)</span> legt zusätzlich deine Module ab, damit die Weboberfläche sie lesen kann.</li>
+  <li><span class="ui">Verbindung testen</span>, dann <span class="ui">Jetzt synchronisieren</span>. Beim ersten Mal zeigt Phos vorher an, was hoch- und heruntergeladen wird.</li>
+</ol>
+<p>Danach gleicht Phos automatisch ab: beim Start, nach Änderungen und beim Beenden. Offline zu sein ist kein Problem: Änderungen warten, bis die Verbindung wieder da ist.</p>
+<ul>
+  <li><span class="ui">Konflikte …</span>: wurde dasselbe auf zwei Geräten geändert, bewahrt der Server beide Fassungen auf. Hier wählst du, welche gilt.</li>
+  <li><span class="ui">Teilen …</span>: Sammlungen (z. B. ein Label mit Lesezeichen, ein Projekt, eine Präsentation) mit anderen Nextcloud-Nutzern, Gruppen oder Teams teilen. Siehe <a href="nextcloud-teilen.html">Teilen</a>.</li>
+  <li><span class="ui">Nur auf diesem Gerät …</span>: einzelne Dinge vom Abgleich ausnehmen.</li>
+</ul>
+
+<h2>AndBible</h2>
+<p>Phos tauscht Lesezeichen, Notizen, Labels und Arbeitsbereiche mit <a href="https://andbible.org/" rel="noopener">AndBible</a> aus, über die Sync-Ordner, die AndBible in einem Cloud-Ordner anlegt (z. B. Google Drive oder Nextcloud, auf dem Rechner per Desktop-Client gespiegelt).</p>
+<ol>
+  <li>In AndBible die Synchronisation einschalten.</li>
+  <li>In Phos <span class="ui">AndBible-Sync aktivieren (Lesezeichen + Arbeitsbereiche, Start/Beenden)</span> ankreuzen.</li>
+  <li><span class="ui">Basisordner:</span> den Ordner wählen, der die AndBible-Sync-Verzeichnisse enthält.</li>
+</ol>
+
+<h2>Phos-Ordner</h2>
+<p>Ohne Phos-Nextcloud-App geht es auch einfacher: Phos Desktop schreibt Lesezeichen und Labels in den Unterordner <code>phos-sync</code> des Basisordners. Zeigt Phos Mobile per <span class="ui">Phos-Ordner (WebDAV)</span> auf denselben Ordner, sehen beide dieselben Daten.</p>
+</div>
+
+<div data-l="en">
+<p class="lead">Phos keeps your data the same on every device – through your own Nextcloud or a shared folder, and together with AndBible.</p>
+<p>Everything is under <span class="ui">Settings</span> → <span class="ui">Sync</span>.</p>
+
+<h2>Phos Nextcloud (recommended)</h2>
+<p>The complete sync with Phos Mobile and the web interface. Requirement: the “Phos” app is installed on your Nextcloud, see <a href="nextcloud-installation.html">Installation</a>.</p>
+<ol>
+  <li>Open the Nextcloud sync dialog (<span class="ui">Nextcloud-Synchronisierung …</span>).</li>
+  <li>Enter the server address, then sign in in the browser. Phos gets its own app password; your Nextcloud password stays secret.</li>
+  <li>Give the device a name, e.g. “Study”.</li>
+  <li>Choose what to sync. The option to put all modules into Nextcloud automatically (needs plenty of space) also stores your modules there so the web interface can read them.</li>
+  <li>Test the connection, then sync now. The first time, Phos shows beforehand what will be uploaded and downloaded.</li>
+</ol>
+<p>After that Phos syncs automatically: on start, after changes and on exit. Being offline is fine: changes wait until the connection is back.</p>
+<ul>
+  <li><b>Conflicts:</b> if the same thing was changed on two devices, the server keeps both versions. Choose which one wins.</li>
+  <li><b>Share:</b> share collections (e.g. a label with bookmarks, a project, a presentation) with other Nextcloud users, groups or teams. See <a href="nextcloud-teilen.html">Sharing</a>.</li>
+  <li><b>Only on this device:</b> exclude single items from syncing.</li>
+</ul>
+
+<h2>AndBible</h2>
+<p>Phos exchanges bookmarks, notes, labels and workspaces with <a href="https://andbible.org/" rel="noopener">AndBible</a> through the sync folders AndBible creates in a cloud folder (e.g. Google Drive or Nextcloud, mirrored on your computer by the desktop client).</p>
+<ol>
+  <li>Turn on sync in AndBible.</li>
+  <li>In Phos tick <span class="ui">Enable AndBible sync (bookmarks + workspaces, start/exit)</span>.</li>
+  <li><span class="ui">Base folder:</span> choose the folder that contains the AndBible sync directories.</li>
+</ol>
+
+<h2>Phos folder</h2>
+<p>Without the Phos Nextcloud app there is a simpler way: Phos Desktop writes bookmarks and labels into the <code>phos-sync</code> subfolder of the base folder. Point Phos Mobile's <span class="ui">Phos folder (WebDAV)</span> at the same folder and both see the same data.</p>
+</div>
