@@ -31,6 +31,9 @@ PAGES = {
     "modules": ("Modulkatalog · " + BRAND, "Module catalogue · " + BRAND,
                 "Katalog aller German Sword Modules: Bibeln, Kommentare, Lexika, Bücher, Karten und Lesepläne für AndBible, BibleTime, Xiphos und Phos.",
                 "modules", '<script src="{{ROOT}}assets/catalog.js" defer></script>'),
+    "sources": ("Quellen & Lizenzen · " + BRAND, "Sources & licences · " + BRAND,
+                "Woher die Daten in Phos kommen: Grundtexte, Interlinear, Synopse, Atlas, Personen und Orte aus freien Projekten und offenen Datensätzen, mit Lizenzen.",
+                "sources", ""),
     "contribute": ("Mitmachen · " + BRAND, "Contribute · " + BRAND,
                    "Fehler melden, Korrektur lesen, Module bauen: so hilfst du bei den German Sword Modules und bei Phos.",
                    "contribute", ""),
@@ -60,7 +63,7 @@ DOCS = [
     ("nextcloud-teilen", "nextcloud", "Teilen, Konflikte, Geräte", "Sharing, conflicts, devices"),
 ]
 GROUPS = {"desktop": "Phos Desktop", "mobile": "Phos Mobile", "nextcloud": "Phos Nextcloud"}
-NAV_IDS = ["index", "phos", "features", "docs", "modules", "contribute"]
+NAV_IDS = ["index", "phos", "features", "docs", "modules", "contribute", "sources"]
 
 
 def bil(de, en):
