@@ -97,8 +97,12 @@ sudo -u www-data php ../occ app:enable phos</pre>
 </ul>
 <p>Die Bibeltexte liest die App direkt in PHP aus den SWORD-Moduldateien, auch verschlüsselte Module mit hinterlegtem Schlüssel.</p>
 
+<h2>Satzanalyse-Daten</h2>
+<p>Für <span class="ui">Satzbau</span> und <span class="ui">Interlinear</span> braucht Phos die Satzanalyse-Daten von Macula (Clear Bible, CC BY 4.0, 14 MB). Sie sind nicht im Archiv. Öffnet jemand eine dieser Funktionen zum ersten Mal, sieht ein Admin den Knopf <span class="ui">Herunterladen</span>; der Server holt die Daten dann selbst und legt sie im App-Datenordner ab, wo sie Updates überstehen. Server ohne Internetzugang: die Datei <code>phos-data-syntax-1.tar</code> von den <a href="https://github.com/GermanSwordModules/Phos-Nextcloud/releases" rel="noopener">Releases</a> holen und über <span class="ui">Datei hochladen</span> einspielen oder auf dem Server</p>
+<pre>sudo -u www-data php occ phos:data install --file=phos-data-syntax-1.tar</pre>
+
 <h2>Aktualisieren</h2>
-<p>Neues Archiv über das alte entpacken; Nextcloud führt nötige Datenbank-Änderungen beim nächsten Aufruf bzw. mit <code>occ upgrade</code> aus.</p>
+<p>Neues Archiv über das alte entpacken; Nextcloud führt nötige Datenbank-Änderungen beim nächsten Aufruf bzw. mit <code>occ upgrade</code> aus. Bleibt die Versionsnummer gleich (Testversionen), PHP danach einmal neu starten – sonst kennt Nextcloud neue Schnittstellen der App noch nicht.</p>
 </div>
 
 <div data-l="en">
@@ -129,8 +133,12 @@ sudo -u www-data php ../occ app:enable phos</pre>
 </ul>
 <p>The app reads Bible texts directly in PHP from the SWORD module files, including encrypted modules with a stored key.</p>
 
+<h2>Sentence analysis data</h2>
+<p><span class="ui">Sentence structure</span> and <span class="ui">Interlinear</span> need the Macula sentence analysis data (Clear Bible, CC BY 4.0, 14 MB). It is not in the archive. The first time someone opens one of these features, an admin sees a <span class="ui">Download</span> button; the server then fetches the data itself and keeps it in the app data folder, where it survives updates. Servers without internet access: get <code>phos-data-syntax-1.tar</code> from the <a href="https://github.com/GermanSwordModules/Phos-Nextcloud/releases" rel="noopener">releases</a> and use <span class="ui">Upload the file</span>, or run on the server</p>
+<pre>sudo -u www-data php occ phos:data install --file=phos-data-syntax-1.tar</pre>
+
 <h2>Updating</h2>
-<p>Unpack the new archive over the old one; Nextcloud applies any database changes on the next request or with <code>occ upgrade</code>.</p>
+<p>Unpack the new archive over the old one; Nextcloud applies any database changes on the next request or with <code>occ upgrade</code>. If the version number stays the same (test builds), restart PHP once afterwards – otherwise Nextcloud does not know the app's new endpoints yet.</p>
 </div>
 <div class="pager"><a class="prev" href="mobile-einstellungen.html"><small><span data-l="de">Zurück</span><span data-l="en">Previous</span></small><span data-l="de">Einstellungen &amp; Grenzen</span><span data-l="en">Settings &amp; limits</span></a><a class="next" href="nextcloud-einrichten.html"><small><span data-l="de">Weiter</span><span data-l="en">Next</span></small><span data-l="de">Geräte verbinden</span><span data-l="en">Connecting devices</span></a></div></article></div></main>
 <footer class="site-footer">
