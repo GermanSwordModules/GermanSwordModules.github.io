@@ -6,6 +6,13 @@
 <title>Mitmachen · Phos φῶς</title>
 <meta name="title-de" content="Mitmachen · Phos φῶς">
 <meta name="title-en" content="Contribute · Phos φῶς">
+<meta name="title-sv" content="Delta · Phos φῶς">
+<meta name="title-sw" content="Changia · Phos φῶς">
+<link rel="alternate" hreflang="de" href="https://germanswordmodules.github.io/contribute.html?lang=de">
+<link rel="alternate" hreflang="en" href="https://germanswordmodules.github.io/contribute.html?lang=en">
+<link rel="alternate" hreflang="sv" href="https://germanswordmodules.github.io/contribute.html?lang=sv">
+<link rel="alternate" hreflang="sw" href="https://germanswordmodules.github.io/contribute.html?lang=sw">
+<link rel="alternate" hreflang="x-default" href="https://germanswordmodules.github.io/contribute.html">
 <meta name="description" content="Fehler melden, Korrektur lesen, Module bauen: so hilfst du bei den German Sword Modules und bei Phos.">
 <meta property="og:title" content="Mitmachen · Phos φῶς">
 <meta property="og:description" content="Fehler melden, Korrektur lesen, Module bauen: so hilfst du bei den German Sword Modules und bei Phos.">
@@ -13,28 +20,28 @@
 <meta name="theme-color" content="#0b7a75">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/style.css">
-<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='de'&&l!=='en')l=/^de\b/i.test(navigator.language||'de')?'de':'en';d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
+<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(!/^(de|en|sv|sw)$/.test(l||'')){l=(navigator.language||'de').slice(0,2).toLowerCase();if(!/^(de|en|sv|sw)$/.test(l))l='en'}d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
 <script src="assets/site.js" defer></script>
 
 </head>
 <body>
-<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span></a>
+<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span><span data-l="sv">Hoppa till innehållet</span><span data-l="sw">Ruka hadi kwenye maudhui</span></a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">
       <span class="logo"><img src="assets/img/phos-icon.png" width="38" height="38" alt=""></span>
-      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span></small></span>
+      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span><span data-l="sv">App &amp; extra moduler</span><span data-l="sw">Programu &amp; moduli za ziada</span></small></span>
     </a>
     <nav class="nav" id="nav" aria-label="Hauptnavigation">
-      <a href="index.html"><span data-l="de">Start</span><span data-l="en">Home</span></a>
+      <a href="index.html"><span data-l="de">Start</span><span data-l="en">Home</span><span data-l="sv">Start</span><span data-l="sw">Mwanzo</span></a>
       <a href="phos.html">Phos</a>
-      <a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a>
-      <a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a>
-      <a href="modules.html"><span data-l="de">Module</span><span data-l="en">Modules</span></a>
-      <a href="contribute.html" aria-current="page"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a>
+      <a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a>
+      <a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a>
+      <a href="modules.html"><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></a>
+      <a href="contribute.html" aria-current="page"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a>
     </nav>
     <div class="tools">
-      <button type="button" id="lang-btn" class="icon-btn" aria-label="Switch to English">EN</button>
+      <select id="lang-sel" class="icon-btn lang-sel" aria-label="Sprache · Language · Språk · Lugha"><option value="de">DE</option><option value="en">EN</option><option value="sv">SV</option><option value="sw">SW</option></select>
       <button type="button" id="theme-btn" class="icon-btn" data-t="theme" aria-label="Darstellung wechseln">◐</button>
       <button type="button" id="menu-btn" class="icon-btn menu-btn" data-t="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
     </div>
@@ -44,9 +51,9 @@
 <section class="hero" style="padding-bottom:8px">
   <div class="wrap" style="grid-template-columns:1fr">
     <div>
-      <div class="eyebrow"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></div>
-      <h1><span data-l="de">Gemeinsam besser lesen</span><span data-l="en">Better texts, together</span></h1>
-      <p class="lead"><span data-l="de">Die Module entstehen aus alten Drucken, Digitalisaten und freien Texten. Jede gemeldete Ungenauigkeit und jede Korrektur macht sie für alle Leserinnen und Leser zuverlässiger.</span><span data-l="en">The modules are made from old prints, scans and free texts. Every reported mistake and every correction makes them more reliable for all readers.</span></p>
+      <div class="eyebrow"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></div>
+      <h1><span data-l="de">Gemeinsam besser lesen</span><span data-l="en">Better texts, together</span><span data-l="sv">Bättre texter, tillsammans</span><span data-l="sw">Maandishi bora, kwa pamoja</span></h1>
+      <p class="lead"><span data-l="de">Die Module entstehen aus alten Drucken, Digitalisaten und freien Texten. Jede gemeldete Ungenauigkeit und jede Korrektur macht sie für alle Leserinnen und Leser zuverlässiger.</span><span data-l="en">The modules are made from old prints, scans and free texts. Every reported mistake and every correction makes them more reliable for all readers.</span><span data-l="sv">Modulerna bygger på gamla tryck, skanningar och fria texter. Varje rapporterat fel och varje rättelse gör dem mer tillförlitliga för alla läsare.</span><span data-l="sw">Moduli zimetengenezwa kutoka kwa machapisho ya zamani, picha za skana na maandishi huru. Kila kosa linaloripotiwa na kila sahihisho huzifanya ziaminike zaidi kwa wasomaji wote.</span></p>
     </div>
   </div>
 </section>
@@ -54,26 +61,26 @@
 <section class="section" style="padding-top:32px">
   <div class="wrap grid two" style="align-items:start">
     <div>
-      <h2><span data-l="de">Reifegrade</span><span data-l="en">Maturity levels</span></h2>
-      <div class="tier stable"><h3>Stable</h3><p data-l="de">Korrektur gelesen oder aus stabilen Quellen gebaut.</p><p data-l="en">Proofread or built from stable sources.</p></div>
-      <div class="tier"><h3>Alpha</h3><p data-l="de">Fertig, aber noch nicht sorgfältig Korrektur gelesen. Fehlende Verweise, Tippfehler oder OCR-Fehler sind möglich.</p><p data-l="en">Finished, but not yet carefully proofread. Missing links, typos or OCR errors are possible.</p></div>
-      <div class="tier beta"><h3>Beta</h3><p data-l="de">Ein erster Entwurf direkt nach der Texterkennung.</p><p data-l="en">A first draft straight after OCR.</p></div>
+      <h2><span data-l="de">Reifegrade</span><span data-l="en">Maturity levels</span><span data-l="sv">Mognadsnivåer</span><span data-l="sw">Viwango vya ukomavu</span></h2>
+      <div class="tier stable"><h3>Stable</h3><p data-l="de">Korrektur gelesen oder aus stabilen Quellen gebaut.</p><p data-l="en">Proofread or built from stable sources.</p><p data-l="sv">Korrekturläst eller byggt från stabila källor.</p><p data-l="sw">Zimesahihishwa au zimejengwa kutoka kwa vyanzo thabiti.</p></div>
+      <div class="tier"><h3>Alpha</h3><p data-l="de">Fertig, aber noch nicht sorgfältig Korrektur gelesen. Fehlende Verweise, Tippfehler oder OCR-Fehler sind möglich.</p><p data-l="en">Finished, but not yet carefully proofread. Missing links, typos or OCR errors are possible.</p><p data-l="sv">Färdigt men ännu inte noggrant korrekturläst. Saknade länkar, stavfel eller OCR-fel kan förekomma.</p><p data-l="sw">Zimekamilika, lakini bado hazijasahihishwa kwa makini. Viungo vinavyokosekana, makosa ya tahajia au makosa ya OCR yanawezekana.</p></div>
+      <div class="tier beta"><h3>Beta</h3><p data-l="de">Ein erster Entwurf direkt nach der Texterkennung.</p><p data-l="en">A first draft straight after OCR.</p><p data-l="sv">Ett första utkast direkt efter OCR.</p><p data-l="sw">Rasimu ya kwanza mara tu baada ya OCR.</p></div>
     </div>
     <div>
-      <h2><span data-l="de">So kannst du helfen</span><span data-l="en">How you can help</span></h2>
+      <h2><span data-l="de">So kannst du helfen</span><span data-l="en">How you can help</span><span data-l="sv">Så kan du hjälpa till</span><span data-l="sw">Jinsi unavyoweza kusaidia</span></h2>
       <ul class="checks">
         <li data-l="de"><strong>Fehler melden:</strong> ein Ticket mit Modulname und Stelle genügt.</li>
-        <li data-l="en"><strong>Report errors:</strong> a ticket with the module name and passage is enough.</li>
+        <li data-l="en"><strong>Report errors:</strong> a ticket with the module name and passage is enough.</li><li data-l="sv"><strong>Rapportera fel:</strong> ett ärende med modulnamn och ställe räcker.</li><li data-l="sw"><strong>Ripoti makosa:</strong> tiketi yenye jina la moduli na kifungu inatosha.</li>
         <li data-l="de"><strong>Selbst korrigieren:</strong> die OSIS/XML-Dateien unter <code>alpha/</code> oder <code>beta/</code> bearbeiten und einen Pull Request stellen.</li>
-        <li data-l="en"><strong>Fix it yourself:</strong> edit the OSIS/XML files under <code>alpha/</code> or <code>beta/</code> and open a pull request.</li>
+        <li data-l="en"><strong>Fix it yourself:</strong> edit the OSIS/XML files under <code>alpha/</code> or <code>beta/</code> and open a pull request.</li><li data-l="sv"><strong>Rätta själv:</strong> redigera OSIS/XML-filerna under <code>alpha/</code> eller <code>beta/</code> och öppna en pull request.</li><li data-l="sw"><strong>Sahihisha mwenyewe:</strong> hariri faili za OSIS/XML chini ya <code>alpha/</code> au <code>beta/</code> na ufungue pull request.</li>
         <li data-l="de"><strong>Korrektur lesen und testen:</strong> besonders gesucht für OCR-Texte in Fraktur und griechische Passagen, die als <code>x-ocr-unverified</code> markiert sind.</li>
-        <li data-l="en"><strong>Proofread and test:</strong> especially wanted for Fraktur OCR texts and Greek passages marked <code>x-ocr-unverified</code>.</li>
+        <li data-l="en"><strong>Proofread and test:</strong> especially wanted for Fraktur OCR texts and Greek passages marked <code>x-ocr-unverified</code>.</li><li data-l="sv"><strong>Korrekturläs och testa:</strong> särskilt efterfrågat för OCR-texter i frakturstil och grekiska ställen märkta med <code>x-ocr-unverified</code>.</li><li data-l="sw"><strong>Sahihisha na ujaribu:</strong> hasa kwa maandishi ya OCR ya herufi za Fraktur na vifungu vya Kigiriki vilivyowekwa alama <code>x-ocr-unverified</code>.</li>
         <li data-l="de"><strong>Quellen vorschlagen:</strong> gemeinfreie oder frei lizenzierte Texte, die als Modul fehlen.</li>
-        <li data-l="en"><strong>Suggest sources:</strong> public-domain or freely licensed texts that are missing as a module.</li>
+        <li data-l="en"><strong>Suggest sources:</strong> public-domain or freely licensed texts that are missing as a module.</li><li data-l="sv"><strong>Föreslå källor:</strong> texter i allmän egendom eller med fri licens som ännu saknas som modul.</li><li data-l="sw"><strong>Pendekeza vyanzo:</strong> maandishi yaliyo huru kwa umma au yenye leseni huru ambayo bado hayapo kama moduli.</li>
       </ul>
       <div class="btn-row">
-        <a class="btn primary" href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Ticket öffnen</span><span data-l="en">Open a ticket</span></a>
-        <a class="btn ghost" href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte auf GitHub</span><span data-l="en">Sources on GitHub</span></a>
+        <a class="btn primary" href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Ticket öffnen</span><span data-l="en">Open a ticket</span><span data-l="sv">Öppna ett ärende</span><span data-l="sw">Fungua tiketi</span></a>
+        <a class="btn ghost" href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte auf GitHub</span><span data-l="en">Sources on GitHub</span><span data-l="sv">Källtexter på GitHub</span><span data-l="sw">Vyanzo kwenye GitHub</span></a>
       </div>
     </div>
   </div>
@@ -82,16 +89,16 @@
 <section class="section alt">
   <div class="wrap grid two" style="align-items:start">
     <div>
-      <h2><span data-l="de">Module selbst bauen</span><span data-l="en">Build the modules yourself</span></h2>
-      <p class="muted"><span data-l="de">Das Repository enthält die Quelltexte und ein Skript, das alle Module mit den SWORD-Werkzeugen nach <code>build/</code> baut.</span><span data-l="en">The repository contains the sources and a script that builds every module with the SWORD tools into <code>build/</code>.</span></p>
+      <h2><span data-l="de">Module selbst bauen</span><span data-l="en">Build the modules yourself</span><span data-l="sv">Bygg modulerna själv</span><span data-l="sw">Jenga moduli mwenyewe</span></h2>
+      <p class="muted"><span data-l="de">Das Repository enthält die Quelltexte und ein Skript, das alle Module mit den SWORD-Werkzeugen nach <code>build/</code> baut.</span><span data-l="en">The repository contains the sources and a script that builds every module with the SWORD tools into <code>build/</code>.</span><span data-l="sv">Förrådet innehåller källtexterna och ett skript som bygger alla moduler med SWORD-verktygen till <code>build/</code>.</span><span data-l="sw">Hazina ina vyanzo na hati inayojenga kila moduli kwa zana za SWORD hadi kwenye <code>build/</code>.</span></p>
 <pre class="card" style="overflow-x:auto;font:14px/1.6 var(--mono);margin:0 0 16px"><code>git clone https://github.com/GermanSwordModules/GermanSwordModules.git
 cd GermanSwordModules
 ./buildAll.sh</code></pre>
-      <p class="small muted"><span data-l="de">Mehr zum Modulformat im</span><span data-l="en">More about the module format in the</span> <a href="https://wiki.crosswire.org/Main_Page" rel="noopener">CrossWire Wiki</a>.</p>
+      <p class="small muted"><span data-l="de">Mehr zum Modulformat im</span><span data-l="en">More about the module format in the</span><span data-l="sv">Mer om modulformatet i</span><span data-l="sw">Zaidi kuhusu muundo wa moduli katika</span> <a href="https://wiki.crosswire.org/Main_Page" rel="noopener">CrossWire Wiki</a>.</p>
     </div>
     <div>
-      <h2><span data-l="de">Phos weiterentwickeln</span><span data-l="en">Develop Phos</span></h2>
-      <p class="muted"><span data-l="de">Fehlerberichte, Übersetzungen und Code für Phos Desktop und Phos Mobile sind auf Codeberg willkommen, für Phos Nextcloud auf GitHub.</span><span data-l="en">Bug reports, translations and code for Phos Desktop and Phos Mobile are welcome on Codeberg, for Phos Nextcloud on GitHub.</span></p>
+      <h2><span data-l="de">Phos weiterentwickeln</span><span data-l="en">Develop Phos</span><span data-l="sv">Utveckla Phos</span><span data-l="sw">Endeleza Phos</span></h2>
+      <p class="muted"><span data-l="de">Fehlerberichte, Übersetzungen und Code für Phos Desktop und Phos Mobile sind auf Codeberg willkommen, für Phos Nextcloud auf GitHub.</span><span data-l="en">Bug reports, translations and code for Phos Desktop and Phos Mobile are welcome on Codeberg, for Phos Nextcloud on GitHub.</span><span data-l="sv">Felrapporter, översättningar och kod för Phos Desktop och Phos Mobile tas gärna emot på Codeberg, för Phos Nextcloud på GitHub.</span><span data-l="sw">Ripoti za hitilafu, tafsiri na msimbo kwa Phos Desktop na Phos Mobile zinakaribishwa kwenye Codeberg, kwa Phos Nextcloud kwenye GitHub.</span></p>
       <div class="btn-row">
         <a class="btn ghost" href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg: Phos</a>
         <a class="btn ghost" href="https://github.com/GermanSwordModules/Phos-Nextcloud" rel="noopener">GitHub: Phos Nextcloud</a>
@@ -102,15 +109,15 @@ cd GermanSwordModules
 
 <section class="section" id="sources">
   <div class="wrap">
-    <h2><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span></h2>
-    <p class="lead"><span data-l="de">Die Module bauen auf der Arbeit vieler auf, die Texte digitalisiert und frei zugänglich gemacht haben. Die genaue Vorlage und Lizenz steht bei jedem Modul im Katalog.</span><span data-l="en">The modules build on the work of many who digitised texts and made them freely available. The exact source and licence is given for each module in the catalogue.</span></p>
+    <h2><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span><span data-l="sv">Källor &amp; tack</span><span data-l="sw">Vyanzo &amp; shukrani</span></h2>
+    <p class="lead"><span data-l="de">Die Module bauen auf der Arbeit vieler auf, die Texte digitalisiert und frei zugänglich gemacht haben. Die genaue Vorlage und Lizenz steht bei jedem Modul im Katalog.</span><span data-l="en">The modules build on the work of many who digitised texts and made them freely available. The exact source and licence is given for each module in the catalogue.</span><span data-l="sv">Modulerna bygger på arbete av många som har digitaliserat texter och gjort dem fritt tillgängliga. Den exakta källan och licensen anges för varje modul i katalogen.</span><span data-l="sw">Moduli zinajengwa juu ya kazi ya wengi waliofanya maandishi kuwa ya kidijitali na kuyapatia watu bure. Chanzo na leseni kamili vimetajwa kwa kila moduli katika katalogi.</span></p>
     <div class="grid three" style="margin-top:24px">
-      <div class="card"><h3>lesekammer.de</h3><p class="small" data-l="de">Der größte Teil der Bücher und Predigten, gemeinfreie Texte aus der Glaubensstimme.</p><p class="small" data-l="en">Most of the books and sermons, public-domain texts from the Glaubensstimme.</p></div>
-      <div class="card"><h3>Sefaria</h3><p class="small" data-l="de">Mischna, Talmud Bavli und Midraschim im hebräischen Original.</p><p class="small" data-l="en">Mishnah, Talmud Bavli and midrashim in the Hebrew original.</p></div>
-      <div class="card"><h3>Bibliothek der Kirchenväter</h3><p class="small" data-l="de">Griechische Texte der Apostolischen Väter, Apologeten und Kirchenväter (bkv.unifr.ch).</p><p class="small" data-l="en">Greek texts of the Apostolic Fathers, apologists and church fathers (bkv.unifr.ch).</p></div>
-      <div class="card"><h3>CrossLoad</h3><p class="small" data-l="de">Kommentare, das Calwer Bibellexikon und Grafiken.</p><p class="small" data-l="en">Commentaries, the Calwer Bibellexikon and graphics.</p></div>
-      <div class="card"><h3><span data-l="de">Digitale Bibliotheken</span><span data-l="en">Digital libraries</span></h3><p class="small" data-l="de">archive.org, Digitale Bibliothek Mecklenburg-Vorpommern, Share_it Halle, Wikisource und zeno.org für Lexika und Atlanten.</p><p class="small" data-l="en">archive.org, Digitale Bibliothek Mecklenburg-Vorpommern, Share_it Halle, Wikisource and zeno.org for lexicons and atlases.</p></div>
-      <div class="card"><h3>LUKI e.V.</h3><p class="small" data-l="de">Hostet die Repositorien. Herzlichen Dank für die Unterstützung!</p><p class="small" data-l="en">Hosts the repositories. Many thanks for the support!</p><a class="more small" href="https://luki.org/" rel="noopener">luki.org →</a></div>
+      <div class="card"><h3>lesekammer.de</h3><p class="small" data-l="de">Der größte Teil der Bücher und Predigten, gemeinfreie Texte aus der Glaubensstimme.</p><p class="small" data-l="en">Most of the books and sermons, public-domain texts from the Glaubensstimme.</p><p class="small" data-l="sv">De flesta böcker och predikningar, texter i allmän egendom från Glaubensstimme.</p><p class="small" data-l="sw">Vitabu na mahubiri mengi, maandishi huru kwa umma kutoka Glaubensstimme.</p></div>
+      <div class="card"><h3>Sefaria</h3><p class="small" data-l="de">Mischna, Talmud Bavli und Midraschim im hebräischen Original.</p><p class="small" data-l="en">Mishnah, Talmud Bavli and midrashim in the Hebrew original.</p><p class="small" data-l="sv">Mishna, Talmud Bavli och midrasher på hebreiska i original.</p><p class="small" data-l="sw">Mishna, Talmud Bavli na midrashi katika Kiebrania asilia.</p></div>
+      <div class="card"><h3>Bibliothek der Kirchenväter</h3><p class="small" data-l="de">Griechische Texte der Apostolischen Väter, Apologeten und Kirchenväter (bkv.unifr.ch).</p><p class="small" data-l="en">Greek texts of the Apostolic Fathers, apologists and church fathers (bkv.unifr.ch).</p><p class="small" data-l="sv">Grekiska texter av de apostoliska fäderna, apologeterna och kyrkofäderna (bkv.unifr.ch).</p><p class="small" data-l="sw">Maandishi ya Kigiriki ya Mababa wa Kitume, watetezi wa imani na mababa wa kanisa (bkv.unifr.ch).</p></div>
+      <div class="card"><h3>CrossLoad</h3><p class="small" data-l="de">Kommentare, das Calwer Bibellexikon und Grafiken.</p><p class="small" data-l="en">Commentaries, the Calwer Bibellexikon and graphics.</p><p class="small" data-l="sv">Kommentarer, Calwer Bibellexikon och grafik.</p><p class="small" data-l="sw">Ufafanuzi, Calwer Bibellexikon na michoro.</p></div>
+      <div class="card"><h3><span data-l="de">Digitale Bibliotheken</span><span data-l="en">Digital libraries</span><span data-l="sv">Digitala bibliotek</span><span data-l="sw">Maktaba za kidijitali</span></h3><p class="small" data-l="de">archive.org, Digitale Bibliothek Mecklenburg-Vorpommern, Share_it Halle, Wikisource und zeno.org für Lexika und Atlanten.</p><p class="small" data-l="en">archive.org, Digitale Bibliothek Mecklenburg-Vorpommern, Share_it Halle, Wikisource and zeno.org for lexicons and atlases.</p><p class="small" data-l="sv">archive.org, Digitale Bibliothek Mecklenburg-Vorpommern, Share_it Halle, Wikisource och zeno.org för lexikon och atlaser.</p><p class="small" data-l="sw">archive.org, Digitale Bibliothek Mecklenburg-Vorpommern, Share_it Halle, Wikisource na zeno.org kwa kamusi na atlasi.</p></div>
+      <div class="card"><h3>LUKI e.V.</h3><p class="small" data-l="de">Hostet die Repositorien. Herzlichen Dank für die Unterstützung!</p><p class="small" data-l="en">Hosts the repositories. Many thanks for the support!</p><p class="small" data-l="sv">Är värd för förråden. Stort tack för stödet!</p><p class="small" data-l="sw">Inahifadhi hazina. Asante sana kwa msaada!</p><a class="more small" href="https://luki.org/" rel="noopener">luki.org →</a></div>
     </div>
   </div>
 </section>
@@ -122,11 +129,11 @@ cd GermanSwordModules
         <a class="brand" href="index.html"><span class="logo"><img src="assets/img/phos-icon.png" width="38" height="38" alt=""></span><span>Phos <span class="greek">φῶς</span></span></a>
         <p style="margin-top:12px">
           <span data-l="de">Freie Bibelstudien-Software und deutsche SWORD-Module aus gemeinfreien und frei lizenzierten Quellen.</span>
-          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span>
+          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span><span data-l="sv">Fri programvara för bibelstudier och tyska SWORD-moduler från källor i allmän egendom eller med fri licens.</span><span data-l="sw">Programu huru ya kujifunza Biblia na moduli za SWORD za Kijerumani kutoka vyanzo huru kwa umma au vyenye leseni huru.</span>
         </p>
         <p class="small">
-          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span>
-          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span>
+          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span><span data-l="sv">Modulerna har vänligen fått sin plats hos</span><span data-l="sw">Moduli zinahifadhiwa kwa hisani na</span>
+          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span><span data-l="sv">Tack!</span><span data-l="sw">Asante!</span>
         </p>
       </div>
       <div>
@@ -135,26 +142,26 @@ cd GermanSwordModules
           <li><a href="phos.html#desktop">Phos Desktop</a></li>
           <li><a href="phos.html#mobile">Phos Mobile</a></li>
           <li><a href="phos.html#nextcloud">Phos Nextcloud</a></li>
-          <li><a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a></li>
-          <li><a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a></li>
-          <li><a href="sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span></a></li>
+          <li><a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a></li>
+          <li><a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a></li>
+          <li><a href="sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span><span data-l="sv">Källor &amp; licenser</span><span data-l="sw">Vyanzo &amp; leseni</span></a></li>
           <li><a href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg</a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Module</span><span data-l="en">Modules</span></h4>
+        <h4><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></h4>
         <ul>
-          <li><a href="modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span></a></li>
-          <li><a href="modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span></a></li>
+          <li><a href="modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span><span data-l="sv">Katalog</span><span data-l="sw">Katalogi</span></a></li>
+          <li><a href="modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span><span data-l="sv">Installation</span><span data-l="sw">Usakinishaji</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span><span data-l="sv">Källor</span><span data-l="sw">Vyanzo</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span><span data-l="sv">Rapportera ett fel</span><span data-l="sw">Ripoti kosa</span></a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span></h4>
+        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span><span data-l="sv">Mer</span><span data-l="sw">Zaidi</span></h4>
         <ul>
-          <li><a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a></li>
-          <li><a href="contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span></a></li>
+          <li><a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a></li>
+          <li><a href="contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span><span data-l="sv">Källor &amp; tack</span><span data-l="sw">Vyanzo &amp; shukrani</span></a></li>
           <li><a href="https://crosswire.org/sword/" rel="noopener">The SWORD Project</a></li>
           <li><a href="https://wiki.crosswire.org/Main_Page" rel="noopener">CrossWire Wiki</a></li>
         </ul>
@@ -162,7 +169,7 @@ cd GermanSwordModules
     </div>
     <div class="copyright">
       <span data-l="de">Phos ist freie Software (AGPLv3 / GPLv2). Die Lizenz jedes Moduls steht im Katalog.</span>
-      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span>
+      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span><span data-l="sv">Phos är fri programvara (AGPLv3 / GPLv2). Varje moduls licens anges i katalogen.</span><span data-l="sw">Phos ni programu huru (AGPLv3 / GPLv2). Leseni ya kila moduli imeorodheshwa katika katalogi.</span>
     </div>
   </div>
 </footer>

@@ -32,6 +32,36 @@
       origin: "Original source", close: "Close", permission: "by permission", other: "see module",
       variants: "Also published as:", revised: "revised edition",
       hint: "The easiest way to install is via the repository in Phos, AndBible, BibleTime or Xiphos."
+    },
+    sv: {
+      kinds: { all: "Alla", bible: "Biblar", commentary: "Kommentarer", dictionary: "Ordböcker", book: "Böcker",
+        readingplan: "Läsplaner", map: "Kartor", images: "Bilder" },
+      kind1: { bible: "Bibel", commentary: "Kommentar", dictionary: "Ordbok", book: "Bok", readingplan: "Läsplan", map: "Karta", images: "Bilder" },
+      langs: { de: "Tyska", grc: "Forngrekiska", hbo: "Hebreiska", en: "Engelska", fa: "Persiska" },
+      allRepos: "Alla stadier", allLangs: "Alla språk", allLic: "Alla licenser",
+      sortTitle: "Efter titel", sortAuthor: "Efter författare",
+      shown: function (n, t) { return n === t ? t.toLocaleString("sv-SE") + " moduler" : n.toLocaleString("sv-SE") + " av " + t.toLocaleString("sv-SE") + " moduler"; },
+      more: "Visa fler", none: "Inga moduler hittades. Ändra sökningen eller filtren.",
+      module: "Modulnamn", type: "Typ", stage: "Stadium", lang: "Språk", version: "Version", license: "Licens",
+      strongs: "Strongs nummer", yes: "ja", download: "Ladda ner paket (.zip)", sources: "Källtext (OSIS/XML)",
+      origin: "Förlaga", close: "Stäng", permission: "med tillstånd", other: "se modulen",
+      variants: "Även publicerad som:", revised: "reviderad utgåva",
+      hint: "Enklast installerar du via förrådet i Phos, AndBible, BibleTime eller Xiphos."
+    },
+    sw: {
+      kinds: { all: "Zote", bible: "Biblia", commentary: "Ufafanuzi", dictionary: "Kamusi", book: "Vitabu",
+        readingplan: "Mipango ya kusoma", map: "Ramani", images: "Picha" },
+      kind1: { bible: "Biblia", commentary: "Ufafanuzi", dictionary: "Kamusi", book: "Kitabu", readingplan: "Mpango wa kusoma", map: "Ramani", images: "Picha" },
+      langs: { de: "Kijerumani", grc: "Kigiriki cha kale", hbo: "Kiebrania", en: "Kiingereza", fa: "Kiajemi" },
+      allRepos: "Hatua zote", allLangs: "Lugha zote", allLic: "Leseni zote",
+      sortTitle: "Kwa kichwa", sortAuthor: "Kwa mwandishi",
+      shown: function (n, t) { return n === t ? "Moduli " + t.toLocaleString("sw-TZ") : "Moduli " + n.toLocaleString("sw-TZ") + " kati ya " + t.toLocaleString("sw-TZ"); },
+      more: "Onyesha zaidi", none: "Hakuna moduli zilizopatikana. Badilisha utafutaji au vichujio.",
+      module: "Jina la moduli", type: "Aina", stage: "Hatua", lang: "Lugha", version: "Toleo", license: "Leseni",
+      strongs: "Namba za Strong", yes: "ndiyo", download: "Pakua kifurushi (.zip)", sources: "Msimbo chanzo (OSIS/XML)",
+      origin: "Chanzo asili", close: "Funga", permission: "kwa ruhusa", other: "tazama moduli",
+      variants: "Pia imechapishwa kama:", revised: "toleo lililorekebishwa",
+      hint: "Njia rahisi zaidi ya kusakinisha ni kupitia hazina katika Phos, AndBible, BibleTime au Xiphos."
     }
   };
   var KIND_ORDER = ["all", "bible", "commentary", "dictionary", "readingplan", "map", "images", "book"];
@@ -39,7 +69,7 @@
 
   var all = [], view = [], shown = 0, state = { q: "", kind: "all", repo: "", lang: "", lic: "", sort: "title" };
   var $ = function (id) { return document.getElementById(id); };
-  function S() { return L[PhosSite.lang()] || L.de; }
+  function S() { return L[PhosSite.lang()] || L.en; }
   function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss"); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : ""; }

@@ -1,0 +1,143 @@
+<h1><span data-l="de">Eigene Module für Phos</span><span data-l="en">Your own modules for Phos</span></h1>
+
+<div data-l="de">
+<p class="lead">Phos liest gewöhnliche SWORD-Module. Ein paar zusätzliche Zeilen in der <code>.conf</code> schalten Phos-Funktionen frei – Liturgien für die Gebetszeit, Lesepläne, eigene Ordner in der Bibliothek und Literaturangaben. Andere SWORD-Programme ignorieren diese Zeilen; das Modul bleibt überall nutzbar.</p>
+
+<h2>Ein Modul lokal testen</h2>
+<ol>
+  <li>Modul mit den üblichen SWORD-Werkzeugen bauen: <code>osis2mod</code> für Bibeln und Kommentare, <code>xml2gbs</code> für Bücher (Genbooks), <code>imp2ld</code> bzw. <code>tei2mod</code> für Lexika.</li>
+  <li>Die <code>.conf</code> nach <code>~/.sword/mods.d/</code> (Windows: <code>%APPDATA%\Sword\mods.d\</code>), die Daten in den Ordner, den <code>DataPath=</code> nennt.</li>
+  <li>Phos neu starten. Das Buch erscheint in der Bibliothek unter seiner Sprache und Kategorie.</li>
+</ol>
+<div class="note"><p>Häufige Stolpersteine: Der Name in eckigen Klammern der <code>.conf</code> ist der Modulname; der Dateiname darf abweichen. <code>DataPath</code> muss zum tatsächlichen Ordner passen (Groß- und Kleinschreibung!). Fußnoten in OSIS-Bibeln brauchen <code>GlobalOptionFilter=OSISFootnotes</code>, sonst fehlt der Fußnotentext.</p></div>
+
+<h2>Bibliothek: Ordner und Gruppen</h2>
+<p>Unter jeder Sprache legt Phos Ordner an, damit lange Listen übersichtlich bleiben:</p>
+<ul>
+  <li><code>PhosLibraryGroup=Name</code> legt das Modul in den Ordner <i>Name</i> – die ausdrückliche Wahl des Autors.</li>
+  <li><code>PhosLiturgy=1</code> oder <code>LCSH=Divine office.</code> legt es in den Ordner „Liturgie“.</li>
+  <li>Ohne Angabe gruppiert Phos selbst, sobald mindestens drei Module einer Sprache zusammenpassen: nach <b>Autor</b> (<code>Description=</code> bis zum ersten „: “, z. B. <i>Agricola Johann: …</i>), nach <b>Reihe</b> (bis zum ersten „ – “, z. B. <i>Evangelisches Gesangbuch – …</i>) oder nach der <b>Gattung</b> aus einem einzelnen LCSH-Schlagwort (Predigten, Lieder, Andachten, Kirchenväter).</li>
+</ul>
+<p>Phos Mobile und die Weboberfläche bilden dieselben Ordner nach denselben Regeln.</p>
+
+<h2>Literaturangaben: <code>Bibl_*</code></h2>
+<p>Damit Phos ein Buch korrekt zitieren kann, trägt die <code>.conf</code> die Angaben der gedruckten Vorlage:</p>
+<pre><code>Bibl_Type=book
+Bibl_Author=Schlatter, Adolf
+Bibl_Title=Erläuterungen zum Neuen Testament
+Bibl_Volume=1
+Bibl_Location=Stuttgart
+Bibl_Publisher=Calwer
+Bibl_Year=1908
+Bibl_CiteKey=schlatter1908erl</code></pre>
+<p>Weitere Felder: <code>Bibl_Editor</code>, <code>Bibl_Edition</code>, <code>Bibl_Series</code>, <code>Bibl_ShortTitle</code>, <code>Bibl_OrigYear</code>, <code>Bibl_ISBN</code>, <code>Bibl_DOI</code>, <code>Bibl_URL</code>, <code>Bibl_UrlDate</code>, <code>Bibl_Language</code>, <code>Bibl_Copyright</code>, <code>Bibl_Note</code>. Was Nutzer selbst ergänzen, speichert Phos daneben als <code>.bib</code>, ohne das Modul zu verändern.</p>
+
+<h2>Lesepläne</h2>
+<p>Phos liest Lesepläne im Format von AndBible: ein kleines Modul mit</p>
+<pre><code>Category=And Bible
+AndBibleProvidesReadingPlan=MeinPlan.properties</code></pre>
+<p>und einer Datei <code>MeinPlan.properties</code> mit einer Zeile pro Tag:</p>
+<pre><code>1=Gen.1, Gen.2, Gen.3
+2=Gen.4, Gen.5, Ps.1
+3=Gen.6-Gen.8</code></pre>
+<p>Stellen werden als OSIS-Verweise geschrieben, mehrere durch Komma getrennt. Für Pläne, die an ein Kalenderdatum gebunden sind (wie die Losungen), setzt man <code>AndBibleReadingPlanDateBased=true</code>; Phos zeigt dann den Tag des Kalenders statt des nächsten offenen Tages. Solche Module erscheinen nicht in der Bibliothek, sondern im Werkzeug <span class="ui">Leseplan / Tagesandacht</span>, auf der Startseite und in Phos Mobile.</p>
+
+<h2>Liturgien für die Gebetszeit</h2>
+<p>Die Gebetszeit zeigt eine Liturgie passend zu Tag, Tageszeit und Kirchenjahr. Sie kommt aus einem gewöhnlichen Genbook (<code>ModDrv=RawGenBook</code>, OSIS-Quelle, gebaut mit <code>xml2gbs</code>) mit zwei Besonderheiten:</p>
+<ol>
+  <li>der Zeile <code>PhosLiturgy=1</code>, dazu optional <code>PhosLiturgyTimes=Morgens,Mittags,Abends</code> und <code>PhosLiturgyWork=…</code> (gleiche Kennung in allen Übersetzungen eines Werks – Phos wählt dann die Fassung in der Sprache der Oberfläche);</li>
+  <li>einem Schlüsselbaum, aus dem Phos abliest, <b>wann</b> ein Eintrag gilt. Der speziellste passende Eintrag gewinnt:</li>
+</ol>
+<table>
+  <tr><th>Pfad</th><th>gilt für</th></tr>
+  <tr><td><code>/Datum/2027_04_01/Morgens</code></td><td>genau einen Kalendertag</td></tr>
+  <tr><td><code>/Datum/12_24/Abends</code></td><td>einen Tag in jedem Jahr</td></tr>
+  <tr><td><code>/Kirchenjahr/karfreitag/Mittags</code></td><td>einen Sonn- oder Feiertag des Kirchenjahres</td></tr>
+  <tr><td><code>/Kirchenjahr/advent_2/Mittwoch/Abends</code></td><td>einen Werktag in der Woche nach diesem Sonntag</td></tr>
+  <tr><td><code>/Woche/Freitag/Nachts</code></td><td>einen Wochentag (Wochenkreis)</td></tr>
+  <tr><td><code>/Allgemein/Morgens</code></td><td>jeden Tag</td></tr>
+</table>
+<p>Zeiten heißen immer <code>Morgens</code>, <code>Mittags</code>, <code>Abends</code>, <code>Nachts</code>, Wochentage <code>Montag</code> … <code>Sonntag</code> – auch in Büchern anderer Sprachen; Phos übersetzt die Anzeige. Kirchenjahr-Kennungen schreiben sich mit Unterstrich (<code>advent_1</code>, <code>trinitatis_12</code>).</p>
+<p>Im Text sagen einfache OSIS-Auszeichnungen, wer spricht und wo etwas eingefügt wird: <code>&lt;l type="x-leader"&gt;</code> für die Leitung, <code>&lt;l type="x-all"&gt;</code> für die Antwort aller (fett), <code>&lt;p type="x-rubric"&gt;</code> für Regieanweisungen wie <i>Stille</i> (rot, kursiv), <code>&lt;p type="x-phos-reading"&gt;</code> für den Platz der Tageslesung und <code>&lt;p type="x-phos-intercession"&gt;</code> für die Fürbitten aus der Gebetsliste. Die Quelle muss <b>gültiges OSIS 2.1.1</b> sein; eigene Werte für <code>type</code> beginnen deshalb mit <code>x-</code>. Ein vollständiges Beispiel mit allen Ebenen ist das Modul <i>Lichtteilchen</i> in den German Sword Modules. Andere SWORD-Programme zeigen eine Liturgie als normales Buch mit Inhaltsverzeichnis.</p>
+
+<h2>Bilder, Karten, Cover</h2>
+<ul>
+  <li>Bilder in Büchern und Lexika: als Dateien im Datenordner des Moduls ablegen und im Text verlinken. Phos zeigt sie an und kann sie als Folie übernehmen.</li>
+  <li>Karten: Atlas-Module mit Kartenbildern bekommen per Rechtsklick in der Bibliothek <span class="ui">Kartenindex per OCR erstellen…</span>. Phos erkennt dann Ortsnamen auf den Karten und macht sie anklickbar.</li>
+  <li>Ein Cover (<code>cover.jpg</code> oder <code>cover.png</code> im Datenordner) erscheint als Symbol in der Bibliothek und im Katalog.</li>
+</ul>
+
+<h2>Veröffentlichen</h2>
+<p>Für die German Sword Modules gilt: freie Lizenz, Quelle und Änderungen in <code>About=</code>, eine <code>DistributionLicense=</code>. Wie du ein Modul einreichst, steht unter <a href="{{ROOT}}contribute.html">Mitmachen</a>.</p>
+</div>
+
+<div data-l="en">
+<p class="lead">Phos reads ordinary SWORD modules. A few extra lines in the <code>.conf</code> switch on Phos features – liturgies for prayer time, reading plans, folders of your own in the library and bibliographic data. Other SWORD programs ignore these lines; the module stays usable everywhere.</p>
+
+<h2>Testing a module locally</h2>
+<ol>
+  <li>Build the module with the usual SWORD tools: <code>osis2mod</code> for Bibles and commentaries, <code>xml2gbs</code> for books (genbooks), <code>imp2ld</code> or <code>tei2mod</code> for dictionaries.</li>
+  <li>Put the <code>.conf</code> into <code>~/.sword/mods.d/</code> (Windows: <code>%APPDATA%\Sword\mods.d\</code>) and the data into the folder named by <code>DataPath=</code>.</li>
+  <li>Restart Phos. The book appears in the library under its language and category.</li>
+</ol>
+<div class="note"><p>Common pitfalls: the name in square brackets in the <code>.conf</code> is the module name; the file name may differ. <code>DataPath</code> must match the real folder (case matters!). Footnotes in OSIS Bibles need <code>GlobalOptionFilter=OSISFootnotes</code>, otherwise the footnote text is missing.</p></div>
+
+<h2>Library: folders and groups</h2>
+<p>Below each language Phos creates folders so long lists stay manageable:</p>
+<ul>
+  <li><code>PhosLibraryGroup=Name</code> puts the module into the folder <i>Name</i> – the author's explicit choice.</li>
+  <li><code>PhosLiturgy=1</code> or <code>LCSH=Divine office.</code> puts it into the “Liturgy” folder.</li>
+  <li>Without either, Phos groups by itself once at least three modules of a language belong together: by <b>author</b> (<code>Description=</code> up to the first “: ”, e.g. <i>Agricola Johann: …</i>), by <b>series</b> (up to the first “ – ”, e.g. <i>Evangelisches Gesangbuch – …</i>) or by <b>genre</b> from a single LCSH subject (sermons, hymns, devotions, church fathers).</li>
+</ul>
+<p>Phos Mobile and the web interface build the same folders by the same rules.</p>
+
+<h2>Bibliographic data: <code>Bibl_*</code></h2>
+<p>For Phos to cite a book correctly the <code>.conf</code> carries the data of the printed source:</p>
+<pre><code>Bibl_Type=book
+Bibl_Author=Schlatter, Adolf
+Bibl_Title=Erläuterungen zum Neuen Testament
+Bibl_Volume=1
+Bibl_Location=Stuttgart
+Bibl_Publisher=Calwer
+Bibl_Year=1908
+Bibl_CiteKey=schlatter1908erl</code></pre>
+<p>More fields: <code>Bibl_Editor</code>, <code>Bibl_Edition</code>, <code>Bibl_Series</code>, <code>Bibl_ShortTitle</code>, <code>Bibl_OrigYear</code>, <code>Bibl_ISBN</code>, <code>Bibl_DOI</code>, <code>Bibl_URL</code>, <code>Bibl_UrlDate</code>, <code>Bibl_Language</code>, <code>Bibl_Copyright</code>, <code>Bibl_Note</code>. What users add themselves Phos stores next to it as <code>.bib</code>, without changing the module.</p>
+
+<h2>Reading plans</h2>
+<p>Phos reads reading plans in AndBible's format: a small module with</p>
+<pre><code>Category=And Bible
+AndBibleProvidesReadingPlan=MyPlan.properties</code></pre>
+<p>and a file <code>MyPlan.properties</code> with one line per day:</p>
+<pre><code>1=Gen.1, Gen.2, Gen.3
+2=Gen.4, Gen.5, Ps.1
+3=Gen.6-Gen.8</code></pre>
+<p>Passages are OSIS references, several separated by commas. For plans bound to a calendar date (like the Moravian Daily Texts) set <code>AndBibleReadingPlanDateBased=true</code>; Phos then shows the calendar day instead of the next open day. Such modules do not appear in the library but in the <span class="ui">Reading plan / Daily devotion</span> tool, on the start page and in Phos Mobile.</p>
+
+<h2>Liturgies for prayer time</h2>
+<p>Prayer time shows a liturgy fitting the day, the time of day and the church year. It comes from an ordinary genbook (<code>ModDrv=RawGenBook</code>, OSIS source, built with <code>xml2gbs</code>) with two particularities:</p>
+<ol>
+  <li>the line <code>PhosLiturgy=1</code>, optionally with <code>PhosLiturgyTimes=Morgens,Mittags,Abends</code> and <code>PhosLiturgyWork=…</code> (the same id in every translation of a work – Phos then picks the version in the interface language);</li>
+  <li>a key tree from which Phos reads <b>when</b> an entry applies. The most specific matching entry wins:</li>
+</ol>
+<table>
+  <tr><th>Path</th><th>applies to</th></tr>
+  <tr><td><code>/Datum/2027_04_01/Morgens</code></td><td>exactly one calendar day</td></tr>
+  <tr><td><code>/Datum/12_24/Abends</code></td><td>one day every year</td></tr>
+  <tr><td><code>/Kirchenjahr/karfreitag/Mittags</code></td><td>a Sunday or feast of the church year</td></tr>
+  <tr><td><code>/Kirchenjahr/advent_2/Mittwoch/Abends</code></td><td>a weekday in the week after that Sunday</td></tr>
+  <tr><td><code>/Woche/Freitag/Nachts</code></td><td>a weekday (weekly cycle)</td></tr>
+  <tr><td><code>/Allgemein/Morgens</code></td><td>every day</td></tr>
+</table>
+<p>Times are always <code>Morgens</code>, <code>Mittags</code>, <code>Abends</code>, <code>Nachts</code> and weekdays <code>Montag</code> … <code>Sonntag</code> – in books of other languages too; Phos translates the display. Church-year ids use an underscore (<code>advent_1</code>, <code>trinitatis_12</code>).</p>
+<p>In the text, simple OSIS markup says who speaks and where something is inserted: <code>&lt;l type="x-leader"&gt;</code> for the leader, <code>&lt;l type="x-all"&gt;</code> for everyone's response (bold), <code>&lt;p type="x-rubric"&gt;</code> for rubrics such as <i>silence</i> (red, italic), <code>&lt;p type="x-phos-reading"&gt;</code> for the place of the reading of the day and <code>&lt;p type="x-phos-intercession"&gt;</code> for the intercessions from the prayer list. The source must be <b>valid OSIS 2.1.1</b>; that is why custom values for <code>type</code> begin with <code>x-</code>. A complete example with all levels is the <i>Lichtteilchen</i> module in the German Sword Modules. Other SWORD programs show a liturgy as an ordinary book with a table of contents.</p>
+
+<h2>Pictures, maps, covers</h2>
+<ul>
+  <li>Pictures in books and dictionaries: put the files into the module's data folder and link them in the text. Phos shows them and can take them over as slides.</li>
+  <li>Maps: atlas modules with map images get <span class="ui">Build map index via OCR…</span> by right-click in the library. Phos then recognises place names on the maps and makes them clickable.</li>
+  <li>A cover (<code>cover.jpg</code> or <code>cover.png</code> in the data folder) shows as the icon in the library and in the catalogue.</li>
+</ul>
+
+<h2>Publishing</h2>
+<p>For the German Sword Modules: a free licence, source and changes in <code>About=</code>, a <code>DistributionLicense=</code>. How to submit a module is described under <a href="{{ROOT}}contribute.html">Contribute</a>.</p>
+</div>

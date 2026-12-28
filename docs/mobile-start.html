@@ -6,6 +6,13 @@
 <title>Erste Schritte · Phos Mobile · Phos φῶς</title>
 <meta name="title-de" content="Erste Schritte · Phos Mobile · Phos φῶς">
 <meta name="title-en" content="Getting started · Phos Mobile · Phos φῶς">
+<meta name="title-sv" content="Kom igång · Phos Mobile · Phos φῶς">
+<meta name="title-sw" content="Kuanza · Phos Mobile · Phos φῶς">
+<link rel="alternate" hreflang="de" href="https://germanswordmodules.github.io/docs/mobile-start.html?lang=de">
+<link rel="alternate" hreflang="en" href="https://germanswordmodules.github.io/docs/mobile-start.html?lang=en">
+<link rel="alternate" hreflang="sv" href="https://germanswordmodules.github.io/docs/mobile-start.html?lang=sv">
+<link rel="alternate" hreflang="sw" href="https://germanswordmodules.github.io/docs/mobile-start.html?lang=sw">
+<link rel="alternate" hreflang="x-default" href="https://germanswordmodules.github.io/docs/mobile-start.html">
 <meta name="description" content="Phos-Handbuch: Erste Schritte (Phos Mobile)">
 <meta property="og:title" content="Erste Schritte · Phos Mobile · Phos φῶς">
 <meta property="og:description" content="Phos-Handbuch: Erste Schritte (Phos Mobile)">
@@ -13,61 +20,68 @@
 <meta name="theme-color" content="#0b7a75">
 <link rel="icon" href="../assets/img/favicon.png" type="image/png">
 <link rel="stylesheet" href="../assets/style.css">
-<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='de'&&l!=='en')l=/^de\b/i.test(navigator.language||'de')?'de':'en';d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
+<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(!/^(de|en|sv|sw)$/.test(l||'')){l=(navigator.language||'de').slice(0,2).toLowerCase();if(!/^(de|en|sv|sw)$/.test(l))l='en'}d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
 <script src="../assets/site.js" defer></script>
 
 </head>
 <body>
-<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span></a>
+<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span><span data-l="sv">Hoppa till innehållet</span><span data-l="sw">Ruka hadi kwenye maudhui</span></a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="../index.html">
       <span class="logo"><img src="../assets/img/phos-icon.png" width="38" height="38" alt=""></span>
-      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span></small></span>
+      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span><span data-l="sv">App &amp; extra moduler</span><span data-l="sw">Programu &amp; moduli za ziada</span></small></span>
     </a>
     <nav class="nav" id="nav" aria-label="Hauptnavigation">
-      <a href="../index.html"><span data-l="de">Start</span><span data-l="en">Home</span></a>
+      <a href="../index.html"><span data-l="de">Start</span><span data-l="en">Home</span><span data-l="sv">Start</span><span data-l="sw">Mwanzo</span></a>
       <a href="../phos.html">Phos</a>
-      <a href="../features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a>
-      <a href="../docs/index.html" aria-current="page"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a>
-      <a href="../modules.html"><span data-l="de">Module</span><span data-l="en">Modules</span></a>
-      <a href="../contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a>
+      <a href="../features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a>
+      <a href="../docs/index.html" aria-current="page"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a>
+      <a href="../modules.html"><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></a>
+      <a href="../contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a>
     </nav>
     <div class="tools">
-      <button type="button" id="lang-btn" class="icon-btn" aria-label="Switch to English">EN</button>
+      <select id="lang-sel" class="icon-btn lang-sel" aria-label="Sprache · Language · Språk · Lugha"><option value="de">DE</option><option value="en">EN</option><option value="sv">SV</option><option value="sw">SW</option></select>
       <button type="button" id="theme-btn" class="icon-btn" data-t="theme" aria-label="Darstellung wechseln">◐</button>
       <button type="button" id="menu-btn" class="icon-btn menu-btn" data-t="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
     </div>
   </div>
 </header>
 <main id="main">
-<div class="wrap docs"><nav class="docs-nav" aria-label="Handbuch / Guide"><details open><summary><span data-l="de">Kapitel</span><span data-l="en">Chapters</span></summary>
-<a href="index.html"><span data-l="de">Übersicht</span><span data-l="en">Overview</span></a>
+<div class="wrap docs"><nav class="docs-nav" aria-label="Handbuch / Guide"><details open><summary><span data-l="de">Kapitel</span><span data-l="en">Chapters</span><span data-l="sv">Kapitel</span><span data-l="sw">Sura</span></summary>
+<a href="index.html"><span data-l="de">Übersicht</span><span data-l="en">Overview</span><span data-l="sv">Översikt</span><span data-l="sw">Muhtasari</span></a>
 <div class="docs-group"><h4>Phos Desktop</h4>
-<a href="desktop-start.html"><span data-l="de">Erste Schritte</span><span data-l="en">Getting started</span></a>
-<a href="desktop-lesen.html"><span data-l="de">Lesen &amp; Bibliothek</span><span data-l="en">Reading &amp; library</span></a>
-<a href="desktop-suchen.html"><span data-l="de">Suchen &amp; Fakten</span><span data-l="en">Search &amp; facts</span></a>
-<a href="desktop-grundtext.html"><span data-l="de">Grundtext &amp; Wortstudie</span><span data-l="en">Original languages &amp; word study</span></a>
-<a href="desktop-werkzeuge.html"><span data-l="de">Synopse, Atlas, Lesepläne</span><span data-l="en">Synopsis, atlas, reading plans</span></a>
-<a href="desktop-arbeiten.html"><span data-l="de">Exegese, Projekte, Predigt, Präsentation</span><span data-l="en">Exegesis, projects, sermons, slides</span></a>
-<a href="desktop-ki.html"><span data-l="de">KI-Assistent</span><span data-l="en">AI assistant</span></a>
-<a href="desktop-sync.html"><span data-l="de">Synchronisierung</span><span data-l="en">Synchronisation</span></a>
-<a href="desktop-einstellungen.html"><span data-l="de">Module &amp; Einstellungen</span><span data-l="en">Modules &amp; settings</span></a>
+<a href="desktop-start.html"><span data-l="de">Erste Schritte</span><span data-l="en">Getting started</span><span data-l="sv">Kom igång</span><span data-l="sw">Kuanza</span></a>
+<a href="desktop-oberflaeche.html"><span data-l="de">Oberfläche &amp; Tastenkürzel</span><span data-l="en">Interface &amp; shortcuts</span><span data-l="sv">Gränssnitt &amp; kortkommandon</span><span data-l="sw">Kiolesura &amp; njia za mkato</span></a>
+<a href="desktop-lesen.html"><span data-l="de">Lesen &amp; Bibliothek</span><span data-l="en">Reading &amp; library</span><span data-l="sv">Läsa &amp; bibliotek</span><span data-l="sw">Kusoma &amp; maktaba</span></a>
+<a href="desktop-suchen.html"><span data-l="de">Suchen &amp; Fakten</span><span data-l="en">Search &amp; facts</span><span data-l="sv">Sök &amp; fakta</span><span data-l="sw">Tafuta &amp; mambo muhimu</span></a>
+<a href="desktop-grundtext.html"><span data-l="de">Grundtext &amp; Wortstudie</span><span data-l="en">Original languages &amp; word study</span><span data-l="sv">Grundspråk &amp; ordstudie</span><span data-l="sw">Lugha asilia &amp; uchunguzi wa neno</span></a>
+<a href="desktop-werkzeuge.html"><span data-l="de">Startseite, Lesepläne, Gebet, Synopse, Atlas</span><span data-l="en">Start page, reading plans, prayer, synopsis, atlas</span><span data-l="sv">Startsida, läsplaner, bön, synops, atlas</span><span data-l="sw">Ukurasa wa mwanzo, mipango ya kusoma, maombi, ulinganisho, atlasi</span></a>
+<a href="desktop-arbeiten.html"><span data-l="de">Exegese, Projekte, Predigt, Präsentation</span><span data-l="en">Exegesis, projects, sermons, slides</span><span data-l="sv">Exeges, projekt, predikningar, bilder</span><span data-l="sw">Ufafanuzi, miradi, mahubiri, slaidi</span></a>
+<a href="desktop-predigt.html"><span data-l="de">Predigt vorbereiten</span><span data-l="en">Preparing a sermon</span><span data-l="sv">Förbereda en predikan</span><span data-l="sw">Kuandaa hubiri</span></a>
+<a href="desktop-literatur.html"><span data-l="de">Literatur &amp; eigene Werke</span><span data-l="en">Literature &amp; my works</span><span data-l="sv">Litteratur &amp; egna verk</span><span data-l="sw">Maandiko ya rejea &amp; kazi zangu</span></a>
+<a href="desktop-ki.html"><span data-l="de">KI-Assistent</span><span data-l="en">AI assistant</span><span data-l="sv">AI-assistent</span><span data-l="sw">Msaidizi wa AI</span></a>
+<a href="desktop-sync.html"><span data-l="de">Synchronisierung</span><span data-l="en">Synchronisation</span><span data-l="sv">Synkronisering</span><span data-l="sw">Usawazishaji</span></a>
+<a href="desktop-einstellungen.html"><span data-l="de">Module &amp; Einstellungen</span><span data-l="en">Modules &amp; settings</span><span data-l="sv">Moduler &amp; inställningar</span><span data-l="sw">Moduli &amp; mipangilio</span></a>
+<a href="desktop-daten.html"><span data-l="de">Daten, Sicherung, Fehlersuche</span><span data-l="en">Data, backup, troubleshooting</span><span data-l="sv">Data, säkerhetskopia, felsökning</span><span data-l="sw">Data, nakala rudufu, utatuzi wa matatizo</span></a>
 </div>
 <div class="docs-group"><h4>Phos Mobile</h4>
-<a href="mobile-start.html" aria-current="page"><span data-l="de">Erste Schritte</span><span data-l="en">Getting started</span></a>
-<a href="mobile-lesen.html"><span data-l="de">Lesen</span><span data-l="en">Reading</span></a>
-<a href="mobile-entdecken.html"><span data-l="de">Suchen &amp; Entdecken</span><span data-l="en">Search &amp; discover</span></a>
-<a href="mobile-daten.html"><span data-l="de">Meine Daten</span><span data-l="en">My data</span></a>
-<a href="mobile-sync.html"><span data-l="de">Synchronisation</span><span data-l="en">Synchronisation</span></a>
-<a href="mobile-einstellungen.html"><span data-l="de">Einstellungen &amp; Grenzen</span><span data-l="en">Settings &amp; limits</span></a>
+<a href="mobile-start.html" aria-current="page"><span data-l="de">Erste Schritte</span><span data-l="en">Getting started</span><span data-l="sv">Kom igång</span><span data-l="sw">Kuanza</span></a>
+<a href="mobile-lesen.html"><span data-l="de">Lesen</span><span data-l="en">Reading</span><span data-l="sv">Läsa</span><span data-l="sw">Kusoma</span></a>
+<a href="mobile-entdecken.html"><span data-l="de">Suchen &amp; Entdecken</span><span data-l="en">Search &amp; discover</span><span data-l="sv">Sök &amp; upptäck</span><span data-l="sw">Tafuta &amp; gundua</span></a>
+<a href="mobile-daten.html"><span data-l="de">Meine Daten</span><span data-l="en">My data</span><span data-l="sv">Mina data</span><span data-l="sw">Data yangu</span></a>
+<a href="mobile-sync.html"><span data-l="de">Synchronisation</span><span data-l="en">Synchronisation</span><span data-l="sv">Synkronisering</span><span data-l="sw">Usawazishaji</span></a>
+<a href="mobile-einstellungen.html"><span data-l="de">Einstellungen &amp; Grenzen</span><span data-l="en">Settings &amp; limits</span><span data-l="sv">Inställningar &amp; begränsningar</span><span data-l="sw">Mipangilio &amp; mipaka</span></a>
 </div>
 <div class="docs-group"><h4>Phos Nextcloud</h4>
-<a href="nextcloud-installation.html"><span data-l="de">Installation (Admin)</span><span data-l="en">Installation (admin)</span></a>
-<a href="nextcloud-einrichten.html"><span data-l="de">Geräte verbinden</span><span data-l="en">Connecting devices</span></a>
-<a href="nextcloud-web.html"><span data-l="de">Die Weboberfläche</span><span data-l="en">The web interface</span></a>
-<a href="nextcloud-teilen.html"><span data-l="de">Teilen, Konflikte, Geräte</span><span data-l="en">Sharing, conflicts, devices</span></a>
-</div></details></nav><article class="doc"><div class="eyebrow">Phos Mobile</div><h1><span data-l="de">Erste Schritte</span><span data-l="en">Getting started</span></h1>
+<a href="nextcloud-installation.html"><span data-l="de">Installation (Admin)</span><span data-l="en">Installation (admin)</span><span data-l="sv">Installation (admin)</span><span data-l="sw">Usakinishaji (msimamizi)</span></a>
+<a href="nextcloud-einrichten.html"><span data-l="de">Geräte verbinden</span><span data-l="en">Connecting devices</span><span data-l="sv">Ansluta enheter</span><span data-l="sw">Kuunganisha vifaa</span></a>
+<a href="nextcloud-web.html"><span data-l="de">Die Weboberfläche</span><span data-l="en">The web interface</span><span data-l="sv">Webbgränssnittet</span><span data-l="sw">Kiolesura cha wavuti</span></a>
+<a href="nextcloud-teilen.html"><span data-l="de">Teilen, Konflikte, Geräte</span><span data-l="en">Sharing, conflicts, devices</span><span data-l="sv">Dela, konflikter, enheter</span><span data-l="sw">Kushiriki, migongano, vifaa</span></a>
+</div>
+<div class="docs-group"><h4><span data-l="de">Für Modulautoren</span><span data-l="en">For module authors</span><span data-l="sv">För modulförfattare</span><span data-l="sw">Kwa waandishi wa moduli</span></h4>
+<a href="autoren.html"><span data-l="de">Eigene Module für Phos</span><span data-l="en">Your own modules for Phos</span><span data-l="sv">Egna moduler för Phos</span><span data-l="sw">Moduli zako mwenyewe kwa Phos</span></a>
+</div></details></nav><article class="doc"><div class="eyebrow">Phos Mobile</div><div class="note" data-l="sv"><p>Det här kapitlet finns ännu bara på tyska och engelska.</p></div><div class="note" data-l="sw"><p>Sura hii kwa sasa inapatikana kwa Kijerumani na Kiingereza tu.</p></div><h1><span data-l="de">Erste Schritte</span><span data-l="en">Getting started</span><span data-l="sv">Kom igång</span><span data-l="sw">Kuanza</span></h1>
 
 <div data-l="de">
 <p class="lead">Phos Mobile installieren, die ersten Bibeln holen und sich im Menü zurechtfinden.</p>
@@ -81,8 +95,30 @@
 </ol>
 <p>Ein Update installierst du genauso; deine Daten bleiben erhalten.</p>
 
+<h2>Der Einrichtungsassistent</h2>
+<figure class="phone"><img src="../assets/img/docs/mobile-wizard.webp" width="540" height="1200" alt="Einrichtungsassistent" loading="lazy"></figure>
+<p>Beim ersten Start führt ein Assistent in wenigen Schritten durch das Nötigste; jeder Schritt lässt sich <span class="ui">Überspringen</span>:</p>
+<ol>
+  <li><b>Sprache</b> – Deutsch, Englisch, Schwedisch oder Suaheli.</li>
+  <li><b>Wofür du Phos nutzen möchtest</b> – mehrere Antworten sind möglich; wer die Bibel lesen will, bekommt die Startseite „Heute“.</li>
+  <li><b>Modulquellen</b> – CrossWire, die German Sword Modules und auf Wunsch eine eigene Quelle.</li>
+  <li><b>Startmodule</b> – eine Bibel, ein Kommentar und ein Wörterbuch in deiner Sprache, dazu die Grundtexte (je nach Sprache einige hundert MB, besser im WLAN).</li>
+  <li><b>Wie möchtest du täglich lesen?</b> – einen Leseplan wählen und, wenn du magst, ein Thema für die nächsten Tage.</li>
+  <li><b>Synchronisation</b> (optional) – mit deiner Nextcloud verbinden.</li>
+  <li><b>KI</b> (optional) – ein eigenes Konto bei einem KI-Anbieter eintragen, siehe <a href="mobile-einstellungen.html">Einstellungen</a>.</li>
+</ol>
+<p>Den Assistenten kannst du in den Einstellungen erneut starten (<span class="ui">Ersteinrichtung erneut starten</span>).</p>
+
+<h2>Die Einführung</h2>
+<figure class="phone"><img src="../assets/img/docs/mobile-tour.webp" width="540" height="1200" alt="Einführung" loading="lazy"></figure>
+<p>Nach dem Assistenten zeigt eine kurze Einführung die wichtigsten Stellen: Suchfeld, Bibellese, Startseite anpassen, dann im Lesebereich Modul und Stelle, Blättern, Arbeiten mit dem Text, zweites Fenster, Koppeln, Fenstermenü, Werkzeuge und Menü. <span class="ui">Weiter</span>, <span class="ui">Zurück</span> und <span class="ui">Beenden</span> stehen in der Sprechblase. Später findest du sie unter Menü → <span class="ui">System</span> → <span class="ui">Einführung</span>.</p>
+
+<h2>Startseite „Heute“</h2>
+<figure class="phone"><img src="../assets/img/docs/mobile-home.webp" width="540" height="1200" alt="Startseite Heute" loading="lazy"></figure>
+<p>Phos öffnet mit <span class="ui">Heute</span>: <span class="ui">Meine Bibellese heute</span> zum Lesen und Abhaken (unten <span class="ui">Leseplan wechseln ›</span>), der Vers des Tages, die heutige <span class="ui">Gebetszeit</span>, <span class="ui">Heute beten für …</span> mit den fälligen Gebetsanliegen, <span class="ui">Meine Impulse</span> (Themenpläne über sieben Tage) und ein Schnellzugriff auf Bibel, Suche, Notizen und Lesepläne. Das Zahnrad oben rechts blendet Bereiche aus oder schaltet die Startseite ab; zurück kommst du über Menü → <span class="ui">Heute</span>.</p>
+
 <h2>Erste Module</h2>
-<p>Beim ersten Start sind schon einige Datenmodule dabei (Personen, Orte, Atlas-Daten). Bibeln holst du so:</p>
+<p>Einige Datenmodule (Personen, Orte, Atlas-Daten) sind schon dabei, die Startmodule holt der Assistent. Weitere Bibeln holst du so:</p>
 <ol>
   <li>Menü ☰ → <span class="ui">Module installieren</span>.</li>
   <li><span class="ui">⭐ Starter set (Deutsch)</span> tippen: Phos installiert Grundtexte, mehrere deutsche Bibeln, Strong-Wörterbücher und Lesepläne in einem Rutsch.</li>
@@ -90,18 +126,17 @@
 </ol>
 
 <h2>Das Menü</h2>
-<p>☰ oben links öffnet das Menü mit vier Gruppen:</p>
+<p>☰ oben links öffnet das Menü mit drei Gruppen:</p>
 <table>
   <tr><th>Gruppe</th><th>Einträge</th></tr>
-  <tr><td><span class="ui">Lesen</span></td><td><span class="ui">Bibliothek</span>, <span class="ui">Suche</span>, <span class="ui">Module installieren</span></td></tr>
-  <tr><td><span class="ui">Werkzeuge</span></td><td><span class="ui">Evangelien-Synopse</span>, <span class="ui">Fakten nach Thema</span>, <span class="ui">Personen &amp; Orte hier</span></td></tr>
+  <tr><td><span class="ui">Lesen</span></td><td><span class="ui">Heute</span>, <span class="ui">Bibliothek</span>, <span class="ui">Suche</span>, <span class="ui">Module installieren</span></td></tr>
   <tr><td><span class="ui">Meine Daten</span></td><td><span class="ui">Lesezeichen &amp; Notizen</span>, <span class="ui">Labels</span>, <span class="ui">Studienpad</span>, <span class="ui">Leseplan</span>; mit Nextcloud-Sync auch <span class="ui">Predigten</span> und <span class="ui">Studienprojekte</span></td></tr>
-  <tr><td><span class="ui">System</span></td><td><span class="ui">Einstellungen</span>, <span class="ui">Synchronisierung</span>, <span class="ui">Diagnose</span>, <span class="ui">Hilfe</span></td></tr>
+  <tr><td><span class="ui">System</span></td><td><span class="ui">Einstellungen</span>, <span class="ui">Synchronisierung</span>, <span class="ui">Diagnose</span>, <span class="ui">Einführung</span>, <span class="ui">Hilfe</span></td></tr>
 </table>
-<p>Die Startseite zeigt eine Karte mit dem heutigen Leseplan-Abschnitt oder dem Vers des Tages.</p>
+<p>Die Werkzeuge (Interlinear, Synopse, Gebetszeit, Gebetsanliegen …) öffnest du über das Gitter-Symbol oben links im Lesebereich, siehe <a href="mobile-lesen.html">Lesen</a>.</p>
 </div>
 
-<div data-l="en">
+<div data-l="en" data-fb="sv sw">
 <p class="lead">Install Phos Mobile, get your first Bibles and find your way around the menu.</p>
 
 <h2>Install</h2>
@@ -113,8 +148,30 @@
 </ol>
 <p>Install updates the same way; your data is kept.</p>
 
+<h2>The setup wizard</h2>
+<figure class="phone"><img src="../assets/img/docs/mobile-wizard.webp" width="540" height="1200" alt="Setup wizard" loading="lazy"></figure>
+<p>On first start a wizard takes you through the essentials in a few steps; every step can be skipped with <span class="ui">Skip</span>:</p>
+<ol>
+  <li><b>Language</b> – German, English, Swedish or Swahili.</li>
+  <li><b>What you want to use Phos for</b> – several answers are fine; for Bible reading you get the “Today” start page.</li>
+  <li><b>Module sources</b> – CrossWire, the German Sword Modules and, if you like, a repository of your own.</li>
+  <li><b>Starter modules</b> – a Bible, a commentary and a dictionary in your language, plus the original-language texts (several hundred MB depending on the language, Wi-Fi recommended).</li>
+  <li><b>How would you like to read daily?</b> – pick a reading plan and, optionally, a theme for the coming days.</li>
+  <li><b>Synchronisation</b> (optional) – connect to your Nextcloud.</li>
+  <li><b>AI</b> (optional) – enter your own account with an AI provider, see <a href="mobile-einstellungen.html">Settings</a>.</li>
+</ol>
+<p>You can run the wizard again from the settings (<span class="ui">Run first-time setup again</span>).</p>
+
+<h2>The introduction</h2>
+<figure class="phone"><img src="../assets/img/docs/mobile-tour.webp" width="540" height="1200" alt="Introduction" loading="lazy"></figure>
+<p>After the wizard a short introduction points out the main places: search field, today's reading, customizing the start page, then in the reading view module and passage, paging, working with the text, a second pane, linking panes, the pane menu, tools and the menu. <span class="ui">Next</span>, <span class="ui">Back</span> and <span class="ui">End</span> are in the speech bubble. Later you find it under Menu → <span class="ui">System</span> → <span class="ui">Introduction</span>.</p>
+
+<h2>Start page “Today”</h2>
+<figure class="phone"><img src="../assets/img/docs/mobile-home.webp" width="540" height="1200" alt="Today start page" loading="lazy"></figure>
+<p>Phos opens on <span class="ui">Today</span>: <span class="ui">My Bible reading today</span> to read and tick off (with <span class="ui">Change reading plan ›</span> below), the verse of the day, today's <span class="ui">Prayer time</span>, <span class="ui">Praying today for …</span> with the prayer requests due today, <span class="ui">My impulses</span> (seven-day theme plans) and quick access to Bible, search, notes and plans. The gear at the top right hides sections or turns the start page off; Menu → <span class="ui">Today</span> brings you back.</p>
+
 <h2>First modules</h2>
-<p>A few data modules (people, places, atlas data) come built in. To get Bibles:</p>
+<p>A few data modules (people, places, atlas data) come built in, the wizard fetches the starter modules. To get more Bibles:</p>
 <ol>
   <li>Menu ☰ → <span class="ui">Install modules</span>.</li>
   <li>Tap the <b>⭐ Starter set</b> button for your language: Phos installs original texts, Bibles, Strong's dictionaries and reading plans in one go.</li>
@@ -122,17 +179,16 @@
 </ol>
 
 <h2>The menu</h2>
-<p>☰ at the top left opens the menu with four groups:</p>
+<p>☰ at the top left opens the menu with three groups:</p>
 <table>
   <tr><th>Group</th><th>Entries</th></tr>
-  <tr><td><span class="ui">Read</span></td><td><span class="ui">Library</span>, <span class="ui">Search</span>, <span class="ui">Install modules</span></td></tr>
-  <tr><td><span class="ui">Tools</span></td><td><span class="ui">Gospel synopsis</span>, <span class="ui">Facts by topic</span>, <span class="ui">People &amp; places here</span></td></tr>
+  <tr><td><span class="ui">Read</span></td><td><span class="ui">Today</span>, <span class="ui">Library</span>, <span class="ui">Search</span>, <span class="ui">Install modules</span></td></tr>
   <tr><td><span class="ui">My data</span></td><td><span class="ui">Bookmarks &amp; notes</span>, <span class="ui">Labels</span>, <span class="ui">Study pad</span>, <span class="ui">Reading plan</span>; with Nextcloud sync also <span class="ui">Sermons</span> and <span class="ui">Study projects</span></td></tr>
-  <tr><td><span class="ui">System</span></td><td><span class="ui">Settings</span>, <span class="ui">Synchronisation</span>, <span class="ui">Diagnostics</span>, <span class="ui">Help</span></td></tr>
+  <tr><td><span class="ui">System</span></td><td><span class="ui">Settings</span>, <span class="ui">Synchronisation</span>, <span class="ui">Diagnostics</span>, <span class="ui">Introduction</span>, <span class="ui">Help</span></td></tr>
 </table>
-<p>The start screen shows a card with today's reading-plan portion or the verse of the day.</p>
+<p>The tools (interlinear, synopsis, prayer time, prayer requests …) open from the grid icon at the top left of the reading view, see <a href="mobile-lesen.html">Reading</a>.</p>
 </div>
-<div class="pager"><a class="prev" href="desktop-einstellungen.html"><small><span data-l="de">Zurück</span><span data-l="en">Previous</span></small><span data-l="de">Module &amp; Einstellungen</span><span data-l="en">Modules &amp; settings</span></a><a class="next" href="mobile-lesen.html"><small><span data-l="de">Weiter</span><span data-l="en">Next</span></small><span data-l="de">Lesen</span><span data-l="en">Reading</span></a></div></article></div></main>
+<div class="pager"><a class="prev" href="desktop-daten.html"><small><span data-l="de">Zurück</span><span data-l="en">Previous</span><span data-l="sv">Föregående</span><span data-l="sw">Iliyotangulia</span></small><span data-l="de">Daten, Sicherung, Fehlersuche</span><span data-l="en">Data, backup, troubleshooting</span><span data-l="sv">Data, säkerhetskopia, felsökning</span><span data-l="sw">Data, nakala rudufu, utatuzi wa matatizo</span></a><a class="next" href="mobile-lesen.html"><small><span data-l="de">Weiter</span><span data-l="en">Next</span><span data-l="sv">Nästa</span><span data-l="sw">Inayofuata</span></small><span data-l="de">Lesen</span><span data-l="en">Reading</span><span data-l="sv">Läsa</span><span data-l="sw">Kusoma</span></a></div></article></div></main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="cols">
@@ -140,11 +196,11 @@
         <a class="brand" href="../index.html"><span class="logo"><img src="../assets/img/phos-icon.png" width="38" height="38" alt=""></span><span>Phos <span class="greek">φῶς</span></span></a>
         <p style="margin-top:12px">
           <span data-l="de">Freie Bibelstudien-Software und deutsche SWORD-Module aus gemeinfreien und frei lizenzierten Quellen.</span>
-          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span>
+          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span><span data-l="sv">Fri programvara för bibelstudier och tyska SWORD-moduler från källor i allmän egendom eller med fri licens.</span><span data-l="sw">Programu huru ya kujifunza Biblia na moduli za SWORD za Kijerumani kutoka vyanzo huru kwa umma au vyenye leseni huru.</span>
         </p>
         <p class="small">
-          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span>
-          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span>
+          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span><span data-l="sv">Modulerna har vänligen fått sin plats hos</span><span data-l="sw">Moduli zinahifadhiwa kwa hisani na</span>
+          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span><span data-l="sv">Tack!</span><span data-l="sw">Asante!</span>
         </p>
       </div>
       <div>
@@ -153,26 +209,26 @@
           <li><a href="../phos.html#desktop">Phos Desktop</a></li>
           <li><a href="../phos.html#mobile">Phos Mobile</a></li>
           <li><a href="../phos.html#nextcloud">Phos Nextcloud</a></li>
-          <li><a href="../features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a></li>
-          <li><a href="../docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a></li>
-          <li><a href="../sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span></a></li>
+          <li><a href="../features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a></li>
+          <li><a href="../docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a></li>
+          <li><a href="../sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span><span data-l="sv">Källor &amp; licenser</span><span data-l="sw">Vyanzo &amp; leseni</span></a></li>
           <li><a href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg</a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Module</span><span data-l="en">Modules</span></h4>
+        <h4><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></h4>
         <ul>
-          <li><a href="../modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span></a></li>
-          <li><a href="../modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span></a></li>
+          <li><a href="../modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span><span data-l="sv">Katalog</span><span data-l="sw">Katalogi</span></a></li>
+          <li><a href="../modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span><span data-l="sv">Installation</span><span data-l="sw">Usakinishaji</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span><span data-l="sv">Källor</span><span data-l="sw">Vyanzo</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span><span data-l="sv">Rapportera ett fel</span><span data-l="sw">Ripoti kosa</span></a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span></h4>
+        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span><span data-l="sv">Mer</span><span data-l="sw">Zaidi</span></h4>
         <ul>
-          <li><a href="../contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a></li>
-          <li><a href="../contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span></a></li>
+          <li><a href="../contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a></li>
+          <li><a href="../contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span><span data-l="sv">Källor &amp; tack</span><span data-l="sw">Vyanzo &amp; shukrani</span></a></li>
           <li><a href="https://crosswire.org/sword/" rel="noopener">The SWORD Project</a></li>
           <li><a href="https://wiki.crosswire.org/Main_Page" rel="noopener">CrossWire Wiki</a></li>
         </ul>
@@ -180,7 +236,7 @@
     </div>
     <div class="copyright">
       <span data-l="de">Phos ist freie Software (AGPLv3 / GPLv2). Die Lizenz jedes Moduls steht im Katalog.</span>
-      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span>
+      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span><span data-l="sv">Phos är fri programvara (AGPLv3 / GPLv2). Varje moduls licens anges i katalogen.</span><span data-l="sw">Phos ni programu huru (AGPLv3 / GPLv2). Leseni ya kila moduli imeorodheshwa katika katalogi.</span>
     </div>
   </div>
 </footer>

@@ -6,6 +6,9 @@
 <title>{{TITLE_DE}}</title>
 <meta name="title-de" content="{{TITLE_DE}}">
 <meta name="title-en" content="{{TITLE_EN}}">
+<meta name="title-sv" content="{{TITLE_SV}}">
+<meta name="title-sw" content="{{TITLE_SW}}">
+{{HREFLANG}}
 <meta name="description" content="{{DESC}}">
 <meta property="og:title" content="{{TITLE_DE}}">
 <meta property="og:description" content="{{DESC}}">
@@ -13,7 +16,7 @@
 <meta name="theme-color" content="#0b7a75">
 <link rel="icon" href="{{ROOT}}assets/img/favicon.png" type="image/png">
 <link rel="stylesheet" href="{{ROOT}}assets/style.css">
-<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='de'&&l!=='en')l=/^de\b/i.test(navigator.language||'de')?'de':'en';d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
+<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(!/^(de|en|sv|sw)$/.test(l||'')){l=(navigator.language||'de').slice(0,2).toLowerCase();if(!/^(de|en|sv|sw)$/.test(l))l='en'}d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
 <script src="{{ROOT}}assets/site.js" defer></script>
 {{EXTRA_HEAD}}
 </head>
@@ -34,7 +37,7 @@
       <a href="{{ROOT}}contribute.html"{{CUR_contribute}}><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a>
     </nav>
     <div class="tools">
-      <button type="button" id="lang-btn" class="icon-btn" aria-label="Switch to English">EN</button>
+      <select id="lang-sel" class="icon-btn lang-sel" aria-label="Sprache · Language · Språk · Lugha"><option value="de">DE</option><option value="en">EN</option><option value="sv">SV</option><option value="sw">SW</option></select>
       <button type="button" id="theme-btn" class="icon-btn" data-t="theme" aria-label="Darstellung wechseln">◐</button>
       <button type="button" id="menu-btn" class="icon-btn menu-btn" data-t="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
     </div>

@@ -11,16 +11,22 @@
   }
 
   /* ---- language ---- */
+  var LANGS = ["de", "en", "sv", "sw"];
+  var LOCALE = { de: "de-DE", en: "en-US", sv: "sv-SE", sw: "sw-TZ" };
+  function okLang(l) { return LANGS.indexOf(l) >= 0; }
   function initialLang() {
     var q = new URLSearchParams(location.search).get("lang");
-    if (q === "de" || q === "en") { store("lang", q); return q; }
+    if (okLang(q)) { store("lang", q); return q; }
     var s = store("lang");
-    if (s === "de" || s === "en") return s;
-    return /^de\b/i.test(navigator.language || "de") ? "de" : "en";
+    if (okLang(s)) return s;
+    var b = (navigator.language || "de").slice(0, 2).toLowerCase();
+    return okLang(b) ? b : "en";
   }
   var T = {
     de: { copied: "Kopiert", copy: "Kopieren", theme: "Darstellung wechseln", menu: "Menü" },
-    en: { copied: "Copied", copy: "Copy", theme: "Toggle theme", menu: "Menu" }
+    en: { copied: "Copied", copy: "Copy", theme: "Toggle theme", menu: "Menu" },
+    sv: { copied: "Kopierat", copy: "Kopiera", theme: "Byt utseende", menu: "Meny" },
+    sw: { copied: "Imenakiliwa", copy: "Nakili", theme: "Badilisha mwonekano", menu: "Menyu" }
   };
   function setLang(l) {
     root.dataset.lang = l;
@@ -29,18 +35,19 @@
       var k = el.getAttribute("data-t"), v = (T[l] || {})[k];
       if (v) { if (el.hasAttribute("aria-label")) el.setAttribute("aria-label", v); else el.textContent = v; }
     });
-    document.querySelectorAll("[data-ph-" + l + "]").forEach(function (el) {
-      el.setAttribute("placeholder", el.getAttribute("data-ph-" + l));
+    document.querySelectorAll("[data-ph-en]").forEach(function (el) {
+      el.setAttribute("placeholder", el.getAttribute("data-ph-" + l) || el.getAttribute("data-ph-en"));
     });
     var title = document.querySelector("meta[name='title-" + l + "']");
     if (title) document.title = title.content;
-    var btn = document.getElementById("lang-btn");
-    if (btn) { btn.textContent = l === "de" ? "EN" : "DE"; btn.setAttribute("aria-label", l === "de" ? "Switch to English" : "Auf Deutsch umschalten"); }
+    var sel = document.getElementById("lang-sel");
+    if (sel) sel.value = l;
     document.dispatchEvent(new CustomEvent("langchange", { detail: l }));
   }
   window.PhosSite = {
     lang: function () { return root.dataset.lang || "de"; },
-    t: function (k) { return (T[root.dataset.lang] || T.de)[k] || k; },
+    t: function (k) { return (T[root.dataset.lang] || T.en)[k] || T.en[k] || k; },
+    locale: function () { return LOCALE[root.dataset.lang] || "en-US"; },
     toast: toast
   };
   setLang(initialLang());
@@ -66,9 +73,13 @@
     setLang(root.dataset.lang);
     setTheme(store("theme") || "auto");
 
-    var lb = document.getElementById("lang-btn");
-    if (lb) lb.addEventListener("click", function () {
-      var l = root.dataset.lang === "de" ? "en" : "de"; store("lang", l); setLang(l);
+    var ls = document.getElementById("lang-sel");
+    if (ls) ls.addEventListener("change", function () {
+      var l = ls.value; if (!okLang(l)) return;
+      store("lang", l); setLang(l);
+      if (history.replaceState && new URLSearchParams(location.search).has("lang")) {
+        var u = new URL(location.href); u.searchParams.set("lang", l); history.replaceState(null, "", u);
+      }
     });
     var tb = document.getElementById("theme-btn");
     if (tb) tb.addEventListener("click", function () {
@@ -122,7 +133,7 @@
         c.covers = withCover.length;
         counts.forEach(function (el) {
           var v = c[el.getAttribute("data-count")];
-          if (v !== undefined) el.textContent = v.toLocaleString(root.dataset.lang === "de" ? "de-DE" : "en-US");
+          if (v !== undefined) el.textContent = v.toLocaleString(PhosSite.locale());
         });
         if (wall) {
           for (var i = withCover.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = withCover[i]; withCover[i] = withCover[j]; withCover[j] = t; }

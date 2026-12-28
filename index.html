@@ -6,6 +6,13 @@
 <title>Phos φῶς – App &amp; zusätzliche Module</title>
 <meta name="title-de" content="Phos φῶς – App &amp; zusätzliche Module">
 <meta name="title-en" content="Phos φῶς – app &amp; additional modules">
+<meta name="title-sv" content="Phos φῶς – app &amp; extra moduler">
+<meta name="title-sw" content="Phos φῶς – programu &amp; moduli za ziada">
+<link rel="alternate" hreflang="de" href="https://germanswordmodules.github.io/?lang=de">
+<link rel="alternate" hreflang="en" href="https://germanswordmodules.github.io/?lang=en">
+<link rel="alternate" hreflang="sv" href="https://germanswordmodules.github.io/?lang=sv">
+<link rel="alternate" hreflang="sw" href="https://germanswordmodules.github.io/?lang=sw">
+<link rel="alternate" hreflang="x-default" href="https://germanswordmodules.github.io/">
 <meta name="description" content="Phos – freie Bibelstudien-Software für Desktop, Android und Nextcloud – und die German Sword Modules: über 1.500 freie deutsche SWORD-Module.">
 <meta property="og:title" content="Phos φῶς – App &amp; zusätzliche Module">
 <meta property="og:description" content="Phos – freie Bibelstudien-Software für Desktop, Android und Nextcloud – und die German Sword Modules: über 1.500 freie deutsche SWORD-Module.">
@@ -13,28 +20,28 @@
 <meta name="theme-color" content="#0b7a75">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/style.css">
-<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='de'&&l!=='en')l=/^de\b/i.test(navigator.language||'de')?'de':'en';d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
+<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(!/^(de|en|sv|sw)$/.test(l||'')){l=(navigator.language||'de').slice(0,2).toLowerCase();if(!/^(de|en|sv|sw)$/.test(l))l='en'}d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
 <script src="assets/site.js" defer></script>
 
 </head>
 <body>
-<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span></a>
+<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span><span data-l="sv">Hoppa till innehållet</span><span data-l="sw">Ruka hadi kwenye maudhui</span></a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">
       <span class="logo"><img src="assets/img/phos-icon.png" width="38" height="38" alt=""></span>
-      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span></small></span>
+      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span><span data-l="sv">App &amp; extra moduler</span><span data-l="sw">Programu &amp; moduli za ziada</span></small></span>
     </a>
     <nav class="nav" id="nav" aria-label="Hauptnavigation">
-      <a href="index.html" aria-current="page"><span data-l="de">Start</span><span data-l="en">Home</span></a>
+      <a href="index.html" aria-current="page"><span data-l="de">Start</span><span data-l="en">Home</span><span data-l="sv">Start</span><span data-l="sw">Mwanzo</span></a>
       <a href="phos.html">Phos</a>
-      <a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a>
-      <a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a>
-      <a href="modules.html"><span data-l="de">Module</span><span data-l="en">Modules</span></a>
-      <a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a>
+      <a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a>
+      <a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a>
+      <a href="modules.html"><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></a>
+      <a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a>
     </nav>
     <div class="tools">
-      <button type="button" id="lang-btn" class="icon-btn" aria-label="Switch to English">EN</button>
+      <select id="lang-sel" class="icon-btn lang-sel" aria-label="Sprache · Language · Språk · Lugha"><option value="de">DE</option><option value="en">EN</option><option value="sv">SV</option><option value="sw">SW</option></select>
       <button type="button" id="theme-btn" class="icon-btn" data-t="theme" aria-label="Darstellung wechseln">◐</button>
       <button type="button" id="menu-btn" class="icon-btn menu-btn" data-t="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
     </div>
@@ -44,27 +51,27 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <div class="eyebrow"><span data-l="de">Freie Bibelsoftware</span><span data-l="en">Free Bible software</span></div>
+      <div class="eyebrow"><span data-l="de">Freie Bibelsoftware</span><span data-l="en">Free Bible software</span><span data-l="sv">Fri bibelprogramvara</span><span data-l="sw">Programu huru ya Biblia</span></div>
       <h1>Phos <span class="greek">φῶς</span></h1>
-      <p class="tagline"><span data-l="de">Bibel-App &amp; zusätzliche Module</span><span data-l="en">Bible app &amp; additional modules</span></p>
+      <p class="tagline"><span data-l="de">Bibel-App &amp; zusätzliche Module</span><span data-l="en">Bible app &amp; additional modules</span><span data-l="sv">Bibelapp &amp; extra moduler</span><span data-l="sw">Programu ya Biblia &amp; moduli za ziada</span></p>
       <p class="lead">
         <span data-l="de">Phos ist freie Bibelstudien-Software für den Desktop, das Smartphone und die eigene Nextcloud. Dazu kommen die German Sword Modules: über 1.500 frei verfügbare SWORD-Module mit Kommentaren, Lexika, Atlanten, Predigten und Klassikern der Kirchengeschichte.</span>
-        <span data-l="en">Phos is free Bible study software for the desktop, your phone and your own Nextcloud. Alongside it live the German Sword Modules: more than 1,500 freely available SWORD modules with commentaries, lexicons, atlases, sermons and church-history classics.</span>
+        <span data-l="en">Phos is free Bible study software for the desktop, your phone and your own Nextcloud. Alongside it live the German Sword Modules: more than 1,500 freely available SWORD modules with commentaries, lexicons, atlases, sermons and church-history classics.</span><span data-l="sv">Phos är fri programvara för bibelstudier på datorn, i telefonen och i din egen Nextcloud. Bredvid finns German Sword Modules: över 1 500 fritt tillgängliga SWORD-moduler med kommentarer, lexikon, atlaser, predikningar och kyrkohistoriska klassiker.</span><span data-l="sw">Phos ni programu huru ya kujifunza Biblia kwa kompyuta, simu yako na Nextcloud yako mwenyewe. Pamoja nayo kuna German Sword Modules: zaidi ya moduli 1,500 za SWORD zinazopatikana bure, zenye ufafanuzi, kamusi, atlasi, mahubiri na kazi za kale za historia ya kanisa.</span>
       </p>
       <div class="btn-row">
-        <a class="btn primary" href="phos.html"><span data-l="de">Phos entdecken</span><span data-l="en">Discover Phos</span></a>
-        <a class="btn ghost" href="modules.html"><span data-l="de">Module durchsuchen</span><span data-l="en">Browse modules</span></a>
+        <a class="btn primary" href="phos.html"><span data-l="de">Phos entdecken</span><span data-l="en">Discover Phos</span><span data-l="sv">Upptäck Phos</span><span data-l="sw">Gundua Phos</span></a>
+        <a class="btn ghost" href="modules.html"><span data-l="de">Module durchsuchen</span><span data-l="en">Browse modules</span><span data-l="sv">Bläddra bland moduler</span><span data-l="sw">Vinjari moduli</span></a>
       </div>
-      <p class="quick-dl small"><span data-l="de">Direkt laden:</span><span data-l="en">Download:</span>
+      <p class="quick-dl small"><span data-l="de">Direkt laden:</span><span data-l="en">Download:</span><span data-l="sv">Ladda ner:</span><span data-l="sw">Pakua:</span>
         <a href="https://codeberg.org/jens-s/Phos/raw/branch/main/phos-0.9.0-x86_64.AppImage" download>Linux</a> ·
         <a href="https://codeberg.org/jens-s/Phos/raw/branch/main/phos-0.9.0-win64-setup.exe" download>Windows</a> ·
         <a href="https://codeberg.org/jens-s/Phos/raw/branch/main/Phos-0.1.5-macos-universal-cef.dmg" download>macOS</a> ·
         <a href="https://codeberg.org/jens-s/Phos/raw/branch/main/phos-mobile-0.9.0-arm64.apk" download>Android</a>
       </p>
       <div class="note" style="margin-top:18px">
-        <p><span class="badge amber">0.9 RC</span>
-          <span data-l="de">Phos 0.9 ist ein Release Candidate für Desktop, Smartphone und Nextcloud. Wir freuen uns, wenn du ihn ausprobierst. Wenn dir etwas auffällt: <a href="https://github.com/GermanSwordModules/GermanSwordModules/issues/new?title=%5BPhos%200.9%20RC%5D%20" rel="noopener">Fehler auf GitHub melden</a> · <a href="#neu">Was ist neu?</a></span>
-          <span data-l="en">Phos 0.9 is a release candidate for desktop, phone and Nextcloud. You are welcome to try it out. If something looks wrong: <a href="https://github.com/GermanSwordModules/GermanSwordModules/issues/new?title=%5BPhos%200.9%20RC%5D%20" rel="noopener">report a bug on GitHub</a> · <a href="#neu">What's new?</a></span></p>
+        <p><span class="badge amber">0.9 RC3</span>
+          <span data-l="de">Phos 0.9 ist ein Release Candidate (RC3 vom 26.12.2026) für Desktop, Smartphone und Nextcloud. Wir freuen uns, wenn du ihn ausprobierst. Wenn dir etwas auffällt: <a href="https://github.com/GermanSwordModules/GermanSwordModules/issues/new?title=%5BPhos%200.9%20RC%5D%20" rel="noopener">Fehler auf GitHub melden</a> · <a href="#neu">Was ist neu?</a></span>
+          <span data-l="en">Phos 0.9 is a release candidate (RC3, 26 Dec 2026) for desktop, phone and Nextcloud. You are welcome to try it out. If something looks wrong: <a href="https://github.com/GermanSwordModules/GermanSwordModules/issues/new?title=%5BPhos%200.9%20RC%5D%20" rel="noopener">report a bug on GitHub</a> · <a href="#neu">What's new?</a></span><span data-l="sv">Phos 0.9 är en releasekandidat (RC3, 26 dec 2026) för dator, telefon och Nextcloud. Prova gärna. Om något ser fel ut: <a href="https://github.com/GermanSwordModules/GermanSwordModules/issues/new?title=%5BPhos%200.9%20RC%5D%20" rel="noopener">rapportera ett fel på GitHub</a> · <a href="#neu">Vad är nytt?</a></span><span data-l="sw">Phos 0.9 ni toleo la majaribio (RC3, 26 Des 2026) kwa kompyuta, simu na Nextcloud. Karibu ujaribu. Kama kuna kitu kinaonekana si sawa: <a href="https://github.com/GermanSwordModules/GermanSwordModules/issues/new?title=%5BPhos%200.9%20RC%5D%20" rel="noopener">ripoti hitilafu kwenye GitHub</a> · <a href="#neu">Nini kipya?</a></span></p>
       </div>
     </div>
     <div class="showcase">
@@ -80,43 +87,58 @@
 <section class="section alt" id="neu">
   <div class="wrap">
     <div class="center">
-      <div class="eyebrow"><span data-l="de">Version 0.9</span><span data-l="en">Version 0.9</span></div>
-      <h2><span data-l="de">Neu in 0.9</span><span data-l="en">New in 0.9</span></h2>
-      <p class="lead"><span data-l="de">Desktop, Smartphone und Nextcloud tragen jetzt dieselbe Versionsnummer und rücken enger zusammen.</span><span data-l="en">Desktop, phone and Nextcloud now share one version number and work more closely together.</span></p>
+      <div class="eyebrow"><span data-l="de">Version 0.9</span><span data-l="en">Version 0.9</span><span data-l="sv">Version 0.9</span><span data-l="sw">Toleo 0.9</span></div>
+      <h2><span data-l="de">Neu in 0.9</span><span data-l="en">New in 0.9</span><span data-l="sv">Nytt i 0.9</span><span data-l="sw">Mapya katika 0.9</span></h2>
+      <p class="lead"><span data-l="de">Desktop, Smartphone und Nextcloud tragen jetzt dieselbe Versionsnummer und rücken enger zusammen.</span><span data-l="en">Desktop, phone and Nextcloud now share one version number and work more closely together.</span><span data-l="sv">Dator, telefon och Nextcloud har nu samma versionsnummer och arbetar närmare tillsammans.</span><span data-l="sw">Kompyuta, simu na Nextcloud sasa zinashiriki namba moja ya toleo na zinafanya kazi kwa ukaribu zaidi.</span></p>
     </div>
     <div class="grid three" style="margin-top:36px">
       <article class="card">
-        <h3><span data-l="de">Studienprojekt mitnehmen</span><span data-l="en">Take a study project along</span></h3>
+        <h3><span data-l="de">Startseite „Heute“</span><span data-l="en">Start page "Today"</span><span data-l="sv">Startsidan ”Idag”</span><span data-l="sw">Ukurasa wa mwanzo “Leo”</span></h3>
+        <p data-l="de">Die Bibellese des Tages zum Abhaken, Vers des Tages, kurze Themenpläne über sieben Tage, die heutige Gebetszeit und fällige Gebetsanliegen – am Desktop und auf dem Handy, Bereiche frei ein- und ausblendbar.</p>
+        <p data-l="en">Today's reading to tick off, the verse of the day, short seven-day topic plans, today's prayer time and the prayer requests due today – on desktop and phone, every section can be switched off.</p><p data-l="sv">Dagens bibelläsning att bocka av, dagens bibelord, korta temaplaner på sju dagar, dagens bönestund och de böneämnen som är aktuella idag – på dator och telefon, varje del kan stängas av.</p><p data-l="sw">Somo la leo la kuweka alama, mstari wa siku, mipango mifupi ya mada ya siku saba, wakati wa maombi wa leo na maombi ya leo – kwenye kompyuta na simu, kila sehemu inaweza kuzimwa.</p>
+      </article>
+      <article class="card">
+        <h3><span data-l="de">Gebetszeiten und Gebetsliste</span><span data-l="en">Prayer times and a prayer list</span><span data-l="sv">Bönestunder och en bönelista</span><span data-l="sw">Nyakati za maombi na orodha ya maombi</span></h3>
+        <p data-l="de">Liturgien als Bücher (nach Datum, Kirchenjahr oder Wochentag), am Desktop mit einem Klick als Folien. Gebetsanliegen mit Rhythmus, auf Wunsch als Aufgabe oder Termin im Kalender, teilbar, als Tabelle oder PDF.</p>
+        <p data-l="en">Liturgies as books (by date, church year or weekday), turned into slides on the desktop with one click. Prayer requests with a rhythm, optionally as a task or event in your calendar, shareable, as a table or PDF.</p><p data-l="sv">Liturgier som böcker (efter datum, kyrkoår eller veckodag), på datorn omvandlade till bilder med ett klick. Böneämnen med rytm, valfritt som uppgift eller händelse i din kalender, delbara, som tabell eller PDF.</p><p data-l="sw">Liturujia kama vitabu (kwa tarehe, mwaka wa kanisa au siku ya wiki), kwenye kompyuta zinageuzwa kuwa slaidi kwa mbofyo mmoja. Maombi yenye mzunguko, kwa hiari kama kazi au tukio katika kalenda yako, yanaweza kushirikiwa, kama jedwali au PDF.</p>
+      </article>
+      <article class="card">
+        <h3><span data-l="de">Deutsch, Englisch, Schwedisch, Swahili</span><span data-l="en">German, English, Swedish, Swahili</span><span data-l="sv">Tyska, engelska, svenska, swahili</span><span data-l="sw">Kijerumani, Kiingereza, Kiswidi, Kiswahili</span></h3>
+        <p data-l="de">Die ganze Oberfläche gibt es jetzt in vier Sprachen, auch jedes Fenster am Desktop. Die KI antwortet in der Sprache der Oberfläche.</p>
+        <p data-l="en">The whole interface now comes in four languages, every desktop window included. The AI answers in the language of the interface.</p><p data-l="sv">Hela gränssnittet finns nu på fyra språk, alla fönster på datorn inräknade. AI:n svarar på gränssnittets språk.</p><p data-l="sw">Kiolesura kizima sasa kinapatikana kwa lugha nne, pamoja na kila dirisha la kompyuta. AI hujibu kwa lugha ya kiolesura.</p>
+      </article>
+      <article class="card">
+        <h3><span data-l="de">Studienprojekt mitnehmen</span><span data-l="en">Take a study project along</span><span data-l="sv">Ta med ett studieprojekt</span><span data-l="sw">Chukua mradi wa masomo safarini</span></h3>
         <p data-l="de">Der Desktop hält Module und E-Books eines Projekts in der Nextcloud bereit. Auf dem Handy lassen sich Notizen, Synthese und Exegesen lesen und ergänzen, auch offline; der Desktop übernimmt die Ergänzungen.</p>
-        <p data-l="en">The desktop keeps a project's modules and e-books ready in your Nextcloud. On the phone you can read and add to notes, synthesis and exegeses, also offline; the desktop takes the additions in.</p>
+        <p data-l="en">The desktop keeps a project's modules and e-books ready in your Nextcloud. On the phone you can read and add to notes, synthesis and exegeses, also offline; the desktop takes the additions in.</p><p data-l="sv">Datorn håller ett projekts moduler och e-böcker redo i din Nextcloud. I telefonen kan du läsa och komplettera anteckningar, syntes och exegeser, även offline; datorn tar in tilläggen.</p><p data-l="sw">Kompyuta huweka tayari moduli na vitabu pepe vya mradi katika Nextcloud yako. Kwenye simu unaweza kusoma na kuongeza madokezo, muhtasari na ufafanuzi, hata bila mtandao; kompyuta hupokea nyongeza hizo.</p>
       </article>
       <article class="card">
-        <h3><span data-l="de">Dort weitermachen</span><span data-l="en">Continue where you were</span></h3>
+        <h3><span data-l="de">Dort weitermachen</span><span data-l="en">Continue where you were</span><span data-l="sv">Fortsätt där du var</span><span data-l="sw">Endelea pale ulipokuwa</span></h3>
         <p data-l="de">Jedes Gerät merkt sich Stelle, Projekt und Perikope. Die anderen Geräte bieten an, dort weiterzulesen.</p>
-        <p data-l="en">Every device remembers passage, project and pericope. The other devices offer to continue there.</p>
+        <p data-l="en">Every device remembers passage, project and pericope. The other devices offer to continue there.</p><p data-l="sv">Varje enhet minns ställe, projekt och perikop. De andra enheterna erbjuder att fortsätta där.</p><p data-l="sw">Kila kifaa hukumbuka kifungu, mradi na perikopi. Vifaa vingine vinakupa nafasi ya kuendelea hapo.</p>
       </article>
       <article class="card">
-        <h3><span data-l="de">Phos Mobile wächst</span><span data-l="en">Phos Mobile grows</span></h3>
-        <p data-l="de">Arbeitsbereiche als Tabs zum Wischen, Werkzeugmenü, Studienbibel, E-Books (ePub und PDF), Markieren mit Notiz und Lesezeichen, zwei Spalten nebeneinander.</p>
-        <p data-l="en">Workspaces as swipeable tabs, a tools menu, study Bible, e-books (ePub and PDF), selection with note and bookmark, two columns side by side.</p>
+        <h3><span data-l="de">Phos Mobile wächst</span><span data-l="en">Phos Mobile grows</span><span data-l="sv">Phos Mobile växer</span><span data-l="sw">Phos Mobile inakua</span></h3>
+        <p data-l="de">Einrichtungsassistent und kurze Einführung, KI mit eigenem Konto, Arbeitsbereiche als Tabs zum Wischen, Werkzeugmenü, Studienbibel, E-Books (ePub und PDF), Markieren mit Notiz und Lesezeichen, zwei Spalten nebeneinander.</p>
+        <p data-l="en">A setup wizard and a short introduction, AI with your own account, workspaces as swipeable tabs, a tools menu, study Bible, e-books (ePub and PDF), selection with note and bookmark, two columns side by side.</p><p data-l="sv">En installationsguide och en kort introduktion, AI med ditt eget konto, arbetsytor som flikar att svepa mellan, en verktygsmeny, studiebibel, e-böcker (ePub och PDF), markering med anteckning och bokmärke, två spalter bredvid varandra.</p><p data-l="sw">Msaidizi wa kuweka mipangilio na utangulizi mfupi, AI kwa akaunti yako mwenyewe, maeneo ya kazi kama vichupo vya kutelezesha, menyu ya zana, Biblia ya utafiti, vitabu pepe (ePub na PDF), uteuzi wenye dokezo na alama, safu mbili kando kwa kando.</p>
       </article>
       <article class="card">
-        <h3><span data-l="de">Die Weboberfläche wie am Desktop</span><span data-l="en">The web app works like the desktop</span></h3>
+        <h3><span data-l="de">Die Weboberfläche wie am Desktop</span><span data-l="en">The web app works like the desktop</span><span data-l="sv">Webbappen fungerar som datorprogrammet</span><span data-l="sw">Programu ya wavuti inafanya kazi kama ya kompyuta</span></h3>
         <p data-l="de">Arbeitsbereiche als Tabs, Interlinear, Satzbau, Personen und Orte im Text, Hinweise beim Überfahren von Wörtern und Fußnoten; dazu Schwedisch und Swahili.</p>
-        <p data-l="en">Workspaces as tabs, interlinear, sentence structure, people and places in the text, hover details for words and footnotes; plus Swedish and Swahili.</p>
+        <p data-l="en">Workspaces as tabs, interlinear, sentence structure, people and places in the text, hover details for words and footnotes; plus Swedish and Swahili.</p><p data-l="sv">Arbetsytor som flikar, interlinjär, satsstruktur, personer och platser i texten, detaljer vid hovring för ord och fotnoter; dessutom svenska och swahili.</p><p data-l="sw">Maeneo ya kazi kama vichupo, mstari kwa mstari, muundo wa sentensi, watu na mahali katika maandishi, maelezo ya maneno na tanbihi unapopitisha kipanya; pamoja na Kiswidi na Kiswahili.</p>
       </article>
       <article class="card">
-        <h3><span data-l="de">Planer auf allen Geräten</span><span data-l="en">Planner on every device</span></h3>
+        <h3><span data-l="de">Planer auf allen Geräten</span><span data-l="en">Planner on every device</span><span data-l="sv">Planeraren på alla enheter</span><span data-l="sw">Mpangaji kwenye kila kifaa</span></h3>
         <p data-l="de">Termine und Gottesdienste aus den Kalendern der Nextcloud auch auf dem Handy und im Browser ansehen und bearbeiten.</p>
-        <p data-l="en">View and edit dates and services from your Nextcloud calendars on the phone and in the browser as well.</p>
+        <p data-l="en">View and edit dates and services from your Nextcloud calendars on the phone and in the browser as well.</p><p data-l="sv">Se och redigera datum och gudstjänster från dina Nextcloud-kalendrar även i telefonen och i webbläsaren.</p><p data-l="sw">Tazama na uhariri tarehe na ibada kutoka kalenda zako za Nextcloud pia kwenye simu na kivinjari.</p>
       </article>
       <article class="card">
-        <h3><span data-l="de">Notizen in Studienprojekten</span><span data-l="en">Notes in study projects</span></h3>
+        <h3><span data-l="de">Notizen in Studienprojekten</span><span data-l="en">Notes in study projects</span><span data-l="sv">Anteckningar i studieprojekt</span><span data-l="sw">Madokezo katika miradi ya masomo</span></h3>
         <p data-l="de">Notizen gehören zu einem Projekt und liegen dort gesammelt, auf allen drei Geräten. Module und E-Books lassen sich gezielt in der Nextcloud ablegen und vom Handy laden.</p>
-        <p data-l="en">Notes belong to a project and are gathered there, on all three devices. Modules and e-books can be stored in your Nextcloud and loaded on the phone.</p>
+        <p data-l="en">Notes belong to a project and are gathered there, on all three devices. Modules and e-books can be stored in your Nextcloud and loaded on the phone.</p><p data-l="sv">Anteckningar hör till ett projekt och samlas där, på alla tre enheter. Moduler och e-böcker kan sparas i din Nextcloud och laddas i telefonen.</p><p data-l="sw">Madokezo ni ya mradi na hukusanywa humo, kwenye vifaa vyote vitatu. Moduli na vitabu pepe vinaweza kuhifadhiwa katika Nextcloud yako na kupakiwa kwenye simu.</p>
       </article>
     </div>
-    <p class="center small muted" style="margin-top:22px"><a href="https://codeberg.org/jens-s/Phos/src/branch/main/RELEASE-NOTES.md" rel="noopener"><span data-l="de">Alle Änderungen (englisch) →</span><span data-l="en">Full release notes →</span></a></p>
+    <p class="center small muted" style="margin-top:22px"><a href="https://codeberg.org/jens-s/Phos/src/branch/main/RELEASE-NOTES.md" rel="noopener"><span data-l="de">Alle Änderungen (englisch) →</span><span data-l="en">Full release notes →</span><span data-l="sv">Fullständiga versionsanteckningar →</span><span data-l="sw">Maelezo kamili ya toleo →</span></a></p>
   </div>
 </section>
 
@@ -124,30 +146,30 @@
   <div class="wrap">
     <div class="center">
       <div class="eyebrow">Phos</div>
-      <h2><span data-l="de">Eine Bibelsoftware, drei Orte</span><span data-l="en">One Bible app, three places</span></h2>
-      <p class="lead"><span data-l="de">Am Schreibtisch tief graben, unterwegs weiterlesen, im Browser teilen. Phos liest das offene SWORD-Format, das auch AndBible, BibleTime und Xiphos verwenden.</span><span data-l="en">Dig deep at the desk, keep reading on the go, share in the browser. Phos reads the open SWORD format also used by AndBible, BibleTime and Xiphos.</span></p>
+      <h2><span data-l="de">Eine Bibelsoftware, drei Orte</span><span data-l="en">One Bible app, three places</span><span data-l="sv">En bibelapp, tre platser</span><span data-l="sw">Programu moja ya Biblia, mahali patatu</span></h2>
+      <p class="lead"><span data-l="de">Am Schreibtisch tief graben, unterwegs weiterlesen, im Browser teilen. Phos liest das offene SWORD-Format, das auch AndBible, BibleTime und Xiphos verwenden.</span><span data-l="en">Dig deep at the desk, keep reading on the go, share in the browser. Phos reads the open SWORD format also used by AndBible, BibleTime and Xiphos.</span><span data-l="sv">Gräv djupt vid skrivbordet, läs vidare på språng, dela i webbläsaren. Phos läser det öppna SWORD-formatet som även AndBible, BibleTime och Xiphos använder.</span><span data-l="sw">Chimba kwa kina mezani, endelea kusoma ukiwa safarini, shiriki kwenye kivinjari. Phos husoma muundo huru wa SWORD unaotumiwa pia na AndBible, BibleTime na Xiphos.</span></p>
     </div>
     <div class="grid three" style="margin-top:36px">
       <article class="card">
         <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
         <h3>Phos Desktop</h3>
         <ul class="platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
-        <p><span data-l="de">Die Studienwerkstatt: Wortstudie mit Strong-Nummern, Interlinear, Evangelien-Synopse, historischer Atlas, Faktenseiten, Exegese- und Studienprojekte, Predigtplanung und Präsentationen.</span><span data-l="en">The study workshop: word study with Strong's numbers, interlinear, gospel synopsis, historical atlas, fact pages, exegesis and study projects, sermon planning and presentations.</span></p>
-        <a class="more" href="phos.html#desktop"><span data-l="de">Mehr zu Phos Desktop →</span><span data-l="en">More about Phos Desktop →</span></a>
+        <p><span data-l="de">Die Studienwerkstatt: Wortstudie mit Strong-Nummern, Interlinear, Evangelien-Synopse, historischer Atlas, Faktenseiten, Exegese- und Studienprojekte, Predigtplanung und Präsentationen.</span><span data-l="en">The study workshop: word study with Strong's numbers, interlinear, gospel synopsis, historical atlas, fact pages, exegesis and study projects, sermon planning and presentations.</span><span data-l="sv">Studieverkstaden: ordstudie med Strongs nummer, interlinjär, evangeliesynops, historisk atlas, faktasidor, exeges och studieprojekt, predikoplanering och presentationer.</span><span data-l="sw">Karakana ya kujifunza: uchunguzi wa neno kwa namba za Strong, mstari kwa mstari, ulinganisho wa Injili, atlasi ya kihistoria, kurasa za mambo muhimu, ufafanuzi na miradi ya masomo, mipango ya mahubiri na mawasilisho.</span></p>
+        <a class="more" href="phos.html#desktop"><span data-l="de">Mehr zu Phos Desktop →</span><span data-l="en">More about Phos Desktop →</span><span data-l="sv">Mer om Phos Desktop →</span><span data-l="sw">Zaidi kuhusu Phos Desktop →</span></a>
       </article>
       <article class="card">
         <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
         <h3>Phos Mobile</h3>
         <ul class="platforms"><li>Android</li></ul>
-        <p><span data-l="de">Bibel, Kommentare und Wörterbücher offline in der Tasche. Lesezeichen, Notizen und Lesepläne gleichen sich mit dem Desktop ab.</span><span data-l="en">Bibles, commentaries and dictionaries offline in your pocket. Bookmarks, notes and reading plans stay in step with the desktop.</span></p>
-        <a class="more" href="phos.html#mobile"><span data-l="de">Mehr zu Phos Mobile →</span><span data-l="en">More about Phos Mobile →</span></a>
+        <p><span data-l="de">Bibel, Kommentare und Wörterbücher offline in der Tasche. Lesezeichen, Notizen und Lesepläne gleichen sich mit dem Desktop ab.</span><span data-l="en">Bibles, commentaries and dictionaries offline in your pocket. Bookmarks, notes and reading plans stay in step with the desktop.</span><span data-l="sv">Biblar, kommentarer och ordböcker offline i fickan. Bokmärken, anteckningar och läsplaner följer med datorn.</span><span data-l="sw">Biblia, ufafanuzi na kamusi mfukoni bila mtandao. Alama, madokezo na mipango ya kusoma zinaenda sambamba na kompyuta.</span></p>
+        <a class="more" href="phos.html#mobile"><span data-l="de">Mehr zu Phos Mobile →</span><span data-l="en">More about Phos Mobile →</span><span data-l="sv">Mer om Phos Mobile →</span><span data-l="sw">Zaidi kuhusu Phos Mobile →</span></a>
       </article>
       <article class="card">
         <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 19h10.5a4.5 4.5 0 0 0 .7-8.95A6.5 6.5 0 0 0 5.6 9.4 4.8 4.8 0 0 0 7 19z"/></svg></div>
         <h3>Phos Nextcloud</h3>
-        <ul class="platforms"><li>Nextcloud 30–34</li><li><span data-l="de">Web-Oberfläche</span><span data-l="en">Web interface</span></li></ul>
-        <p><span data-l="de">Die eigene Nextcloud wird zur Drehscheibe: Synchronisation, Teilen mit Gruppen und eine Weboberfläche zum Lesen, Suchen und Präsentieren im Browser.</span><span data-l="en">Your own Nextcloud becomes the hub: sync, sharing with groups and a web interface for reading, searching and presenting in the browser.</span></p>
-        <a class="more" href="phos.html#nextcloud"><span data-l="de">Mehr zu Phos Nextcloud →</span><span data-l="en">More about Phos Nextcloud →</span></a>
+        <ul class="platforms"><li>Nextcloud 30–34</li><li><span data-l="de">Web-Oberfläche</span><span data-l="en">Web interface</span><span data-l="sv">Webbgränssnitt</span><span data-l="sw">Kiolesura cha wavuti</span></li></ul>
+        <p><span data-l="de">Die eigene Nextcloud wird zur Drehscheibe: Synchronisation, Teilen mit Gruppen und eine Weboberfläche zum Lesen, Suchen und Präsentieren im Browser.</span><span data-l="en">Your own Nextcloud becomes the hub: sync, sharing with groups and a web interface for reading, searching and presenting in the browser.</span><span data-l="sv">Din egen Nextcloud blir navet: synkronisering, delning med grupper och ett webbgränssnitt för att läsa, söka och presentera i webbläsaren.</span><span data-l="sw">Nextcloud yako mwenyewe inakuwa kitovu: usawazishaji, kushiriki na vikundi na kiolesura cha wavuti cha kusoma, kutafuta na kuwasilisha kwenye kivinjari.</span></p>
+        <a class="more" href="phos.html#nextcloud"><span data-l="de">Mehr zu Phos Nextcloud →</span><span data-l="en">More about Phos Nextcloud →</span><span data-l="sv">Mer om Phos Nextcloud →</span><span data-l="sw">Zaidi kuhusu Phos Nextcloud →</span></a>
       </article>
     </div>
   </div>
@@ -156,27 +178,27 @@
 <section class="section alt">
   <div class="wrap">
     <div class="center">
-      <div class="eyebrow"><span data-l="de">Für wen?</span><span data-l="en">Who is it for?</span></div>
-      <h2><span data-l="de">Für Predigt, Forschung und tägliches Lesen</span><span data-l="en">For preaching, research and daily reading</span></h2>
+      <div class="eyebrow"><span data-l="de">Für wen?</span><span data-l="en">Who is it for?</span><span data-l="sv">För vem?</span><span data-l="sw">Ni kwa ajili ya nani?</span></div>
+      <h2><span data-l="de">Für Predigt, Forschung und tägliches Lesen</span><span data-l="en">For preaching, research and daily reading</span><span data-l="sv">För predikan, forskning och daglig läsning</span><span data-l="sw">Kwa mahubiri, utafiti na usomaji wa kila siku</span></h2>
     </div>
     <div class="aud" style="margin-top:32px">
       <article class="card">
-        <div class="who"><span data-l="de">Pfarrer &amp; Gemeinde</span><span data-l="en">Pastors &amp; churches</span></div>
+        <div class="who"><span data-l="de">Pfarrer &amp; Gemeinde</span><span data-l="en">Pastors &amp; churches</span><span data-l="sv">Präster &amp; församlingar</span><span data-l="sw">Wachungaji &amp; makanisa</span></div>
         <p data-l="de">Gottesdienste planen, im Team über die Nextcloud, mit OpenLP-Export. Predigt als Studienprojekt vorbereiten. Präsentationen mit Referentenansicht und Handy-Fernbedienung. Eigene Predigten durchsuchbar machen.</p>
-        <p data-l="en">Plan services with your team through Nextcloud, with OpenLP export. Prepare sermons as study projects. Slides with presenter view and phone remote. Make your own sermons searchable.</p>
-        <a class="more" href="features.html#audiences"><span data-l="de">Was Phos dafür bietet →</span><span data-l="en">What Phos offers →</span></a>
+        <p data-l="en">Plan services with your team through Nextcloud, with OpenLP export. Prepare sermons as study projects. Slides with presenter view and phone remote. Make your own sermons searchable.</p><p data-l="sv">Planera gudstjänster med ditt team via Nextcloud, med export till OpenLP. Förbered predikningar som studieprojekt. Bilder med talarvy och fjärrkontroll i telefonen. Gör dina egna predikningar sökbara.</p><p data-l="sw">Panga ibada pamoja na timu yako kupitia Nextcloud, na usafirishaji kwa OpenLP. Andaa mahubiri kama miradi ya masomo. Slaidi zenye mwonekano wa mzungumzaji na rimoti ya simu. Fanya mahubiri yako mwenyewe yatafutike.</p>
+        <a class="more" href="features.html#audiences"><span data-l="de">Was Phos dafür bietet →</span><span data-l="en">What Phos offers →</span><span data-l="sv">Vad Phos erbjuder →</span><span data-l="sw">Phos inatoa nini →</span></a>
       </article>
       <article class="card">
-        <div class="who"><span data-l="de">Wissenschaft &amp; Studium</span><span data-l="en">Research &amp; study</span></div>
+        <div class="who"><span data-l="de">Wissenschaft &amp; Studium</span><span data-l="en">Research &amp; study</span><span data-l="sv">Forskning &amp; studier</span><span data-l="sw">Utafiti &amp; masomo</span></div>
         <p data-l="de">Exegese Schritt für Schritt in RTF oder LaTeX. Grundtext bis zum Syntaxbaum. Eine echte Abfragesprache mit Baukasten. Literatur aus IxTheo, Zotero und BibTeX. RGG¹, RE³, Kirchenväter und Talmud als Module.</p>
-        <p data-l="en">Exegesis step by step in RTF or LaTeX. Original languages down to the syntax tree. A real query language with a builder. Literature from IxTheo, Zotero and BibTeX. RGG¹, RE³, church fathers and Talmud as modules.</p>
-        <a class="more" href="features.html#audiences"><span data-l="de">Was Phos dafür bietet →</span><span data-l="en">What Phos offers →</span></a>
+        <p data-l="en">Exegesis step by step in RTF or LaTeX. Original languages down to the syntax tree. A real query language with a builder. Literature from IxTheo, Zotero and BibTeX. RGG¹, RE³, church fathers and Talmud as modules.</p><p data-l="sv">Exeges steg för steg i RTF eller LaTeX. Grundspråken ända ner till syntaxträdet. Ett riktigt frågespråk med en byggare. Litteratur från IxTheo, Zotero och BibTeX. RGG¹, RE³, kyrkofäder och Talmud som moduler.</p><p data-l="sw">Ufafanuzi hatua kwa hatua katika RTF au LaTeX. Lugha asilia hadi mti wa sintaksia. Lugha halisi ya maswali yenye kijenzi. Maandiko ya rejea kutoka IxTheo, Zotero na BibTeX. RGG¹, RE³, mababa wa kanisa na Talmud kama moduli.</p>
+        <a class="more" href="features.html#audiences"><span data-l="de">Was Phos dafür bietet →</span><span data-l="en">What Phos offers →</span><span data-l="sv">Vad Phos erbjuder →</span><span data-l="sw">Phos inatoa nini →</span></a>
       </article>
       <article class="card">
-        <div class="who"><span data-l="de">Bibelleser</span><span data-l="en">Bible readers</span></div>
+        <div class="who"><span data-l="de">Bibelleser</span><span data-l="en">Bible readers</span><span data-l="sv">Bibelläsare</span><span data-l="sw">Wasomaji wa Biblia</span></div>
         <p data-l="de">Startseite mit Leseplan und Tagesandacht. Personen und Orte direkt im Text, mit Stammbaum und Karte. Atlas, Synopse, Vorlesen. Offline auf dem Handy, Notizen kommen mit.</p>
-        <p data-l="en">Start page with reading plan and daily devotion. People and places right in the text, with family tree and map. Atlas, synopsis, read aloud. Offline on your phone, notes come along.</p>
-        <a class="more" href="features.html#audiences"><span data-l="de">Was Phos dafür bietet →</span><span data-l="en">What Phos offers →</span></a>
+        <p data-l="en">Start page with reading plan and daily devotion. People and places right in the text, with family tree and map. Atlas, synopsis, read aloud. Offline on your phone, notes come along.</p><p data-l="sv">Startsida med läsplan och dagens andakt. Personer och platser direkt i texten, med släktträd och karta. Atlas, synops, uppläsning. Offline i telefonen, anteckningarna följer med.</p><p data-l="sw">Ukurasa wa mwanzo wenye mpango wa kusoma na ibada ya kila siku. Watu na mahali moja kwa moja katika maandishi, pamoja na mti wa familia na ramani. Atlasi, ulinganisho, kusoma kwa sauti. Bila mtandao kwenye simu yako, madokezo yanakuja nawe.</p>
+        <a class="more" href="features.html#audiences"><span data-l="de">Was Phos dafür bietet →</span><span data-l="en">What Phos offers →</span><span data-l="sv">Vad Phos erbjuder →</span><span data-l="sw">Phos inatoa nini →</span></a>
       </article>
     </div>
   </div>
@@ -185,18 +207,18 @@
 <section class="section">
   <div class="wrap grid two" style="align-items:stretch">
     <article class="card">
-      <div class="eyebrow"><span data-l="de">Lokale KI</span><span data-l="en">Local AI</span></div>
-      <h3 style="font-size:1.5rem"><span data-l="de">KI, die bei dir zu Hause bleibt</span><span data-l="en">AI that stays at home</span></h3>
+      <div class="eyebrow"><span data-l="de">Lokale KI</span><span data-l="en">Local AI</span><span data-l="sv">Lokal AI</span><span data-l="sw">AI ya ndani</span></div>
+      <h3 style="font-size:1.5rem"><span data-l="de">KI, die bei dir zu Hause bleibt</span><span data-l="en">AI that stays at home</span><span data-l="sv">AI som stannar hemma</span><span data-l="sw">AI inayobaki nyumbani</span></h3>
       <p data-l="de">Ein Assistent richtet Ollama passend zu deiner Grafikkarte ein und baut eine Suche über deine eigene Bibliothek. Antworten kommen mit Quellen, offline und privat. Cloud-Anbieter nur, wenn du es willst.</p>
-      <p data-l="en">A wizard sets up Ollama to fit your graphics card and builds a search over your own library. Answers come with sources, offline and private. Cloud providers only if you want them.</p>
-      <a class="more" href="features.html#ai"><span data-l="de">Mehr zur lokalen KI →</span><span data-l="en">More about local AI →</span></a>
+      <p data-l="en">A wizard sets up Ollama to fit your graphics card and builds a search over your own library. Answers come with sources, offline and private. Cloud providers only if you want them.</p><p data-l="sv">En guide installerar Ollama anpassat till ditt grafikkort och bygger en sökning över ditt eget bibliotek. Svaren kommer med källor, offline och privat. Molntjänster bara om du vill.</p><p data-l="sw">Msaidizi huweka Ollama kulingana na kadi yako ya michoro na hujenga utafutaji juu ya maktaba yako mwenyewe. Majibu huja na vyanzo, bila mtandao na kwa faragha. Huduma za wingu ikiwa tu unazitaka.</p>
+      <a class="more" href="features.html#ai"><span data-l="de">Mehr zur lokalen KI →</span><span data-l="en">More about local AI →</span><span data-l="sv">Mer om lokal AI →</span><span data-l="sw">Zaidi kuhusu AI ya ndani →</span></a>
     </article>
     <article class="card">
-      <div class="eyebrow"><span data-l="de">Offen vernetzt</span><span data-l="en">Open by design</span></div>
-      <h3 style="font-size:1.5rem"><span data-l="de">Zu Hause im Universum freier Software</span><span data-l="en">At home in free software</span></h3>
+      <div class="eyebrow"><span data-l="de">Offen vernetzt</span><span data-l="en">Open by design</span><span data-l="sv">Öppen från grunden</span><span data-l="sw">Huru kwa msingi</span></div>
+      <h3 style="font-size:1.5rem"><span data-l="de">Zu Hause im Universum freier Software</span><span data-l="en">At home in free software</span><span data-l="sv">Hemma i fri programvara</span><span data-l="sw">Nyumbani katika programu huru</span></h3>
       <p data-l="de">Eigene Nextcloud statt fremder Server. Dazu AndBible, WebDAV, CalDAV/CardDAV, Zotero, BibTeX, OpenLP und offene SWORD-Module. Alles freie Software.</p>
-      <p data-l="en">Your own Nextcloud instead of someone else's server. Plus AndBible, WebDAV, CalDAV/CardDAV, Zotero, BibTeX, OpenLP and open SWORD modules. All free software.</p>
-      <a class="more" href="features.html#open"><span data-l="de">Alle Anbindungen →</span><span data-l="en">All integrations →</span></a>
+      <p data-l="en">Your own Nextcloud instead of someone else's server. Plus AndBible, WebDAV, CalDAV/CardDAV, Zotero, BibTeX, OpenLP and open SWORD modules. All free software.</p><p data-l="sv">Din egen Nextcloud i stället för någon annans server. Dessutom AndBible, WebDAV, CalDAV/CardDAV, Zotero, BibTeX, OpenLP och öppna SWORD-moduler. Allt fri programvara.</p><p data-l="sw">Nextcloud yako mwenyewe badala ya seva ya mtu mwingine. Pamoja na AndBible, WebDAV, CalDAV/CardDAV, Zotero, BibTeX, OpenLP na moduli huru za SWORD. Zote ni programu huru.</p>
+      <a class="more" href="features.html#open"><span data-l="de">Alle Anbindungen →</span><span data-l="en">All integrations →</span><span data-l="sv">Alla integrationer →</span><span data-l="sw">Miunganisho yote →</span></a>
     </article>
   </div>
 </section>
@@ -205,46 +227,46 @@
   <div class="wrap">
     <div class="center">
       <div class="eyebrow">Sync</div>
-      <h2><span data-l="de">Deine Daten, deine Nextcloud</span><span data-l="en">Your data, your Nextcloud</span></h2>
-      <p class="lead"><span data-l="de">Lesezeichen, Notizen, Lesepläne, Arbeitsbereiche, Studienprojekte und Predigten wandern über deine eigene Nextcloud zwischen den Geräten. Kein fremder Server, kein Konto bei Dritten. Wochenlang offline zu sein ist der Normalfall, kein Fehler.</span><span data-l="en">Bookmarks, notes, reading plans, workspaces, study projects and sermons move between devices through your own Nextcloud. No third-party server, no third-party account. Being offline for weeks is the normal case, not an error.</span></p>
+      <h2><span data-l="de">Deine Daten, deine Nextcloud</span><span data-l="en">Your data, your Nextcloud</span><span data-l="sv">Dina data, din Nextcloud</span><span data-l="sw">Data yako, Nextcloud yako</span></h2>
+      <p class="lead"><span data-l="de">Lesezeichen, Notizen, Lesepläne, Arbeitsbereiche, Studienprojekte und Predigten wandern über deine eigene Nextcloud zwischen den Geräten. Kein fremder Server, kein Konto bei Dritten. Wochenlang offline zu sein ist der Normalfall, kein Fehler.</span><span data-l="en">Bookmarks, notes, reading plans, workspaces, study projects and sermons move between devices through your own Nextcloud. No third-party server, no third-party account. Being offline for weeks is the normal case, not an error.</span><span data-l="sv">Bokmärken, anteckningar, läsplaner, arbetsytor, studieprojekt och predikningar flyttar mellan enheterna via din egen Nextcloud. Ingen främmande server, inget främmande konto. Att vara offline i veckor är normalfallet, inte ett fel.</span><span data-l="sw">Alama, madokezo, mipango ya kusoma, maeneo ya kazi, miradi ya masomo na mahubiri huhamia kati ya vifaa kupitia Nextcloud yako mwenyewe. Hakuna seva ya mtu mwingine, hakuna akaunti ya mtu mwingine. Kukaa bila mtandao kwa wiki ni hali ya kawaida, si hitilafu.</span></p>
     </div>
     <div class="sync" role="img" aria-label="Phos Desktop ⇄ Phos Nextcloud ⇄ Phos Mobile">
       <div class="node"><b>Phos Desktop</b><span>Linux · Windows · macOS</span></div>
       <div class="arrow" aria-hidden="true">⇄</div>
-      <div class="node hub"><b>Phos Nextcloud</b><span data-l="de">Sync · Teilen · Web</span><span data-l="en">Sync · sharing · web</span></div>
+      <div class="node hub"><b>Phos Nextcloud</b><span data-l="de">Sync · Teilen · Web</span><span data-l="en">Sync · sharing · web</span><span data-l="sv">Synk · delning · webb</span><span data-l="sw">Usawazishaji · kushiriki · wavuti</span></div>
       <div class="arrow" aria-hidden="true">⇄</div>
       <div class="node"><b>Phos Mobile</b><span>Android</span></div>
     </div>
-    <p class="center small muted" style="margin-top:22px"><span data-l="de">Zusätzlich gleicht Phos Lesezeichen mit AndBible ab.</span><span data-l="en">Phos can also sync bookmarks with AndBible.</span>
-      <a href="features.html#together"><span data-l="de">So arbeiten die drei zusammen →</span><span data-l="en">How the three work together →</span></a></p>
+    <p class="center small muted" style="margin-top:22px"><span data-l="de">Zusätzlich gleicht Phos Lesezeichen mit AndBible ab.</span><span data-l="en">Phos can also sync bookmarks with AndBible.</span><span data-l="sv">Phos kan också synkronisera bokmärken med AndBible.</span><span data-l="sw">Phos inaweza pia kusawazisha alama na AndBible.</span>
+      <a href="features.html#together"><span data-l="de">So arbeiten die drei zusammen →</span><span data-l="en">How the three work together →</span><span data-l="sv">Hur de tre samverkar →</span><span data-l="sw">Jinsi hizi tatu zinavyoshirikiana →</span></a></p>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
     <div class="eyebrow">German Sword Modules</div>
-    <h2><span data-l="de">Deutsche Module für jede SWORD-Bibelsoftware</span><span data-l="en">German modules for every SWORD Bible app</span></h2>
-    <p class="lead"><span data-l="de">Aus gemeinfreien und frei lizenzierten Quellen aufbereitet: von Calvin und Luther über Spurgeon und Kroeker bis zu Lexika wie der RGG und der Realencyklopädie, dazu griechische Kirchenväter, rabbinische Texte, Bibelatlanten und Lesepläne.</span><span data-l="en">Prepared from public-domain and freely licensed sources: from Calvin and Luther to Spurgeon and Kroeker, lexicons such as the RGG and the Realencyklopädie, plus Greek church fathers, rabbinic texts, Bible atlases and reading plans.</span></p>
+    <h2><span data-l="de">Deutsche Module für jede SWORD-Bibelsoftware</span><span data-l="en">German modules for every SWORD Bible app</span><span data-l="sv">Tyska moduler för alla SWORD-bibelappar</span><span data-l="sw">Moduli za Kijerumani kwa kila programu ya Biblia ya SWORD</span></h2>
+    <p class="lead"><span data-l="de">Aus gemeinfreien und frei lizenzierten Quellen aufbereitet: von Calvin und Luther über Spurgeon und Kroeker bis zu Lexika wie der RGG und der Realencyklopädie, dazu griechische Kirchenväter, rabbinische Texte, Bibelatlanten und Lesepläne.</span><span data-l="en">Prepared from public-domain and freely licensed sources: from Calvin and Luther to Spurgeon and Kroeker, lexicons such as the RGG and the Realencyklopädie, plus Greek church fathers, rabbinic texts, Bible atlases and reading plans.</span><span data-l="sv">Framtagna ur källor i allmän egendom eller med fri licens: från Calvin och Luther till Spurgeon och Kroeker, lexikon som RGG och Realencyklopädie, dessutom grekiska kyrkofäder, rabbinska texter, bibelatlaser och läsplaner.</span><span data-l="sw">Zimeandaliwa kutoka vyanzo huru kwa umma au vyenye leseni huru: kuanzia Calvin na Luther hadi Spurgeon na Kroeker, kamusi kama RGG na Realencyklopädie, pamoja na mababa wa kanisa wa Kigiriki, maandishi ya kirabi, atlasi za Biblia na mipango ya kusoma.</span></p>
     <div class="stats">
-      <div class="stat"><b data-count="modules">1510</b><span data-l="de">Module</span><span data-l="en">modules</span></div>
-      <div class="stat"><b data-count="authors">520</b><span data-l="de">Autoren</span><span data-l="en">authors</span></div>
-      <div class="stat"><b data-count="reference">40</b><span data-l="de">Bibeln, Kommentare, Lexika, Karten, Lesepläne</span><span data-l="en">Bibles, commentaries, lexicons, maps, reading plans</span></div>
-      <div class="stat"><b>2</b><span data-l="de">Repositorien: Alpha und Beta</span><span data-l="en">repositories: alpha and beta</span></div>
+      <div class="stat"><b data-count="modules">1510</b><span data-l="de">Module</span><span data-l="en">modules</span><span data-l="sv">moduler</span><span data-l="sw">moduli</span></div>
+      <div class="stat"><b data-count="authors">520</b><span data-l="de">Autoren</span><span data-l="en">authors</span><span data-l="sv">författare</span><span data-l="sw">waandishi</span></div>
+      <div class="stat"><b data-count="reference">40</b><span data-l="de">Bibeln, Kommentare, Lexika, Karten, Lesepläne</span><span data-l="en">Bibles, commentaries, lexicons, maps, reading plans</span><span data-l="sv">Biblar, kommentarer, lexikon, kartor, läsplaner</span><span data-l="sw">Biblia, ufafanuzi, kamusi, ramani, mipango ya kusoma</span></div>
+      <div class="stat"><b>2</b><span data-l="de">Repositorien: Alpha und Beta</span><span data-l="en">repositories: alpha and beta</span><span data-l="sv">förråd: alpha och beta</span><span data-l="sw">hazina: alpha na beta</span></div>
     </div>
     <div class="covers" id="cover-wall" aria-label="Buchcover / Book covers"></div>
     <div class="grid two" style="margin-top:40px; align-items:start">
       <div>
-        <h3><span data-l="de">In deiner Bibelsoftware hinzufügen</span><span data-l="en">Add to your Bible app</span></h3>
-        <p class="muted"><span data-l="de">In AndBible, BibleTime, Xiphos und anderen SWORD-Programmen diese Adressen als Repository eintragen. Phos kennt sie bereits.</span><span data-l="en">Enter these addresses as repositories in AndBible, BibleTime, Xiphos and other SWORD apps. Phos already knows them.</span></p>
-        <div class="repo"><span class="tag">Alpha</span><code>https://sword.luki.org/alpha</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/alpha"><span data-l="de">Kopieren</span><span data-l="en">Copy</span></button></div>
-        <div class="repo"><span class="tag">Beta</span><code>https://sword.luki.org/beta</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/beta"><span data-l="de">Kopieren</span><span data-l="en">Copy</span></button></div>
+        <h3><span data-l="de">In deiner Bibelsoftware hinzufügen</span><span data-l="en">Add to your Bible app</span><span data-l="sv">Lägg till i din bibelapp</span><span data-l="sw">Ongeza kwenye programu yako ya Biblia</span></h3>
+        <p class="muted"><span data-l="de">In AndBible, BibleTime, Xiphos und anderen SWORD-Programmen diese Adressen als Repository eintragen. Phos kennt sie bereits.</span><span data-l="en">Enter these addresses as repositories in AndBible, BibleTime, Xiphos and other SWORD apps. Phos already knows them.</span><span data-l="sv">Ange de här adresserna som förråd i AndBible, BibleTime, Xiphos och andra SWORD-appar. Phos känner redan till dem.</span><span data-l="sw">Weka anwani hizi kama hazina katika AndBible, BibleTime, Xiphos na programu nyingine za SWORD. Phos tayari inazijua.</span></p>
+        <div class="repo"><span class="tag">Alpha</span><code>https://sword.luki.org/alpha</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/alpha"><span data-l="de">Kopieren</span><span data-l="en">Copy</span><span data-l="sv">Kopiera</span><span data-l="sw">Nakili</span></button></div>
+        <div class="repo"><span class="tag">Beta</span><code>https://sword.luki.org/beta</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/beta"><span data-l="de">Kopieren</span><span data-l="en">Copy</span><span data-l="sv">Kopiera</span><span data-l="sw">Nakili</span></button></div>
       </div>
       <div>
-        <h3><span data-l="de">Mithelfen</span><span data-l="en">Help out</span></h3>
-        <p class="muted"><span data-l="de">Viele Module stammen aus OCR alter Drucke. Wer Fehler meldet, Korrektur liest oder die XML-Quellen verbessert, macht sie für alle besser.</span><span data-l="en">Many modules come from OCR of old prints. Reporting errors, proofreading or improving the XML sources makes them better for everyone.</span></p>
+        <h3><span data-l="de">Mithelfen</span><span data-l="en">Help out</span><span data-l="sv">Hjälp till</span><span data-l="sw">Saidia</span></h3>
+        <p class="muted"><span data-l="de">Viele Module stammen aus OCR alter Drucke. Wer Fehler meldet, Korrektur liest oder die XML-Quellen verbessert, macht sie für alle besser.</span><span data-l="en">Many modules come from OCR of old prints. Reporting errors, proofreading or improving the XML sources makes them better for everyone.</span><span data-l="sv">Många moduler kommer från OCR av gamla tryck. Att rapportera fel, korrekturläsa eller förbättra XML-källtexterna gör dem bättre för alla.</span><span data-l="sw">Moduli nyingi zinatokana na OCR ya machapisho ya zamani. Kuripoti makosa, kusahihisha au kuboresha vyanzo vya XML huzifanya ziwe bora kwa kila mtu.</span></p>
         <div class="btn-row">
-          <a class="btn primary" href="modules.html"><span data-l="de">Zum Katalog</span><span data-l="en">Open the catalogue</span></a>
-          <a class="btn ghost" href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a>
+          <a class="btn primary" href="modules.html"><span data-l="de">Zum Katalog</span><span data-l="en">Open the catalogue</span><span data-l="sv">Öppna katalogen</span><span data-l="sw">Fungua katalogi</span></a>
+          <a class="btn ghost" href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a>
         </div>
       </div>
     </div>
@@ -258,11 +280,11 @@
         <a class="brand" href="index.html"><span class="logo"><img src="assets/img/phos-icon.png" width="38" height="38" alt=""></span><span>Phos <span class="greek">φῶς</span></span></a>
         <p style="margin-top:12px">
           <span data-l="de">Freie Bibelstudien-Software und deutsche SWORD-Module aus gemeinfreien und frei lizenzierten Quellen.</span>
-          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span>
+          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span><span data-l="sv">Fri programvara för bibelstudier och tyska SWORD-moduler från källor i allmän egendom eller med fri licens.</span><span data-l="sw">Programu huru ya kujifunza Biblia na moduli za SWORD za Kijerumani kutoka vyanzo huru kwa umma au vyenye leseni huru.</span>
         </p>
         <p class="small">
-          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span>
-          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span>
+          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span><span data-l="sv">Modulerna har vänligen fått sin plats hos</span><span data-l="sw">Moduli zinahifadhiwa kwa hisani na</span>
+          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span><span data-l="sv">Tack!</span><span data-l="sw">Asante!</span>
         </p>
       </div>
       <div>
@@ -271,26 +293,26 @@
           <li><a href="phos.html#desktop">Phos Desktop</a></li>
           <li><a href="phos.html#mobile">Phos Mobile</a></li>
           <li><a href="phos.html#nextcloud">Phos Nextcloud</a></li>
-          <li><a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a></li>
-          <li><a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a></li>
-          <li><a href="sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span></a></li>
+          <li><a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a></li>
+          <li><a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a></li>
+          <li><a href="sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span><span data-l="sv">Källor &amp; licenser</span><span data-l="sw">Vyanzo &amp; leseni</span></a></li>
           <li><a href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg</a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Module</span><span data-l="en">Modules</span></h4>
+        <h4><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></h4>
         <ul>
-          <li><a href="modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span></a></li>
-          <li><a href="modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span></a></li>
+          <li><a href="modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span><span data-l="sv">Katalog</span><span data-l="sw">Katalogi</span></a></li>
+          <li><a href="modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span><span data-l="sv">Installation</span><span data-l="sw">Usakinishaji</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span><span data-l="sv">Källor</span><span data-l="sw">Vyanzo</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span><span data-l="sv">Rapportera ett fel</span><span data-l="sw">Ripoti kosa</span></a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span></h4>
+        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span><span data-l="sv">Mer</span><span data-l="sw">Zaidi</span></h4>
         <ul>
-          <li><a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a></li>
-          <li><a href="contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span></a></li>
+          <li><a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a></li>
+          <li><a href="contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span><span data-l="sv">Källor &amp; tack</span><span data-l="sw">Vyanzo &amp; shukrani</span></a></li>
           <li><a href="https://crosswire.org/sword/" rel="noopener">The SWORD Project</a></li>
           <li><a href="https://wiki.crosswire.org/Main_Page" rel="noopener">CrossWire Wiki</a></li>
         </ul>
@@ -298,7 +320,7 @@
     </div>
     <div class="copyright">
       <span data-l="de">Phos ist freie Software (AGPLv3 / GPLv2). Die Lizenz jedes Moduls steht im Katalog.</span>
-      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span>
+      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span><span data-l="sv">Phos är fri programvara (AGPLv3 / GPLv2). Varje moduls licens anges i katalogen.</span><span data-l="sw">Phos ni programu huru (AGPLv3 / GPLv2). Leseni ya kila moduli imeorodheshwa katika katalogi.</span>
     </div>
   </div>
 </footer>

@@ -7,7 +7,10 @@
 <figure class="phone"><img src="{{ROOT}}assets/img/docs/mobile-settings.webp" width="540" height="1200" alt="Einstellungen" loading="lazy"></figure>
 <table>
   <tr><th>Bereich</th><th>Einstellungen</th></tr>
-  <tr><td><span class="ui">Allgemein</span></td><td><span class="ui">Anzeigesprache:</span> Deutsch, Englisch, Schwedisch oder Suaheli, wirkt sofort</td></tr>
+  <tr><td><span class="ui">Allgemein</span></td><td><span class="ui">Anzeigesprache:</span> Deutsch, Englisch, Schwedisch oder Suaheli, vollständig nach einem Neustart; <span class="ui">Ersteinrichtung erneut starten</span>; <span class="ui">Einführung zeigen</span></td></tr>
+  <tr><td><span class="ui">Startseite</span></td><td><span class="ui">„Heute“ beim Start zeigen</span>; Bereiche ein- und ausblenden: Bibellese, Impulse, Gebetszeit, Gebetsanliegen, Vers des Tages, Schnellzugriff, Suchfeld</td></tr>
+  <tr><td><span class="ui">KI</span></td><td>Ein eigenes Konto bei OpenAI, Anthropic, Gemini, Mistral oder einem kompatiblen Dienst (Server-Adresse …/v1, z. B. ein lokales Ollama): Anbieter wählen, API-Schlüssel eintragen, Modell wählen. Der Schlüssel liegt verschlüsselt auf dem Gerät. Danach gibt es beim Markieren <span class="ui">KI fragen …</span>; die Antwort kommt in der Sprache der Oberfläche.</td></tr>
+  <tr><td><span class="ui">Satzbau (Grundtext)</span></td><td><span class="ui">Syntaxdaten Griechisch/Hebräisch</span> herunterladen; danach zeigt langes Drücken auf einen Vers <span class="ui">Satzbau</span></td></tr>
   <tr><td><span class="ui">Darstellung</span></td><td><span class="ui">Farbschema</span> (<span class="ui">Hell</span>, <span class="ui">Dunkel</span>, <span class="ui">Sepia</span>, <span class="ui">Auto</span>), <span class="ui">Schriftgröße</span></td></tr>
   <tr><td><span class="ui">Bibeltext</span></td><td><span class="ui">Perikopen-Überschriften</span>, <span class="ui">Literarische Struktur</span> (färbt und rückt Verse nach ihrer Stellung im Chiasmus ein), Personen und Orte im Text markieren</td></tr>
   <tr><td><span class="ui">Standardmodule</span></td><td>Standardbibel, griechisches und hebräisches Wörterbuch für Strong-Nummern</td></tr>
@@ -21,8 +24,8 @@
 <ul>
   <li><b>Geräte:</b> Android 8 oder neuer, 64-Bit-ARM. Kein iPhone/iPad.</li>
   <li><b>Kein Tracking:</b> Phos Mobile sammelt keine Nutzungsdaten. Sync geht nur an Server, die du selbst einträgst.</li>
-  <li><b>Weniger Werkzeuge als am Desktop:</b> Wortstudie, Atlas, Exegese, Präsentationen und KI gibt es (noch) nicht auf dem Handy. Predigten sind nur lesbar, Projekte nehmen Notizen auf, die Suche kennt nur UND-Verknüpfungen.</li>
-  <li><b>Sprache:</b> Menü und Einstellungen sind übersetzt, einige Bildschirme zeigen noch englische Beschriftungen.</li>
+  <li><b>Weniger Werkzeuge als am Desktop:</b> Wortstudie, Atlas, Exegese und Präsentationen gibt es (noch) nicht auf dem Handy; die KI beantwortet Fragen zum markierten Text, eine KI-Suche in der eigenen Bibliothek gibt es nur am Desktop. Predigten sind nur lesbar, Projekte nehmen Notizen auf, die Suche kennt nur UND-Verknüpfungen.</li>
+  <li><b>Sprache:</b> die ganze App ist auf Deutsch, Englisch, Schwedisch und Suaheli übersetzt; der App-Name auf dem Startbildschirm folgt der Sprache des Geräts.</li>
   <li><b>Verbreitung:</b> Phos Mobile gibt es als APK auf <a href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg</a>, noch nicht in einem App-Store.</li>
 </ul>
 </div>
@@ -34,9 +37,12 @@
 <figure class="phone"><img src="{{ROOT}}assets/img/docs/mobile-settings.webp" width="540" height="1200" alt="Settings" loading="lazy"></figure>
 <table>
   <tr><th>Section</th><th>Settings</th></tr>
-  <tr><td><span class="ui">General</span></td><td><span class="ui">Display language:</span> German, English, Swedish or Swahili, applies immediately</td></tr>
+  <tr><td><span class="ui">General</span></td><td><span class="ui">Display language:</span> German, English, Swedish or Swahili, fully after a restart; <span class="ui">Run first-time setup again</span>; <span class="ui">Show introduction</span></td></tr>
   <tr><td><span class="ui">Display</span></td><td><span class="ui">Theme</span> (<span class="ui">Light</span>, <span class="ui">Dark</span>, <span class="ui">Sepia</span>, <span class="ui">Auto</span>), <span class="ui">Font size</span></td></tr>
   <tr><td><span class="ui">Bible text</span></td><td><span class="ui">Pericope headings</span>, <span class="ui">Literary structure</span> (colours and indents verses by their place in the chiasm), mark people and places in the text</td></tr>
+  <tr><td><span class="ui">Start page</span></td><td><span class="ui">Show “Today” at start</span>; show or hide sections: reading, impulses, prayer time, prayer requests, verse of the day, quick access, search field</td></tr>
+  <tr><td><span class="ui">AI</span></td><td>Your own account with OpenAI, Anthropic, Gemini, Mistral or a compatible service (server address …/v1, e.g. a local Ollama): pick the provider, enter the API key, choose a model. The key is stored encrypted on the device. Marking text then offers <span class="ui">Ask AI…</span>; answers come in the interface language.</td></tr>
+  <tr><td><span class="ui">Sentence structure (original text)</span></td><td>download <span class="ui">Syntax data Greek/Hebrew</span>; then long-pressing a verse offers <span class="ui">Sentence structure</span></td></tr>
   <tr><td><span class="ui">Default modules</span></td><td>default Bible, Greek and Hebrew dictionary for Strong's numbers</td></tr>
   <tr><td><span class="ui">Read aloud</span></td><td>reading speed; the voice comes from Android's text-to-speech</td></tr>
 </table>
@@ -48,8 +54,8 @@
 <ul>
   <li><b>Devices:</b> Android 8 or newer, 64-bit ARM. No iPhone/iPad.</li>
   <li><b>No tracking:</b> Phos Mobile collects no usage data. Sync only goes to servers you enter yourself.</li>
-  <li><b>Fewer tools than on the desktop:</b> word study, atlas, exegesis, presentations and AI are not on the phone (yet). Sermons are read-only, projects take notes, search supports AND only.</li>
-  <li><b>Language:</b> the menu and settings are translated; some screens still show English labels.</li>
+  <li><b>Fewer tools than on the desktop:</b> word study, atlas, exegesis and presentations are not on the phone (yet); AI answers questions on marked text, an AI search of your own library is only on the desktop. Sermons are read-only, projects take notes, search supports AND only.</li>
+  <li><b>Language:</b> the whole app is translated into German, English, Swedish and Swahili; the app name on the home screen follows the device language.</li>
   <li><b>Distribution:</b> Phos Mobile is available as an APK on <a href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg</a>, not yet in an app store.</li>
 </ul>
 </div>

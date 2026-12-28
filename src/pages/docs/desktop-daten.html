@@ -1,0 +1,125 @@
+<h1><span data-l="de">Daten, Sicherung, Fehlersuche</span><span data-l="en">Data, backup, troubleshooting</span></h1>
+
+<div data-l="de">
+<p class="lead">Wo Phos deine Daten ablegt, was du sichern solltest, was gefahrlos gelöscht werden kann und was hilft, wenn etwas nicht läuft.</p>
+
+<h2>Wo die Daten liegen</h2>
+<table>
+  <tr><th>Was</th><th>Linux / macOS</th><th>Windows</th></tr>
+  <tr><td><b>Bücher</b> (SWORD-Module)</td><td><code>~/.sword/</code></td><td><code>%APPDATA%\Sword\</code></td></tr>
+  <tr><td><b>Deine Dokumente:</b> Exegesen, Predigten, Präsentationen, Planer, Eigene Werke (Liste), Druckbibliothek</td><td><code>~/phos/documents/</code></td><td><code>%USERPROFILE%\phos\documents\</code></td></tr>
+  <tr><td><b>Einstellungen und Studiendaten:</b> Lesezeichen, Notizen, Labels, Arbeitsbereiche, Lesepläne, Studienprojekte, E-Books, Gebetsanliegen, Sync-Zustand</td><td><code>~/.config/BVC/</code></td><td><code>%APPDATA%\BVC\</code></td></tr>
+</table>
+<p>Der Ordnername <code>BVC</code> ist historisch und bleibt aus Kompatibilitätsgründen so. Andere SWORD-Programme (BibleTime, Xiphos) nutzen denselben Ordner <code>.sword</code> – dort installierte Bücher siehst du auch in Phos und umgekehrt.</p>
+
+<h2>Sichern</h2>
+<p>Am einfachsten ist <a href="desktop-sync.html">Phos Nextcloud</a>: Lesezeichen, Notizen, Labels, Lesepläne, Arbeitsbereiche, Exegesen, Predigten, Präsentationen, Studienprojekte, Gebetsanliegen und auf Wunsch Bücher und E-Books liegen dann auf deinem Server und auf jedem verbundenen Gerät.</p>
+<p>Für eine Sicherung von Hand reichen die drei Ordner oben. Wer Platz sparen will, lässt die Caches weg (nächster Abschnitt) – Phos baut sie beim nächsten Start wieder auf. Vor dem Zurückspielen Phos beenden.</p>
+<p><b>Umzug auf einen neuen Rechner:</b> Phos installieren, einmal starten und beenden, dann die drei Ordner hinüberkopieren. Mit Phos Nextcloud genügt es, das neue Gerät zu verbinden; Bücher, die du online gespeichert hast, kommen von selbst.</p>
+
+<h2>Caches – dürfen weg</h2>
+<p>Diese Dateien und Ordner in <code>BVC</code> berechnet Phos selbst und baut sie bei Bedarf neu auf. Sie können mehrere Gigabyte groß werden:</p>
+<ul>
+  <li><code>textindex/</code>, <code>searchindex.sqlite3</code>, <code>modindex.sqlite</code> – Suchindizes (der Neuaufbau dauert einige Minuten bis eine Stunde, im Hintergrund);</li>
+  <li><code>imgprev/</code>, <code>icon_cache/</code> – Vorschaubilder und Symbole;</li>
+  <li><code>cef-cache/</code> – Zwischenspeicher der eingebauten Browser-Ansicht;</li>
+  <li><code>wordstudy-*.txt</code>, <code>wordstudy-*.idx</code> – Zwischenergebnisse der Wortstudie;</li>
+  <li><code>v11n-cache/</code>, <code>andbible-ws-merged.sqlite3</code> – Startbeschleuniger.</li>
+</ul>
+<div class="note"><p>Nicht löschen: <code>bvc.conf</code>, <code>bookmarks.json</code>, <code>workspaces.json</code>, <code>readingplans.json</code>, <code>projects/</code>, <code>ebooks/</code>, <code>ncsync-state.json</code> – darin stecken deine Daten bzw. der Stand der Synchronisierung.</p></div>
+
+<h2>Wenn etwas hakt</h2>
+<h3>Phos startet nicht oder bleibt leer</h3>
+<ul>
+  <li>Läuft noch eine zweite Phos-Instanz (z. B. nach einem Absturz im Hintergrund)? Beenden und neu starten.</li>
+  <li>Nach einem Absturz kann eine Sperrdatei der Browser-Ansicht übrig bleiben: in <code>BVC/cef-cache/</code> die Dateien <code>SingletonLock</code>, <code>SingletonSocket</code> und <code>SingletonCookie</code> löschen.</li>
+  <li>Hilft das nicht, den ganzen Ordner <code>cef-cache</code> löschen.</li>
+</ul>
+<h3>Phos startet langsam</h3>
+<ul>
+  <li>Beim allerersten Start nach einem Update oder nach vielen neuen Büchern baut Phos Symbole und Suchindex auf – ab dem zweiten Start geht es schneller.</li>
+  <li>Mit Phos Nextcloud wartet der Start auf den Abgleich mit dem Server (meist unter einer Sekunde). Ist der Server nicht erreichbar, startet Phos nach der Zeitüberschreitung offline.</li>
+  <li>Genaue Zeiten zeigt ein Start mit <code>-v</code> (siehe unten): Zeilen mit <code>PERF</code> nennen die Dauer jedes Schritts.</li>
+</ul>
+<h3>Ein Buch zeigt keinen Text</h3>
+<ul>
+  <li><span class="ui">Bücher verwalten</span> öffnen und das Buch neu installieren.</li>
+  <li>Bei selbst gebauten Modulen: Stimmen Modulname in der <code>.conf</code> und <code>DataPath</code>? Siehe <a href="autoren.html">Eigene Module</a>.</li>
+</ul>
+<h3>Suche findet zu wenig</h3>
+<p>Der Suchindex wird nach der Installation im Hintergrund aufgebaut; die Bibliothek zeigt mit einem orangen Symbol, welches Buch gerade an der Reihe ist. Zum Neuaufbau die Index-Dateien (siehe Caches) löschen und Phos neu starten.</p>
+<h3>KI antwortet nicht</h3>
+<p><span class="ui">Einstellungen</span> → <span class="ui">KI</span> → <span class="ui">Verbindung testen</span>. Bei lokaler KI muss Ollama laufen und das Modell geladen sein; bei Cloud-Anbietern stimmt der Schlüssel? Siehe <a href="desktop-ki.html">KI-Assistent</a>.</p>
+<h3>Sync meldet Konflikte</h3>
+<p>Ein Klick auf die Sync-Meldung in der Statusleiste zeigt sie; du entscheidest je Eintrag, welche Fassung bleibt. Siehe <a href="desktop-sync.html">Synchronisierung</a>.</p>
+
+<h2>Protokoll für Fehlermeldungen</h2>
+<p>Phos mit <code>-v</code> starten schreibt ein ausführliches Protokoll:</p>
+<ul>
+  <li><b>Linux:</b> im Terminal <code>./phos-0.9.0-x86_64.AppImage -v 2&gt;&amp;1 | tee phos.log</code>.</li>
+  <li><b>Windows:</b> Verknüpfung mit <code>-v</code> am Ende des Ziels; das Protokoll steht in <code>%TEMP%\bvc.log</code>.</li>
+</ul>
+<p>Fehler in Phos meldest du auf <a href="https://codeberg.org/jens-s/Phos/issues">Codeberg</a>, Fehler in deutschen Modulen auf <a href="https://github.com/GermanSwordModules/GermanSwordModules/issues">GitHub</a>. Hilfreich sind: Phos-Version (steht im Namen der heruntergeladenen Datei), Betriebssystem, was du getan hast, was passiert ist, und der passende Ausschnitt aus dem Protokoll.</p>
+</div>
+
+<div data-l="en">
+<p class="lead">Where Phos keeps your data, what to back up, what may safely be deleted and what helps when something does not work.</p>
+
+<h2>Where the data lives</h2>
+<table>
+  <tr><th>What</th><th>Linux / macOS</th><th>Windows</th></tr>
+  <tr><td><b>Books</b> (SWORD modules)</td><td><code>~/.sword/</code></td><td><code>%APPDATA%\Sword\</code></td></tr>
+  <tr><td><b>Your documents:</b> exegeses, sermons, presentations, planner, my works (list), print library</td><td><code>~/phos/documents/</code></td><td><code>%USERPROFILE%\phos\documents\</code></td></tr>
+  <tr><td><b>Settings and study data:</b> bookmarks, notes, labels, workspaces, reading plans, study projects, e-books, prayer requests, sync state</td><td><code>~/.config/BVC/</code></td><td><code>%APPDATA%\BVC\</code></td></tr>
+</table>
+<p>The folder name <code>BVC</code> is historical and stays for compatibility. Other SWORD programs (BibleTime, Xiphos) use the same <code>.sword</code> folder – books installed there show up in Phos and vice versa.</p>
+
+<h2>Backing up</h2>
+<p>The easiest way is <a href="desktop-sync.html">Phos Nextcloud</a>: bookmarks, notes, labels, reading plans, workspaces, exegeses, sermons, presentations, study projects, prayer requests and, if you like, books and e-books then live on your server and on every connected device.</p>
+<p>For a manual backup the three folders above are enough. To save space leave out the caches (next section) – Phos rebuilds them on the next start. Quit Phos before restoring.</p>
+<p><b>Moving to a new computer:</b> install Phos, start and quit it once, then copy the three folders over. With Phos Nextcloud it is enough to connect the new device; books you keep online arrive by themselves.</p>
+
+<h2>Caches – may be deleted</h2>
+<p>Phos computes these files and folders in <code>BVC</code> itself and rebuilds them when needed. They can grow to several gigabytes:</p>
+<ul>
+  <li><code>textindex/</code>, <code>searchindex.sqlite3</code>, <code>modindex.sqlite</code> – search indexes (rebuilding takes minutes to an hour, in the background);</li>
+  <li><code>imgprev/</code>, <code>icon_cache/</code> – previews and icons;</li>
+  <li><code>cef-cache/</code> – cache of the built-in browser view;</li>
+  <li><code>wordstudy-*.txt</code>, <code>wordstudy-*.idx</code> – intermediate word-study results;</li>
+  <li><code>v11n-cache/</code>, <code>andbible-ws-merged.sqlite3</code> – start-up accelerators.</li>
+</ul>
+<div class="note"><p>Do not delete: <code>bvc.conf</code>, <code>bookmarks.json</code>, <code>workspaces.json</code>, <code>readingplans.json</code>, <code>projects/</code>, <code>ebooks/</code>, <code>ncsync-state.json</code> – they hold your data or the state of the sync.</p></div>
+
+<h2>When something goes wrong</h2>
+<h3>Phos does not start or stays blank</h3>
+<ul>
+  <li>Is a second Phos instance still running (e.g. in the background after a crash)? Quit it and start again.</li>
+  <li>After a crash a lock file of the browser view may be left behind: in <code>BVC/cef-cache/</code> delete <code>SingletonLock</code>, <code>SingletonSocket</code> and <code>SingletonCookie</code>.</li>
+  <li>If that does not help, delete the whole <code>cef-cache</code> folder.</li>
+</ul>
+<h3>Phos starts slowly</h3>
+<ul>
+  <li>On the very first start after an update or after many new books Phos builds icons and the search index – from the second start on it is faster.</li>
+  <li>With Phos Nextcloud the start waits for the exchange with the server (usually under a second). If the server cannot be reached, Phos starts offline after the timeout.</li>
+  <li>A start with <code>-v</code> (see below) shows exact times: lines with <code>PERF</code> give the duration of each step.</li>
+</ul>
+<h3>A book shows no text</h3>
+<ul>
+  <li>Open <span class="ui">Manage books</span> and reinstall it.</li>
+  <li>For modules you built yourself: do the module name in the <code>.conf</code> and <code>DataPath</code> match? See <a href="autoren.html">Your own modules</a>.</li>
+</ul>
+<h3>Search finds too little</h3>
+<p>The search index is built in the background after installation; the library shows an orange symbol on the book whose turn it is. To rebuild, delete the index files (see caches) and restart Phos.</p>
+<h3>The AI does not answer</h3>
+<p><span class="ui">Settings</span> → <span class="ui">AI</span> → <span class="ui">Test connection</span>. For local AI, Ollama must be running with the model loaded; for cloud providers, is the key right? See <a href="desktop-ki.html">AI assistant</a>.</p>
+<h3>Sync reports conflicts</h3>
+<p>Click the sync message in the status bar to see them; you decide per entry which version stays. See <a href="desktop-sync.html">Synchronisation</a>.</p>
+
+<h2>A log for bug reports</h2>
+<p>Starting Phos with <code>-v</code> writes a detailed log:</p>
+<ul>
+  <li><b>Linux:</b> in a terminal <code>./phos-0.9.0-x86_64.AppImage -v 2&gt;&amp;1 | tee phos.log</code>.</li>
+  <li><b>Windows:</b> a shortcut with <code>-v</code> at the end of its target; the log is in <code>%TEMP%\bvc.log</code>.</li>
+</ul>
+<p>Report bugs in Phos on <a href="https://codeberg.org/jens-s/Phos/issues">Codeberg</a> and bugs in German modules on <a href="https://github.com/GermanSwordModules/GermanSwordModules/issues">GitHub</a>. Helpful: Phos version (it is in the name of the downloaded file), operating system, what you did, what happened, and the matching part of the log.</p>
+</div>

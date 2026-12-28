@@ -6,6 +6,13 @@
 <title>Quellen &amp; Lizenzen · Phos φῶς</title>
 <meta name="title-de" content="Quellen &amp; Lizenzen · Phos φῶς">
 <meta name="title-en" content="Sources &amp; licences · Phos φῶς">
+<meta name="title-sv" content="Källor &amp; licenser · Phos φῶς">
+<meta name="title-sw" content="Vyanzo &amp; leseni · Phos φῶς">
+<link rel="alternate" hreflang="de" href="https://germanswordmodules.github.io/sources.html?lang=de">
+<link rel="alternate" hreflang="en" href="https://germanswordmodules.github.io/sources.html?lang=en">
+<link rel="alternate" hreflang="sv" href="https://germanswordmodules.github.io/sources.html?lang=sv">
+<link rel="alternate" hreflang="sw" href="https://germanswordmodules.github.io/sources.html?lang=sw">
+<link rel="alternate" hreflang="x-default" href="https://germanswordmodules.github.io/sources.html">
 <meta name="description" content="Woher die Daten in Phos kommen: Grundtexte, Interlinear, Synopse, Atlas, Personen und Orte aus freien Projekten und offenen Datensätzen, mit Lizenzen.">
 <meta property="og:title" content="Quellen &amp; Lizenzen · Phos φῶς">
 <meta property="og:description" content="Woher die Daten in Phos kommen: Grundtexte, Interlinear, Synopse, Atlas, Personen und Orte aus freien Projekten und offenen Datensätzen, mit Lizenzen.">
@@ -13,28 +20,28 @@
 <meta name="theme-color" content="#0b7a75">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/style.css">
-<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='de'&&l!=='en')l=/^de\b/i.test(navigator.language||'de')?'de':'en';d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
+<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(!/^(de|en|sv|sw)$/.test(l||'')){l=(navigator.language||'de').slice(0,2).toLowerCase();if(!/^(de|en|sv|sw)$/.test(l))l='en'}d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
 <script src="assets/site.js" defer></script>
 
 </head>
 <body>
-<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span></a>
+<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span><span data-l="sv">Hoppa till innehållet</span><span data-l="sw">Ruka hadi kwenye maudhui</span></a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">
       <span class="logo"><img src="assets/img/phos-icon.png" width="38" height="38" alt=""></span>
-      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span></small></span>
+      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span><span data-l="sv">App &amp; extra moduler</span><span data-l="sw">Programu &amp; moduli za ziada</span></small></span>
     </a>
     <nav class="nav" id="nav" aria-label="Hauptnavigation">
-      <a href="index.html"><span data-l="de">Start</span><span data-l="en">Home</span></a>
+      <a href="index.html"><span data-l="de">Start</span><span data-l="en">Home</span><span data-l="sv">Start</span><span data-l="sw">Mwanzo</span></a>
       <a href="phos.html">Phos</a>
-      <a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a>
-      <a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a>
-      <a href="modules.html"><span data-l="de">Module</span><span data-l="en">Modules</span></a>
-      <a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a>
+      <a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a>
+      <a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a>
+      <a href="modules.html"><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></a>
+      <a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a>
     </nav>
     <div class="tools">
-      <button type="button" id="lang-btn" class="icon-btn" aria-label="Switch to English">EN</button>
+      <select id="lang-sel" class="icon-btn lang-sel" aria-label="Sprache · Language · Språk · Lugha"><option value="de">DE</option><option value="en">EN</option><option value="sv">SV</option><option value="sw">SW</option></select>
       <button type="button" id="theme-btn" class="icon-btn" data-t="theme" aria-label="Darstellung wechseln">◐</button>
       <button type="button" id="menu-btn" class="icon-btn menu-btn" data-t="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
     </div>
@@ -44,15 +51,15 @@
 <section class="hero" style="padding-bottom:16px">
   <div class="wrap" style="grid-template-columns:1fr">
     <div>
-      <div class="eyebrow"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span></div>
-      <h1><span data-l="de">Auf den Schultern vieler</span><span data-l="en">On the shoulders of many</span></h1>
-      <p class="lead"><span data-l="de">Interlinear, Synopse, Atlas, Personen und Orte fallen nicht vom Himmel. Phos bündelt die Arbeit freier Projekte und offener Datensätze aus Wissenschaft und Community – und sagt, woher sie kommen.</span><span data-l="en">Interlinear, synopsis, atlas, people and places don't come out of thin air. Phos brings together the work of free software projects and open datasets from scholarship and the community – and says where they come from.</span></p>
+      <div class="eyebrow"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span><span data-l="sv">Källor &amp; licenser</span><span data-l="sw">Vyanzo &amp; leseni</span></div>
+      <h1><span data-l="de">Auf den Schultern vieler</span><span data-l="en">On the shoulders of many</span><span data-l="sv">På mångas axlar</span><span data-l="sw">Juu ya mabega ya wengi</span></h1>
+      <p class="lead"><span data-l="de">Interlinear, Synopse, Atlas, Personen und Orte fallen nicht vom Himmel. Phos bündelt die Arbeit freier Projekte und offener Datensätze aus Wissenschaft und Community – und sagt, woher sie kommen.</span><span data-l="en">Interlinear, synopsis, atlas, people and places don't come out of thin air. Phos brings together the work of free software projects and open datasets from scholarship and the community – and says where they come from.</span><span data-l="sv">Interlinjär, synops, atlas, personer och platser kommer inte ur tomma intet. Phos samlar arbetet från fria programvaruprojekt och öppna datamängder från forskning och gemenskap – och anger varifrån de kommer.</span><span data-l="sw">Mstari kwa mstari, ulinganisho, atlasi, watu na mahali havitoki hewani. Phos inakusanya kazi ya miradi ya programu huru na seti za data huru kutoka kwa wasomi na jamii – na inasema zinatoka wapi.</span></p>
       <div class="btn-row">
-        <a class="btn ghost" href="#grundtext"><span data-l="de">Grundtext</span><span data-l="en">Original languages</span></a>
-        <a class="btn ghost" href="#synopse"><span data-l="de">Synopse &amp; Struktur</span><span data-l="en">Synopsis &amp; structure</span></a>
+        <a class="btn ghost" href="#grundtext"><span data-l="de">Grundtext</span><span data-l="en">Original languages</span><span data-l="sv">Grundspråk</span><span data-l="sw">Lugha asilia</span></a>
+        <a class="btn ghost" href="#synopse"><span data-l="de">Synopse &amp; Struktur</span><span data-l="en">Synopsis &amp; structure</span><span data-l="sv">Synops &amp; struktur</span><span data-l="sw">Ulinganisho &amp; muundo</span></a>
         <a class="btn ghost" href="#atlas">Atlas</a>
-        <a class="btn ghost" href="#fakten"><span data-l="de">Personen, Orte, Themen</span><span data-l="en">People, places, topics</span></a>
-        <a class="btn ghost" href="#software"><span data-l="de">Software</span><span data-l="en">Software</span></a>
+        <a class="btn ghost" href="#fakten"><span data-l="de">Personen, Orte, Themen</span><span data-l="en">People, places, topics</span><span data-l="sv">Personer, platser, teman</span><span data-l="sw">Watu, mahali, mada</span></a>
+        <a class="btn ghost" href="#software"><span data-l="de">Software</span><span data-l="en">Software</span><span data-l="sv">Programvara</span><span data-l="sw">Programu</span></a>
       </div>
     </div>
   </div>
@@ -61,44 +68,44 @@
 <section class="section" id="idea" style="padding-top:24px">
   <div class="wrap grid two">
     <div class="card">
-      <h3><span data-l="de">Was die Community beiträgt</span><span data-l="en">What the community contributes</span></h3>
+      <h3><span data-l="de">Was die Community beiträgt</span><span data-l="en">What the community contributes</span><span data-l="sv">Vad gemenskapen bidrar med</span><span data-l="sw">Kile ambacho jamii inachangia</span></h3>
       <p data-l="de">Grundtexte mit Morphologie, Syntaxbäume, geokodierte Orte, Personendaten, historische Karten, Lexika und eine Bibel-Engine: über Jahre gepflegt von Forschenden, Bibelgesellschaften, Freiwilligen und Open-Source-Entwicklern, veröffentlicht unter freien Lizenzen wie CC BY, CC0 oder GPL.</p>
-      <p data-l="en">Original texts with morphology, syntax trees, geocoded places, person data, historical maps, lexicons and a Bible engine: maintained over years by scholars, Bible societies, volunteers and open-source developers, published under free licences such as CC BY, CC0 or GPL.</p>
+      <p data-l="en">Original texts with morphology, syntax trees, geocoded places, person data, historical maps, lexicons and a Bible engine: maintained over years by scholars, Bible societies, volunteers and open-source developers, published under free licences such as CC BY, CC0 or GPL.</p><p data-l="sv">Grundtexter med morfologi, syntaxträd, geokodade platser, persondata, historiska kartor, lexikon och en bibelmotor: underhållna i åratal av forskare, bibelsällskap, frivilliga och utvecklare av öppen källkod, publicerade under fria licenser som CC BY, CC0 eller GPL.</p><p data-l="sw">Maandishi asilia yenye mofolojia, miti ya sintaksia, mahali vyenye kuratibu, data za watu, ramani za kihistoria, kamusi na injini ya Biblia: vimetunzwa kwa miaka mingi na wasomi, vyama vya Biblia, wanaojitolea na watengenezaji wa programu huria, vimechapishwa chini ya leseni huru kama CC BY, CC0 au GPL.</p>
     </div>
     <div class="card">
-      <h3><span data-l="de">Was Phos daraus macht</span><span data-l="en">What Phos makes of it</span></h3>
+      <h3><span data-l="de">Was Phos daraus macht</span><span data-l="en">What Phos makes of it</span><span data-l="sv">Vad Phos gör av det</span><span data-l="sw">Phos inavitumiaje</span></h3>
       <p data-l="de">Phos verknüpft diese Daten miteinander und mit deinen SWORD-Modulen: Strong-Nummern führen zum Interlinear, Orte zum Atlas, Personen zu den Fakten. Dazu kommen eigene Module (Atlanten, Ortsnamen, Lesepläne), Übersetzungen ins Deutsche und die Synchronisation über Desktop, Mobile und Nextcloud.</p>
-      <p data-l="en">Phos links this data with each other and with your SWORD modules: Strong's numbers lead to the interlinear, places to the atlas, people to the facts. On top come Phos' own modules (atlases, place names, reading plans), German translations and sync across desktop, mobile and Nextcloud.</p>
+      <p data-l="en">Phos links this data with each other and with your SWORD modules: Strong's numbers lead to the interlinear, places to the atlas, people to the facts. On top come Phos' own modules (atlases, place names, reading plans), German translations and sync across desktop, mobile and Nextcloud.</p><p data-l="sv">Phos länkar samman dessa data med varandra och med dina SWORD-moduler: Strongs nummer leder till den interlinjära texten, platser till atlasen, personer till fakta. Till det kommer Phos egna moduler (atlaser, ortnamn, läsplaner), tyska översättningar och synkronisering mellan dator, mobil och Nextcloud.</p><p data-l="sw">Phos inaunganisha data hizi zenyewe kwa zenyewe na moduli zako za SWORD: namba za Strong zinaongoza kwenye mstari kwa mstari, mahali kwenye atlasi, watu kwenye mambo muhimu. Juu ya hayo kuna moduli za Phos zenyewe (atlasi, majina ya mahali, mipango ya kusoma), tafsiri za Kijerumani na usawazishaji kati ya kompyuta, simu na Nextcloud.</p>
     </div>
   </div>
 </section>
 
 <section class="section alt" id="grundtext">
   <div class="wrap">
-    <h2><span data-l="de">Grundtext, Interlinear, Syntax</span><span data-l="en">Original languages, interlinear, syntax</span></h2>
+    <h2><span data-l="de">Grundtext, Interlinear, Syntax</span><span data-l="en">Original languages, interlinear, syntax</span><span data-l="sv">Grundspråk, interlinjär, syntax</span><span data-l="sw">Lugha asilia, mstari kwa mstari, sintaksia</span></h2>
     <div class="matrix-wrap"><table class="srctable">
-      <thead><tr><th><span data-l="de">Quelle</span><span data-l="en">Source</span></th><th><span data-l="de">In Phos für</span><span data-l="en">Used in Phos for</span></th><th><span data-l="de">Lizenz</span><span data-l="en">Licence</span></th></tr></thead>
+      <thead><tr><th><span data-l="de">Quelle</span><span data-l="en">Source</span><span data-l="sv">Källa</span><span data-l="sw">Chanzo</span></th><th><span data-l="de">In Phos für</span><span data-l="en">Used in Phos for</span><span data-l="sv">Används i Phos för</span><span data-l="sw">Kinatumika katika Phos kwa</span></th><th><span data-l="de">Lizenz</span><span data-l="en">Licence</span><span data-l="sv">Licens</span><span data-l="sw">Leseni</span></th></tr></thead>
       <tbody>
-        <tr><td><a href="https://www.crosswire.org/sword/" rel="noopener">The SWORD Project</a> (CrossWire)</td><td><span data-l="de">Bibel-Engine und Modulformat, Modul-Repositorien</span><span data-l="en">Bible engine and module format, module repositories</span></td><td>GPL 2.0+</td></tr>
-        <tr><td><a href="https://sblgnt.com/" rel="noopener">SBL Greek New Testament</a> (SBL, Logos)</td><td><span data-l="de">Griechisches NT im Interlinear und in der Wortstudie</span><span data-l="en">Greek NT in the interlinear and word study</span></td><td><span data-l="de">frei, nicht-kommerziell</span><span data-l="en">free, non-commercial</span></td></tr>
-        <tr><td><a href="https://github.com/openscriptures/morphhb" rel="noopener">Open Scriptures Hebrew Bible</a></td><td><span data-l="de">Hebräisches AT mit Strong-Nummern und Morphologie (Interlinear, Wortstudie)</span><span data-l="en">Hebrew OT with Strong's numbers and morphology (interlinear, word study)</span></td><td>CC BY 4.0</td></tr>
-        <tr><td><a href="https://github.com/Clear-Bible/macula-greek" rel="noopener">Macula Greek</a> / <a href="https://github.com/Clear-Bible/macula-hebrew" rel="noopener">Macula Hebrew</a> (Clear Bible)</td><td><span data-l="de">Syntaxbäume und Satzdiagramme</span><span data-l="en">Syntax trees and sentence diagrams</span></td><td>CC BY 4.0</td></tr>
-        <tr><td><span data-l="de">Robinson-Morphologiecodes</span><span data-l="en">Robinson morphology codes</span></td><td><span data-l="de">Grammatische Bestimmung, von Phos ins Deutsche übertragen</span><span data-l="en">Parsing, translated into German by Phos</span></td><td><span data-l="de">gemeinfrei</span><span data-l="en">public domain</span></td></tr>
-        <tr><td><a href="https://spacy.io/" rel="noopener">spaCy</a> <code>de_core_news_lg</code></td><td><span data-l="de">Deutsche Grundformen in der Wortstudie</span><span data-l="en">German lemmas in the word study</span></td><td>MIT</td></tr>
+        <tr><td><a href="https://www.crosswire.org/sword/" rel="noopener">The SWORD Project</a> (CrossWire)</td><td><span data-l="de">Bibel-Engine und Modulformat, Modul-Repositorien</span><span data-l="en">Bible engine and module format, module repositories</span><span data-l="sv">Bibelmotor och modulformat, modulförråd</span><span data-l="sw">Injini ya Biblia na muundo wa moduli, hazina za moduli</span></td><td>GPL 2.0+</td></tr>
+        <tr><td><a href="https://sblgnt.com/" rel="noopener">SBL Greek New Testament</a> (SBL, Logos)</td><td><span data-l="de">Griechisches NT im Interlinear und in der Wortstudie</span><span data-l="en">Greek NT in the interlinear and word study</span><span data-l="sv">Grekiska NT i interlinjär och ordstudie</span><span data-l="sw">Agano Jipya la Kigiriki katika mstari kwa mstari na uchunguzi wa neno</span></td><td><span data-l="de">frei, nicht-kommerziell</span><span data-l="en">free, non-commercial</span><span data-l="sv">fri, icke-kommersiell</span><span data-l="sw">huru, si kwa biashara</span></td></tr>
+        <tr><td><a href="https://github.com/openscriptures/morphhb" rel="noopener">Open Scriptures Hebrew Bible</a></td><td><span data-l="de">Hebräisches AT mit Strong-Nummern und Morphologie (Interlinear, Wortstudie)</span><span data-l="en">Hebrew OT with Strong's numbers and morphology (interlinear, word study)</span><span data-l="sv">Hebreiska GT med Strongs nummer och morfologi (interlinjär, ordstudie)</span><span data-l="sw">Agano la Kale la Kiebrania pamoja na namba za Strong na mofolojia (mstari kwa mstari, uchunguzi wa neno)</span></td><td>CC BY 4.0</td></tr>
+        <tr><td><a href="https://github.com/Clear-Bible/macula-greek" rel="noopener">Macula Greek</a> / <a href="https://github.com/Clear-Bible/macula-hebrew" rel="noopener">Macula Hebrew</a> (Clear Bible)</td><td><span data-l="de">Syntaxbäume und Satzdiagramme</span><span data-l="en">Syntax trees and sentence diagrams</span><span data-l="sv">Syntaxträd och satsdiagram</span><span data-l="sw">Miti ya sintaksia na michoro ya sentensi</span></td><td>CC BY 4.0</td></tr>
+        <tr><td><span data-l="de">Robinson-Morphologiecodes</span><span data-l="en">Robinson morphology codes</span><span data-l="sv">Robinsons morfologikoder</span><span data-l="sw">Misimbo ya mofolojia ya Robinson</span></td><td><span data-l="de">Grammatische Bestimmung, von Phos ins Deutsche übertragen</span><span data-l="en">Parsing, translated into German by Phos</span><span data-l="sv">Grammatisk analys, översatt till tyska av Phos</span><span data-l="sw">Uchambuzi wa kisarufi, umetafsiriwa kwa Kijerumani na Phos</span></td><td><span data-l="de">gemeinfrei</span><span data-l="en">public domain</span><span data-l="sv">allmän egendom</span><span data-l="sw">huru kwa umma</span></td></tr>
+        <tr><td><a href="https://spacy.io/" rel="noopener">spaCy</a> <code>de_core_news_lg</code></td><td><span data-l="de">Deutsche Grundformen in der Wortstudie</span><span data-l="en">German lemmas in the word study</span><span data-l="sv">Tyska lemman i ordstudien</span><span data-l="sw">Leksimu za Kijerumani katika uchunguzi wa neno</span></td><td>MIT</td></tr>
       </tbody>
     </table></div>
-    <p class="small muted" style="margin-top:12px"><span data-l="de">Strong-Lexika und Bibelübersetzungen sind SWORD-Module mit eigener Lizenz; sie stehen jeweils im Modul und im Katalog.</span><span data-l="en">Strong's lexicons and Bible translations are SWORD modules with their own licence, stated in each module and in the catalogue.</span></p>
+    <p class="small muted" style="margin-top:12px"><span data-l="de">Strong-Lexika und Bibelübersetzungen sind SWORD-Module mit eigener Lizenz; sie stehen jeweils im Modul und im Katalog.</span><span data-l="en">Strong's lexicons and Bible translations are SWORD modules with their own licence, stated in each module and in the catalogue.</span><span data-l="sv">Strongs lexikon och bibelöversättningar är SWORD-moduler med egen licens, angiven i varje modul och i katalogen.</span><span data-l="sw">Kamusi za Strong na tafsiri za Biblia ni moduli za SWORD zenye leseni zao, zilizotajwa katika kila moduli na katika katalogi.</span></p>
   </div>
 </section>
 
 <section class="section" id="synopse">
   <div class="wrap">
-    <h2><span data-l="de">Synopse und Textstruktur</span><span data-l="en">Synopsis and text structure</span></h2>
+    <h2><span data-l="de">Synopse und Textstruktur</span><span data-l="en">Synopsis and text structure</span><span data-l="sv">Synops och textstruktur</span><span data-l="sw">Ulinganisho na muundo wa maandishi</span></h2>
     <div class="matrix-wrap"><table class="srctable">
-      <thead><tr><th><span data-l="de">Quelle</span><span data-l="en">Source</span></th><th><span data-l="de">In Phos für</span><span data-l="en">Used in Phos for</span></th><th><span data-l="de">Lizenz</span><span data-l="en">Licence</span></th></tr></thead>
+      <thead><tr><th><span data-l="de">Quelle</span><span data-l="en">Source</span><span data-l="sv">Källa</span><span data-l="sw">Chanzo</span></th><th><span data-l="de">In Phos für</span><span data-l="en">Used in Phos for</span><span data-l="sv">Används i Phos för</span><span data-l="sw">Kinatumika katika Phos kwa</span></th><th><span data-l="de">Lizenz</span><span data-l="en">Licence</span><span data-l="sv">Licens</span><span data-l="sw">Leseni</span></th></tr></thead>
       <tbody>
-        <tr><td><a href="http://www.semanticbible.com/cg/" rel="noopener">Composite Gospel</a> (SemanticBible.com)</td><td><span data-l="de">Parallelstellen der Evangelien-Synopse; Abschnittstitel von Phos übersetzt</span><span data-l="en">Gospel parallels in the synopsis; section titles translated by Phos</span></td><td><span data-l="de">von der Quelle nicht angegeben</span><span data-l="en">not stated by the source</span></td></tr>
-        <tr><td><a href="http://www.bible.literarystructure.info/" rel="noopener">Literary Structure of the Bible</a> (Hajime Murai)</td><td><span data-l="de">Perikopen und literarische Struktur (Textanatomie)</span><span data-l="en">Pericopes and literary structure (text anatomy)</span></td><td>CC BY 4.0</td></tr>
+        <tr><td><a href="http://www.semanticbible.com/cg/" rel="noopener">Composite Gospel</a> (SemanticBible.com)</td><td><span data-l="de">Parallelstellen der Evangelien-Synopse; Abschnittstitel von Phos übersetzt</span><span data-l="en">Gospel parallels in the synopsis; section titles translated by Phos</span><span data-l="sv">Evangelieparalleller i synopsen; avsnittsrubriker översatta av Phos</span><span data-l="sw">Vifungu sambamba vya Injili katika ulinganisho; vichwa vya sehemu vimetafsiriwa na Phos</span></td><td><span data-l="de">von der Quelle nicht angegeben</span><span data-l="en">not stated by the source</span><span data-l="sv">anges inte av källan</span><span data-l="sw">haijatajwa na chanzo</span></td></tr>
+        <tr><td><a href="http://www.bible.literarystructure.info/" rel="noopener">Literary Structure of the Bible</a> (Hajime Murai)</td><td><span data-l="de">Perikopen und literarische Struktur (Textanatomie)</span><span data-l="en">Pericopes and literary structure (text anatomy)</span><span data-l="sv">Perikoper och litterär struktur (textanatomi)</span><span data-l="sw">Perikopi na muundo wa kifasihi (anatomia ya maandishi)</span></td><td>CC BY 4.0</td></tr>
       </tbody>
     </table></div>
   </div>
@@ -106,19 +113,19 @@
 
 <section class="section alt" id="atlas">
   <div class="wrap">
-    <h2><span data-l="de">Historischer Atlas</span><span data-l="en">Historical atlas</span></h2>
+    <h2><span data-l="de">Historischer Atlas</span><span data-l="en">Historical atlas</span><span data-l="sv">Historisk atlas</span><span data-l="sw">Atlasi ya kihistoria</span></h2>
     <div class="matrix-wrap"><table class="srctable">
-      <thead><tr><th><span data-l="de">Quelle</span><span data-l="en">Source</span></th><th><span data-l="de">In Phos für</span><span data-l="en">Used in Phos for</span></th><th><span data-l="de">Lizenz</span><span data-l="en">Licence</span></th></tr></thead>
+      <thead><tr><th><span data-l="de">Quelle</span><span data-l="en">Source</span><span data-l="sv">Källa</span><span data-l="sw">Chanzo</span></th><th><span data-l="de">In Phos für</span><span data-l="en">Used in Phos for</span><span data-l="sv">Används i Phos för</span><span data-l="sw">Kinatumika katika Phos kwa</span></th><th><span data-l="de">Lizenz</span><span data-l="en">Licence</span><span data-l="sv">Licens</span><span data-l="sw">Leseni</span></th></tr></thead>
       <tbody>
-        <tr><td><a href="https://github.com/openbibleinfo/Bible-Geocoding-Data" rel="noopener">OpenBible.info Bible Geocoding Data</a></td><td><span data-l="de">Koordinaten biblischer Orte, antike Regionen; daraus die Ortsnamen-Module PhosGeo (de, en, sv, sw)</span><span data-l="en">Coordinates of biblical places, ancient regions; the basis of the PhosGeo place-name modules (de, en, sv, sw)</span></td><td>CC BY 4.0</td></tr>
-        <tr><td><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a></td><td><span data-l="de">Teile der Regions- und Grenzgeometrie</span><span data-l="en">Parts of the region and boundary geometry</span></td><td>ODbL 1.0</td></tr>
-        <tr><td><a href="https://www.wikidata.org/" rel="noopener">Wikidata</a></td><td><span data-l="de">Ortsnamen in mehreren Sprachen, Gründungs- und Enddaten von Orten</span><span data-l="en">Place names in several languages, founding and end dates of places</span></td><td>CC0</td></tr>
-        <tr><td><a href="https://github.com/aourednik/historical-basemaps" rel="noopener">Historical Basemaps</a> (Alexandre Ourednik u. a.)</td><td><span data-l="de">Politische Grenzen je Epoche</span><span data-l="en">Political boundaries per period</span></td><td>GPL 3.0</td></tr>
-        <tr><td><a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a></td><td><span data-l="de">Küstenlinien, Land und Seen</span><span data-l="en">Coastlines, land and lakes</span></td><td><span data-l="de">gemeinfrei</span><span data-l="en">public domain</span></td></tr>
-        <tr><td><a href="https://github.com/tilezen/joerd" rel="noopener">Tilezen Terrain Tiles</a> (NASA SRTM u. a.)</td><td><span data-l="de">Relief und Höhenlinien</span><span data-l="en">Hillshade and contour lines</span></td><td><a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" rel="noopener"><span data-l="de">gemischt, Namensnennung</span><span data-l="en">mixed, attribution</span></a></td></tr>
-        <tr><td>Jesse Lyman Hurlbut, <i>Bible Atlas</i> (1915), <a href="https://www.gutenberg.org/ebooks/41140" rel="noopener">Project Gutenberg</a></td><td><span data-l="de">12 historische Kartentafeln im Modul PhosHistoricalAtlas</span><span data-l="en">12 historical map plates in the PhosHistoricalAtlas module</span></td><td><span data-l="de">gemeinfrei</span><span data-l="en">public domain</span></td></tr>
-        <tr><td><a href="https://commons.wikimedia.org/" rel="noopener">Wikimedia Commons</a>: Eric Gaba, NordNordWest, Tschubby, Nzeemin, Ch1902</td><td><span data-l="de">Reliefkarten von Israel, Nahost und Mittelmeer (Modul PhosAtlas, Fakten)</span><span data-l="en">Relief maps of Israel, the Near East and the Mediterranean (PhosAtlas module, facts)</span></td><td>CC BY-SA 3.0 / <span data-l="de">gemeinfrei</span><span data-l="en">public domain</span></td></tr>
-        <tr><td><a href="https://leafletjs.com/" rel="noopener">Leaflet</a></td><td><span data-l="de">Kartendarstellung, komplett offline</span><span data-l="en">Map display, fully offline</span></td><td>BSD 2</td></tr>
+        <tr><td><a href="https://github.com/openbibleinfo/Bible-Geocoding-Data" rel="noopener">OpenBible.info Bible Geocoding Data</a></td><td><span data-l="de">Koordinaten biblischer Orte, antike Regionen; daraus die Ortsnamen-Module PhosGeo (de, en, sv, sw)</span><span data-l="en">Coordinates of biblical places, ancient regions; the basis of the PhosGeo place-name modules (de, en, sv, sw)</span><span data-l="sv">Koordinater för bibliska platser, antika regioner; grunden för ortnamnsmodulerna PhosGeo (de, en, sv, sw)</span><span data-l="sw">Kuratibu za mahali vya Biblia, maeneo ya kale; msingi wa moduli za majina ya mahali PhosGeo (de, en, sv, sw)</span></td><td>CC BY 4.0</td></tr>
+        <tr><td><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a></td><td><span data-l="de">Teile der Regions- und Grenzgeometrie</span><span data-l="en">Parts of the region and boundary geometry</span><span data-l="sv">Delar av region- och gränsgeometrin</span><span data-l="sw">Sehemu za jiometri ya maeneo na mipaka</span></td><td>ODbL 1.0</td></tr>
+        <tr><td><a href="https://www.wikidata.org/" rel="noopener">Wikidata</a></td><td><span data-l="de">Ortsnamen in mehreren Sprachen, Gründungs- und Enddaten von Orten</span><span data-l="en">Place names in several languages, founding and end dates of places</span><span data-l="sv">Ortnamn på flera språk, platsers grundande och slutdatum</span><span data-l="sw">Majina ya mahali katika lugha kadhaa, tarehe za kuanzishwa na kuisha kwa mahali</span></td><td>CC0</td></tr>
+        <tr><td><a href="https://github.com/aourednik/historical-basemaps" rel="noopener">Historical Basemaps</a> (Alexandre Ourednik u. a.)</td><td><span data-l="de">Politische Grenzen je Epoche</span><span data-l="en">Political boundaries per period</span><span data-l="sv">Politiska gränser per epok</span><span data-l="sw">Mipaka ya kisiasa kwa kila kipindi</span></td><td>GPL 3.0</td></tr>
+        <tr><td><a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a></td><td><span data-l="de">Küstenlinien, Land und Seen</span><span data-l="en">Coastlines, land and lakes</span><span data-l="sv">Kustlinjer, land och sjöar</span><span data-l="sw">Pwani, nchi kavu na maziwa</span></td><td><span data-l="de">gemeinfrei</span><span data-l="en">public domain</span><span data-l="sv">allmän egendom</span><span data-l="sw">huru kwa umma</span></td></tr>
+        <tr><td><a href="https://github.com/tilezen/joerd" rel="noopener">Tilezen Terrain Tiles</a> (NASA SRTM u. a.)</td><td><span data-l="de">Relief und Höhenlinien</span><span data-l="en">Hillshade and contour lines</span><span data-l="sv">Terrängskuggning och höjdkurvor</span><span data-l="sw">Kivuli cha milima na mistari ya kontua</span></td><td><a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" rel="noopener"><span data-l="de">gemischt, Namensnennung</span><span data-l="en">mixed, attribution</span><span data-l="sv">blandad, attribution</span><span data-l="sw">mchanganyiko, kutaja chanzo</span></a></td></tr>
+        <tr><td>Jesse Lyman Hurlbut, <i>Bible Atlas</i> (1915), <a href="https://www.gutenberg.org/ebooks/41140" rel="noopener">Project Gutenberg</a></td><td><span data-l="de">12 historische Kartentafeln im Modul PhosHistoricalAtlas</span><span data-l="en">12 historical map plates in the PhosHistoricalAtlas module</span><span data-l="sv">12 historiska kartplanscher i modulen PhosHistoricalAtlas</span><span data-l="sw">Bamba 12 za ramani za kihistoria katika moduli ya PhosHistoricalAtlas</span></td><td><span data-l="de">gemeinfrei</span><span data-l="en">public domain</span><span data-l="sv">allmän egendom</span><span data-l="sw">huru kwa umma</span></td></tr>
+        <tr><td><a href="https://commons.wikimedia.org/" rel="noopener">Wikimedia Commons</a>: Eric Gaba, NordNordWest, Tschubby, Nzeemin, Ch1902</td><td><span data-l="de">Reliefkarten von Israel, Nahost und Mittelmeer (Modul PhosAtlas, Fakten)</span><span data-l="en">Relief maps of Israel, the Near East and the Mediterranean (PhosAtlas module, facts)</span><span data-l="sv">Reliefkartor över Israel, Främre Orienten och Medelhavet (modulen PhosAtlas, fakta)</span><span data-l="sw">Ramani za miinuko za Israeli, Mashariki ya Karibu na Bahari ya Mediterania (moduli ya PhosAtlas, mambo muhimu)</span></td><td>CC BY-SA 3.0 / <span data-l="de">gemeinfrei</span><span data-l="en">public domain</span><span data-l="sv">allmän egendom</span><span data-l="sw">huru kwa umma</span></td></tr>
+        <tr><td><a href="https://leafletjs.com/" rel="noopener">Leaflet</a></td><td><span data-l="de">Kartendarstellung, komplett offline</span><span data-l="en">Map display, fully offline</span><span data-l="sv">Kartvisning, helt offline</span><span data-l="sw">Kuonyesha ramani, bila mtandao kabisa</span></td><td>BSD 2</td></tr>
       </tbody>
     </table></div>
   </div>
@@ -126,14 +133,14 @@
 
 <section class="section" id="fakten">
   <div class="wrap">
-    <h2><span data-l="de">Personen, Orte, Themen, Medien</span><span data-l="en">People, places, topics, media</span></h2>
+    <h2><span data-l="de">Personen, Orte, Themen, Medien</span><span data-l="en">People, places, topics, media</span><span data-l="sv">Personer, platser, teman, media</span><span data-l="sw">Watu, mahali, mada, media</span></h2>
     <div class="matrix-wrap"><table class="srctable">
-      <thead><tr><th><span data-l="de">Quelle</span><span data-l="en">Source</span></th><th><span data-l="de">In Phos für</span><span data-l="en">Used in Phos for</span></th><th><span data-l="de">Lizenz</span><span data-l="en">Licence</span></th></tr></thead>
+      <thead><tr><th><span data-l="de">Quelle</span><span data-l="en">Source</span><span data-l="sv">Källa</span><span data-l="sw">Chanzo</span></th><th><span data-l="de">In Phos für</span><span data-l="en">Used in Phos for</span><span data-l="sv">Används i Phos för</span><span data-l="sw">Kinatumika katika Phos kwa</span></th><th><span data-l="de">Lizenz</span><span data-l="en">Licence</span><span data-l="sv">Licens</span><span data-l="sw">Leseni</span></th></tr></thead>
       <tbody>
-        <tr><td><a href="https://github.com/bradystephenson/bible-data" rel="noopener">BibleData</a> (Brady Stephenson)</td><td><span data-l="de">Personen, Beziehungen, Ereignisse und Epochen; daraus die Personen-Module PhosPerson und die Zeitleiste</span><span data-l="en">People, relationships, events and epochs; the basis of the PhosPerson modules and the timeline</span></td><td>CC BY 4.0</td></tr>
-        <tr><td><a href="https://www.openbible.info/topics/" rel="noopener">OpenBible.info Topics</a></td><td><span data-l="de">Themen und passende Bibelstellen im Fakten-Werkzeug; Titel mit lokaler KI übersetzt</span><span data-l="en">Topics and matching passages in the facts tool; titles translated with local AI</span></td><td>CC BY</td></tr>
-        <tr><td><a href="https://www.wikipedia.org/" rel="noopener">Wikipedia</a></td><td><span data-l="de">Kurzartikel zu Orten (eigene PhosWiki-Module)</span><span data-l="en">Short articles on places (separate PhosWiki modules)</span></td><td>CC BY-SA 4.0</td></tr>
-        <tr><td><a href="https://www.evangeliums.net/" rel="noopener">Evangeliums.net</a></td><td><span data-l="de">Bilder zu Lexikon-Artikeln (Modul EvangeliumsImages)</span><span data-l="en">Pictures for lexicon articles (EvangeliumsImages module)</span></td><td>CC BY 4.0</td></tr>
+        <tr><td><a href="https://github.com/bradystephenson/bible-data" rel="noopener">BibleData</a> (Brady Stephenson)</td><td><span data-l="de">Personen, Beziehungen, Ereignisse und Epochen; daraus die Personen-Module PhosPerson und die Zeitleiste</span><span data-l="en">People, relationships, events and epochs; the basis of the PhosPerson modules and the timeline</span><span data-l="sv">Personer, relationer, händelser och epoker; grunden för PhosPerson-modulerna och tidslinjen</span><span data-l="sw">Watu, mahusiano, matukio na vipindi; msingi wa moduli za PhosPerson na mstari wa wakati</span></td><td>CC BY 4.0</td></tr>
+        <tr><td><a href="https://www.openbible.info/topics/" rel="noopener">OpenBible.info Topics</a></td><td><span data-l="de">Themen und passende Bibelstellen im Fakten-Werkzeug; Titel mit lokaler KI übersetzt</span><span data-l="en">Topics and matching passages in the facts tool; titles translated with local AI</span><span data-l="sv">Teman och passande ställen i faktaverktyget; rubriker översatta med lokal AI</span><span data-l="sw">Mada na vifungu vinavyolingana katika zana ya mambo muhimu; vichwa vimetafsiriwa kwa AI ya ndani</span></td><td>CC BY</td></tr>
+        <tr><td><a href="https://www.wikipedia.org/" rel="noopener">Wikipedia</a></td><td><span data-l="de">Kurzartikel zu Orten (eigene PhosWiki-Module)</span><span data-l="en">Short articles on places (separate PhosWiki modules)</span><span data-l="sv">Korta artiklar om platser (egna PhosWiki-moduler)</span><span data-l="sw">Makala fupi kuhusu mahali (moduli tofauti za PhosWiki)</span></td><td>CC BY-SA 4.0</td></tr>
+        <tr><td><a href="https://www.evangeliums.net/" rel="noopener">Evangeliums.net</a></td><td><span data-l="de">Bilder zu Lexikon-Artikeln (Modul EvangeliumsImages)</span><span data-l="en">Pictures for lexicon articles (EvangeliumsImages module)</span><span data-l="sv">Bilder till lexikonartiklar (modulen EvangeliumsImages)</span><span data-l="sw">Picha za makala za kamusi (moduli ya EvangeliumsImages)</span></td><td>CC BY 4.0</td></tr>
       </tbody>
     </table></div>
   </div>
@@ -141,22 +148,22 @@
 
 <section class="section alt" id="software">
   <div class="wrap">
-    <h2><span data-l="de">Software und Symbole</span><span data-l="en">Software and icons</span></h2>
+    <h2><span data-l="de">Software und Symbole</span><span data-l="en">Software and icons</span><span data-l="sv">Programvara och ikoner</span><span data-l="sw">Programu na aikoni</span></h2>
     <div class="matrix-wrap"><table class="srctable">
-      <thead><tr><th><span data-l="de">Projekt</span><span data-l="en">Project</span></th><th><span data-l="de">In Phos für</span><span data-l="en">Used in Phos for</span></th><th><span data-l="de">Lizenz</span><span data-l="en">Licence</span></th></tr></thead>
+      <thead><tr><th><span data-l="de">Projekt</span><span data-l="en">Project</span><span data-l="sv">Projekt</span><span data-l="sw">Mradi</span></th><th><span data-l="de">In Phos für</span><span data-l="en">Used in Phos for</span><span data-l="sv">Används i Phos för</span><span data-l="sw">Kinatumika katika Phos kwa</span></th><th><span data-l="de">Lizenz</span><span data-l="en">Licence</span><span data-l="sv">Licens</span><span data-l="sw">Leseni</span></th></tr></thead>
       <tbody>
-        <tr><td><a href="https://www.lazarus-ide.org/" rel="noopener">Lazarus</a> / Free Pascal, <a href="https://www.qt.io/" rel="noopener">Qt</a></td><td><span data-l="de">Oberfläche von Phos Desktop</span><span data-l="en">Phos Desktop's user interface</span></td><td>LGPL</td></tr>
-        <tr><td><a href="https://bitbucket.org/chromiumembedded/cef" rel="noopener">Chromium Embedded Framework</a>, CEF4Delphi</td><td><span data-l="de">Textdarstellung in Phos Desktop</span><span data-l="en">Text rendering in Phos Desktop</span></td><td>BSD 3 / MPL 2.0</td></tr>
-        <tr><td><a href="https://nextcloud.com/" rel="noopener">Nextcloud</a></td><td><span data-l="de">Server für Sync, Teilen und Weboberfläche</span><span data-l="en">Server for sync, sharing and the web interface</span></td><td>AGPL 3.0</td></tr>
-        <tr><td><a href="https://ollama.com/" rel="noopener">Ollama</a></td><td><span data-l="de">Lokale KI auf dem eigenen Rechner</span><span data-l="en">Local AI on your own computer</span></td><td>MIT</td></tr>
-        <tr><td><a href="https://github.com/rhasspy/piper" rel="noopener">Piper</a> <span data-l="de">mit den Stimmen Thorsten und Kerstin</span><span data-l="en">with the voices Thorsten and Kerstin</span></td><td><span data-l="de">Vorlesen, auf Wunsch heruntergeladen</span><span data-l="en">Read aloud, downloaded on request</span></td><td>MIT / CC0</td></tr>
-        <tr><td><a href="https://github.com/tesseract-ocr/tesseract" rel="noopener">Tesseract OCR</a></td><td><span data-l="de">Ortsnamen auf Kartenbildern erkennen</span><span data-l="en">Recognising place names on map images</span></td><td>Apache 2.0</td></tr>
-        <tr><td><a href="https://revealjs.com/" rel="noopener">reveal.js</a></td><td><span data-l="de">Präsentationen</span><span data-l="en">Presentations</span></td><td>MIT</td></tr>
-        <tr><td><a href="https://tabler.io/icons" rel="noopener">Tabler Icons</a>, Colibre, <a href="https://overviewbible.com/free-bible-icons/" rel="noopener">OverviewBible</a>, Wikimedia Commons</td><td><span data-l="de">Symbole und Bibelbuch-Icons</span><span data-l="en">Icons and Bible-book icons</span></td><td>MIT / CC0 / CC</td></tr>
+        <tr><td><a href="https://www.lazarus-ide.org/" rel="noopener">Lazarus</a> / Free Pascal, <a href="https://www.qt.io/" rel="noopener">Qt</a></td><td><span data-l="de">Oberfläche von Phos Desktop</span><span data-l="en">Phos Desktop's user interface</span><span data-l="sv">Användargränssnittet i Phos Desktop</span><span data-l="sw">Kiolesura cha mtumiaji cha Phos Desktop</span></td><td>LGPL</td></tr>
+        <tr><td><a href="https://bitbucket.org/chromiumembedded/cef" rel="noopener">Chromium Embedded Framework</a>, CEF4Delphi</td><td><span data-l="de">Textdarstellung in Phos Desktop</span><span data-l="en">Text rendering in Phos Desktop</span><span data-l="sv">Textrendering i Phos Desktop</span><span data-l="sw">Uonyeshaji wa maandishi katika Phos Desktop</span></td><td>BSD 3 / MPL 2.0</td></tr>
+        <tr><td><a href="https://nextcloud.com/" rel="noopener">Nextcloud</a></td><td><span data-l="de">Server für Sync, Teilen und Weboberfläche</span><span data-l="en">Server for sync, sharing and the web interface</span><span data-l="sv">Server för synkronisering, delning och webbgränssnittet</span><span data-l="sw">Seva ya usawazishaji, kushiriki na kiolesura cha wavuti</span></td><td>AGPL 3.0</td></tr>
+        <tr><td><a href="https://ollama.com/" rel="noopener">Ollama</a></td><td><span data-l="de">Lokale KI auf dem eigenen Rechner</span><span data-l="en">Local AI on your own computer</span><span data-l="sv">Lokal AI på din egen dator</span><span data-l="sw">AI ya ndani kwenye kompyuta yako mwenyewe</span></td><td>MIT</td></tr>
+        <tr><td><a href="https://github.com/rhasspy/piper" rel="noopener">Piper</a> <span data-l="de">mit den Stimmen Thorsten und Kerstin</span><span data-l="en">with the voices Thorsten and Kerstin</span><span data-l="sv">med rösterna Thorsten och Kerstin</span><span data-l="sw">pamoja na sauti za Thorsten na Kerstin</span></td><td><span data-l="de">Vorlesen, auf Wunsch heruntergeladen</span><span data-l="en">Read aloud, downloaded on request</span><span data-l="sv">Uppläsning, nedladdas vid behov</span><span data-l="sw">Kusoma kwa sauti, hupakuliwa unapoomba</span></td><td>MIT / CC0</td></tr>
+        <tr><td><a href="https://github.com/tesseract-ocr/tesseract" rel="noopener">Tesseract OCR</a></td><td><span data-l="de">Ortsnamen auf Kartenbildern erkennen</span><span data-l="en">Recognising place names on map images</span><span data-l="sv">Igenkänning av ortnamn på kartbilder</span><span data-l="sw">Kutambua majina ya mahali kwenye picha za ramani</span></td><td>Apache 2.0</td></tr>
+        <tr><td><a href="https://revealjs.com/" rel="noopener">reveal.js</a></td><td><span data-l="de">Präsentationen</span><span data-l="en">Presentations</span><span data-l="sv">Presentationer</span><span data-l="sw">Mawasilisho</span></td><td>MIT</td></tr>
+        <tr><td><a href="https://tabler.io/icons" rel="noopener">Tabler Icons</a>, Colibre, <a href="https://overviewbible.com/free-bible-icons/" rel="noopener">OverviewBible</a>, Wikimedia Commons</td><td><span data-l="de">Symbole und Bibelbuch-Icons</span><span data-l="en">Icons and Bible-book icons</span><span data-l="sv">Ikoner och ikoner för bibelböcker</span><span data-l="sw">Aikoni na aikoni za vitabu vya Biblia</span></td><td>MIT / CC0 / CC</td></tr>
       </tbody>
     </table></div>
-    <p class="small muted" style="margin-top:12px"><span data-l="de">Phos Desktop und Phos Nextcloud stehen unter der AGPLv3, Phos Mobile unter der GPLv2. Die vollständige Liste mit Versionen steht in</span><span data-l="en">Phos Desktop and Phos Nextcloud are licensed under the AGPLv3, Phos Mobile under the GPLv2. The full list with versions is in</span> <a href="https://codeberg.org/jens-s/Phos/src/branch/main/CREDITS.md" rel="noopener">CREDITS.md</a> <span data-l="de">und</span><span data-l="en">and</span> <a href="https://codeberg.org/jens-s/Phos/src/branch/main/THIRD_PARTY.md" rel="noopener">THIRD_PARTY.md</a>.</p>
-    <p class="small muted"><span data-l="de">Die Quellen der deutschen SWORD-Module selbst stehen unter</span><span data-l="en">The sources of the German SWORD modules themselves are listed under</span> <a href="contribute.html#sources"><span data-l="de">Mitmachen → Quellen &amp; Dank</span><span data-l="en">Contribute → Sources &amp; thanks</span></a>.</p>
+    <p class="small muted" style="margin-top:12px"><span data-l="de">Phos Desktop und Phos Nextcloud stehen unter der AGPLv3, Phos Mobile unter der GPLv2. Die vollständige Liste mit Versionen steht in</span><span data-l="en">Phos Desktop and Phos Nextcloud are licensed under the AGPLv3, Phos Mobile under the GPLv2. The full list with versions is in</span><span data-l="sv">Phos Desktop och Phos Nextcloud är licensierade under AGPLv3, Phos Mobile under GPLv2. Den fullständiga listan med versioner finns i</span><span data-l="sw">Phos Desktop na Phos Nextcloud zina leseni ya AGPLv3, Phos Mobile ya GPLv2. Orodha kamili pamoja na matoleo iko katika</span> <a href="https://codeberg.org/jens-s/Phos/src/branch/main/CREDITS.md" rel="noopener">CREDITS.md</a> <span data-l="de">und</span><span data-l="en">and</span><span data-l="sv">och</span><span data-l="sw">na</span> <a href="https://codeberg.org/jens-s/Phos/src/branch/main/THIRD_PARTY.md" rel="noopener">THIRD_PARTY.md</a>.</p>
+    <p class="small muted"><span data-l="de">Die Quellen der deutschen SWORD-Module selbst stehen unter</span><span data-l="en">The sources of the German SWORD modules themselves are listed under</span><span data-l="sv">Källorna till själva de tyska SWORD-modulerna listas under</span><span data-l="sw">Vyanzo vya moduli zenyewe za SWORD za Kijerumani vimeorodheshwa chini ya</span> <a href="contribute.html#sources"><span data-l="de">Mitmachen → Quellen &amp; Dank</span><span data-l="en">Contribute → Sources &amp; thanks</span><span data-l="sv">Delta → Källor &amp; tack</span><span data-l="sw">Changia → Vyanzo &amp; shukrani</span></a>.</p>
   </div>
 </section>
 </main>
@@ -167,11 +174,11 @@
         <a class="brand" href="index.html"><span class="logo"><img src="assets/img/phos-icon.png" width="38" height="38" alt=""></span><span>Phos <span class="greek">φῶς</span></span></a>
         <p style="margin-top:12px">
           <span data-l="de">Freie Bibelstudien-Software und deutsche SWORD-Module aus gemeinfreien und frei lizenzierten Quellen.</span>
-          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span>
+          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span><span data-l="sv">Fri programvara för bibelstudier och tyska SWORD-moduler från källor i allmän egendom eller med fri licens.</span><span data-l="sw">Programu huru ya kujifunza Biblia na moduli za SWORD za Kijerumani kutoka vyanzo huru kwa umma au vyenye leseni huru.</span>
         </p>
         <p class="small">
-          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span>
-          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span>
+          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span><span data-l="sv">Modulerna har vänligen fått sin plats hos</span><span data-l="sw">Moduli zinahifadhiwa kwa hisani na</span>
+          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span><span data-l="sv">Tack!</span><span data-l="sw">Asante!</span>
         </p>
       </div>
       <div>
@@ -180,26 +187,26 @@
           <li><a href="phos.html#desktop">Phos Desktop</a></li>
           <li><a href="phos.html#mobile">Phos Mobile</a></li>
           <li><a href="phos.html#nextcloud">Phos Nextcloud</a></li>
-          <li><a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a></li>
-          <li><a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a></li>
-          <li><a href="sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span></a></li>
+          <li><a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a></li>
+          <li><a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a></li>
+          <li><a href="sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span><span data-l="sv">Källor &amp; licenser</span><span data-l="sw">Vyanzo &amp; leseni</span></a></li>
           <li><a href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg</a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Module</span><span data-l="en">Modules</span></h4>
+        <h4><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></h4>
         <ul>
-          <li><a href="modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span></a></li>
-          <li><a href="modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span></a></li>
+          <li><a href="modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span><span data-l="sv">Katalog</span><span data-l="sw">Katalogi</span></a></li>
+          <li><a href="modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span><span data-l="sv">Installation</span><span data-l="sw">Usakinishaji</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span><span data-l="sv">Källor</span><span data-l="sw">Vyanzo</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span><span data-l="sv">Rapportera ett fel</span><span data-l="sw">Ripoti kosa</span></a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span></h4>
+        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span><span data-l="sv">Mer</span><span data-l="sw">Zaidi</span></h4>
         <ul>
-          <li><a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a></li>
-          <li><a href="contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span></a></li>
+          <li><a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a></li>
+          <li><a href="contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span><span data-l="sv">Källor &amp; tack</span><span data-l="sw">Vyanzo &amp; shukrani</span></a></li>
           <li><a href="https://crosswire.org/sword/" rel="noopener">The SWORD Project</a></li>
           <li><a href="https://wiki.crosswire.org/Main_Page" rel="noopener">CrossWire Wiki</a></li>
         </ul>
@@ -207,7 +214,7 @@
     </div>
     <div class="copyright">
       <span data-l="de">Phos ist freie Software (AGPLv3 / GPLv2). Die Lizenz jedes Moduls steht im Katalog.</span>
-      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span>
+      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span><span data-l="sv">Phos är fri programvara (AGPLv3 / GPLv2). Varje moduls licens anges i katalogen.</span><span data-l="sw">Phos ni programu huru (AGPLv3 / GPLv2). Leseni ya kila moduli imeorodheshwa katika katalogi.</span>
     </div>
   </div>
 </footer>

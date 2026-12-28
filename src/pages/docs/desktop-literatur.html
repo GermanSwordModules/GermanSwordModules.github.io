@@ -1,0 +1,123 @@
+<h1><span data-l="de">Literatur, eigene Werke, Bücherregal</span><span data-l="en">Literature, my works, bookshelf</span></h1>
+
+<div data-l="de">
+<p class="lead">Phos verwaltet drei Arten von Texten neben den SWORD-Modulen: deine eigenen Predigten und Arbeiten, die gedruckten Bücher in deinem Regal und die Literaturangaben, mit denen du zitierst.</p>
+
+<h2>Eigene Werke</h2>
+<p><span class="ui">Eigene Werke</span> macht deine Predigten und Texte durchsuchbar – in der Suche, in <span class="ui">Fakten</span> und in der KI-Frage. Phos liest die Dateien dort, wo sie liegen, und kopiert sie nicht.</p>
+<ol>
+  <li>Werkzeug <span class="ui">Eigene Werke</span> öffnen.</li>
+  <li><span class="ui">Ordner registrieren…</span> für einen ganzen Ordner (mit Unterordnern) oder <span class="ui">Datei registrieren…</span> für einzelne Dateien.</li>
+  <li>Phos liest PDF, EPUB, ODT, DOCX, LaTeX (<code>.tex</code>), Text und Markdown. Neue oder geänderte Dateien holt <span class="ui">Neu einlesen</span>.</li>
+</ol>
+<ul>
+  <li><span class="ui">Öffnen</span> öffnet die Datei im passenden Programm, <span class="ui">Entfernen</span> nimmt sie aus der Liste (die Datei bleibt, wo sie ist).</li>
+  <li><span class="ui">In Bibliothek anzeigen</span> lässt ein Werk zusätzlich in der Bibliothek erscheinen; <span class="ui">Auch als E-Book importieren</span> legt eine Kopie bei den E-Books ab, damit sie mit dem Handy reisen kann.</li>
+  <li><span class="ui">Bibliografie…</span> hinterlegt Autor, Titel, Jahr usw. für das Zitieren.</li>
+  <li><b>KI:</b> Ist die KI-Suche eingeschaltet, nimmt Phos eigene Werke automatisch in den KI-Index auf. Das passiert im Hintergrund nach und nach, auch über mehrere Sitzungen. Jedes Werk wird nur dann erneut eingelesen, wenn sich die Datei geändert hat. <span class="ui">Mit KI-Suche synchronisieren</span> stößt es sofort an. In KI-Antworten sind eigene Werke als <b>private Quelle</b> gekennzeichnet, damit die KI sie nicht mit veröffentlichten Kommentaren verwechselt.</li>
+</ul>
+<div class="note"><p>Eingescannte PDFs ohne Textebene liefern keinen Text. Phos merkt sich das und versucht es erst wieder, wenn sich die Datei ändert. Mit einer OCR-Software (z. B. OCRmyPDF) lässt sich eine Textebene nachrüsten.</p></div>
+
+<h2>Druckbibliothek – das eigene Bücherregal</h2>
+<p>Die <span class="ui">Druckbibliothek</span> ist der Katalog deiner gedruckten Bücher. Phos kann dir dann bei einer Bibelstelle oder einem Begriff sagen, in welchem Buch im Regal du nachschlagen kannst – mit Seitenzahl, wo sie bekannt ist.</p>
+<ol>
+  <li><span class="ui">ISBN:</span> eintippen oder mit einem USB-Barcode-Scanner scannen, <span class="ui">Hinzufügen</span>. Titel, Autor, Verlag, Reihe und Band ergänzt Phos aus dem Bibliothekskatalog.</li>
+  <li>Bücher ohne ISBN trägst du mit <span class="ui">Ohne ISBN</span> von Hand ein.</li>
+  <li>Für viele Bücher auf einmal: <span class="ui">Handy-Scan …</span> zeigt einen QR-Code; das Handy im selben Netz wird zum Barcode-Scanner.</li>
+  <li><span class="ui">Regal</span> hilft beim Wiederfinden, <span class="ui">Notiz</span> für alles andere.</li>
+</ol>
+<p>Woher die Seitenzahl kommt, zeigt Phos immer mit an. Es gibt drei Wege, sie zu bekommen:</p>
+<ul>
+  <li><b>Digitale Ausgabe:</b> Besitzt du das Buch auch als PDF oder EPUB in den E-Books, verknüpfe es unter <span class="ui">Digitale Ausgabe</span>. Mit <span class="ui">Seitenversatz</span> gleichst du ab, wenn die PDF-Seite nicht der gedruckten entspricht.</li>
+  <li><b>Inhaltsverzeichnis:</b> <span class="ui">Inhaltsverzeichnis laden</span> holt es vom Bibliothekskatalog, wo es eines gibt. Kommentare sind meist nach Versen gegliedert – Phos ordnet die Abschnitte den Bibelstellen zu.</li>
+  <li><b>Register:</b> <span class="ui">Registerseiten einlesen …</span> liest fotografierte Bibelstellen- oder Sachregister per Texterkennung. Den erkannten Text prüfst du im Feld <span class="ui">Register</span> und bestätigst mit <span class="ui">Register übernehmen</span>.</li>
+</ul>
+<p><span class="ui">Bezieht sich auf</span> verknüpft ein Buch mit einem biblischen Buch oder Thema, etwa einen Römerbrief-Kommentar mit dem Römerbrief.</p>
+
+<h2>Literaturangaben und Zitieren</h2>
+<h3>Angaben zu Büchern in der Bibliothek</h3>
+<p>Rechtsklick auf ein Buch in der Bibliothek → <span class="ui">Bibliografische Angaben</span>. Hier stehen Autor, Titel, Ort, Verlag, Jahr usw. Bei German Sword Modules sind sie meist schon im Modul hinterlegt.</p>
+<ul>
+  <li><span class="ui">IxTheo suchen…</span> sucht das Werk im Index Theologicus und übernimmt die Angaben.</li>
+  <li><span class="ui">CiteKey generieren</span> erzeugt einen Zitierschlüssel für LaTeX.</li>
+  <li><span class="ui">BibTeX kopieren</span> legt den Eintrag in die Zwischenablage; <span class="ui">Zotero…</span> schickt ihn an ein laufendes Zotero.</li>
+</ul>
+<p>Deine Änderungen speichert Phos neben dem Modul (als <code>.bib</code>), sie gehen bei einem Modul-Update nicht verloren.</p>
+
+<h3>Zitieren beim Kopieren</h3>
+<p>Übernimmst du Text mit Zitat in die Exegese (<span class="ui">In Exegese übernehmen (mit Zitation)</span>), hängt Phos die Quelle an. Unter <span class="ui">Einstellungen</span> → <span class="ui">Zitat-Format</span> legst du fest:</p>
+<ul>
+  <li>die <b>Anführungszeichen</b> um den übernommenen Text, getrennt für RTF und LaTeX;</li>
+  <li>das <span class="ui">Seitenangabe-Präfix:</span> bei Zitaten aus PDF-Kommentaren, z. B. <code>S. </code> für „S. 45“;</li>
+  <li>den <span class="ui">LaTeX-Zitierbefehl:</span> mit den Platzhaltern <code>{key}</code>, <code>{page}</code> und <code>{prenote}</code>, z. B. <code>\autocite[{page}]{{key}}</code> oder <code>\footcite[{page}]{{key}}</code>. Studienprojekte können eine eigene Vorlage haben.</li>
+</ul>
+
+<h3>Literatur im Studienprojekt</h3>
+<p>Im Studienprojekt hat jede Arbeit ihren Reiter <span class="ui">Literatur</span>:</p>
+<ul>
+  <li>Titel im Verbundkatalog (K10plus) oder in IxTheo suchen und übernehmen;</li>
+  <li><code>.bib</code>-Dateien aus Zotero, JabRef oder Citavi (BibTeX-Export) importieren; <span class="ui">Eintrag aus der .bib wählen</span> filtert nach Schlüssel, Autor und Titel;</li>
+  <li>beim Export des Ergebnisses als DOCX, ODT oder PDF entsteht das Literaturverzeichnis mit.</li>
+</ul>
+</div>
+
+<div data-l="en">
+<p class="lead">Besides SWORD modules Phos looks after three kinds of texts: your own sermons and papers, the printed books on your shelf, and the bibliographic data you cite with.</p>
+
+<h2>My works</h2>
+<p><span class="ui">My Works</span> makes your sermons and texts searchable – in search, in <span class="ui">Facts</span> and in the AI question. Phos reads the files where they are and does not copy them.</p>
+<ol>
+  <li>Open the <span class="ui">My Works</span> tool.</li>
+  <li><span class="ui">Register folder…</span> for a whole folder (with subfolders) or <span class="ui">Register file…</span> for single files.</li>
+  <li>Phos reads PDF, EPUB, ODT, DOCX, LaTeX (<code>.tex</code>), text and Markdown. <span class="ui">Rescan</span> picks up new or changed files.</li>
+</ol>
+<ul>
+  <li><span class="ui">Open</span> opens the file in its program; <span class="ui">Remove</span> takes it off the list (the file stays where it is).</li>
+  <li><span class="ui">Show in library</span> also lists a work in the library; <span class="ui">Also import as e-book</span> puts a copy among the e-books so it can travel to your phone.</li>
+  <li><span class="ui">Bibliography…</span> stores author, title, year etc. for citing.</li>
+  <li><b>AI:</b> with AI search switched on, Phos adds your works to the AI index automatically, bit by bit in the background, even across several sessions. A work is read again only when its file has changed. <span class="ui">Sync with AI search</span> starts it right away. AI answers mark your works as a <b>private source</b>, so the AI does not mistake them for published commentaries.</li>
+</ul>
+<div class="note"><p>Scanned PDFs without a text layer yield no text. Phos remembers that and only tries again when the file changes. OCR software (e.g. OCRmyPDF) can add a text layer.</p></div>
+
+<h2>Print library – your own bookshelf</h2>
+<p>The <span class="ui">Print library</span> catalogues your printed books. For a passage or a term Phos can then tell you which book on your shelf to look in – with the page where it is known.</p>
+<ol>
+  <li>Type the <span class="ui">ISBN:</span> or scan it with a USB barcode scanner, <span class="ui">Add</span>. Phos fills in title, author, publisher, series and volume from the library catalogue.</li>
+  <li>Books without an ISBN go in by hand with <span class="ui">Without ISBN</span>.</li>
+  <li>For many books at once: <span class="ui">Phone scan …</span> shows a QR code; a phone on the same network becomes the barcode scanner.</li>
+  <li><span class="ui">Shelf</span> helps you find a book again, <span class="ui">Note</span> holds anything else.</li>
+</ol>
+<p>Phos always shows where a page number comes from. There are three ways to get one:</p>
+<ul>
+  <li><b>Digital edition:</b> if you also own the book as a PDF or EPUB among the e-books, link it under <span class="ui">Digital edition</span>. <span class="ui">Page offset</span> corrects for PDF pages that differ from the printed ones.</li>
+  <li><b>Table of contents:</b> <span class="ui">Load table of contents</span> fetches it from the library catalogue where one exists. Commentaries are usually structured by verses – Phos maps the sections to passages.</li>
+  <li><b>Index:</b> <span class="ui">Read index pages …</span> reads photographed scripture or subject indexes by text recognition. Check the recognised text in the <span class="ui">Index</span> field and confirm with <span class="ui">Apply index</span>.</li>
+</ul>
+<p><span class="ui">Refers to</span> links a book to a biblical book or topic, e.g. a Romans commentary to Romans.</p>
+
+<h2>References and citing</h2>
+<h3>Details for books in the library</h3>
+<p>Right-click a book in the library → <span class="ui">Bibliographic details</span>. Author, title, place, publisher, year etc. live here; German Sword Modules usually carry them already.</p>
+<ul>
+  <li><span class="ui">Search IxTheo…</span> looks the work up in the Index Theologicus and takes over the data.</li>
+  <li><span class="ui">Generate CiteKey</span> creates a citation key for LaTeX.</li>
+  <li><span class="ui">Copy BibTeX</span> puts the entry on the clipboard; <span class="ui">Zotero…</span> sends it to a running Zotero.</li>
+</ul>
+<p>Phos saves your changes next to the module (as <code>.bib</code>), so a module update does not lose them.</p>
+
+<h3>Citing when you copy</h3>
+<p>When you take text into the exegesis with a citation (<span class="ui">Insert into exegesis (with citation)</span>), Phos appends the source. Under <span class="ui">Settings</span> → <span class="ui">Citation format</span> you set:</p>
+<ul>
+  <li>the <b>quotation marks</b> around the inserted text, separately for RTF and LaTeX;</li>
+  <li>the <b>page prefix</b> for quotations from PDF commentaries, e.g. <code>p. </code> for “p. 45”;</li>
+  <li>the <b>LaTeX citation command</b> with the placeholders <code>{key}</code>, <code>{page}</code> and <code>{prenote}</code>, e.g. <code>\autocite[{page}]{{key}}</code> or <code>\footcite[{page}]{{key}}</code>. Study projects can have a template of their own.</li>
+</ul>
+
+<h3>Literature in a study project</h3>
+<p>In a study project each piece of work has its <span class="ui">Literature</span> tab:</p>
+<ul>
+  <li>search titles in the union catalogue (K10plus) or in IxTheo and take them over;</li>
+  <li>import <code>.bib</code> files from Zotero, JabRef or Citavi (BibTeX export); <span class="ui">Pick an entry from the .bib</span> filters by key, author and title;</li>
+  <li>exporting the result as DOCX, ODT or PDF builds the bibliography along with it.</li>
+</ul>
+</div>

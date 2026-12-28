@@ -6,6 +6,13 @@
 <title>Modulkatalog · Phos φῶς</title>
 <meta name="title-de" content="Modulkatalog · Phos φῶς">
 <meta name="title-en" content="Module catalogue · Phos φῶς">
+<meta name="title-sv" content="Modulkatalog · Phos φῶς">
+<meta name="title-sw" content="Katalogi ya moduli · Phos φῶς">
+<link rel="alternate" hreflang="de" href="https://germanswordmodules.github.io/modules.html?lang=de">
+<link rel="alternate" hreflang="en" href="https://germanswordmodules.github.io/modules.html?lang=en">
+<link rel="alternate" hreflang="sv" href="https://germanswordmodules.github.io/modules.html?lang=sv">
+<link rel="alternate" hreflang="sw" href="https://germanswordmodules.github.io/modules.html?lang=sw">
+<link rel="alternate" hreflang="x-default" href="https://germanswordmodules.github.io/modules.html">
 <meta name="description" content="Katalog aller German Sword Modules: Bibeln, Kommentare, Lexika, Bücher, Karten und Lesepläne für AndBible, BibleTime, Xiphos und Phos.">
 <meta property="og:title" content="Modulkatalog · Phos φῶς">
 <meta property="og:description" content="Katalog aller German Sword Modules: Bibeln, Kommentare, Lexika, Bücher, Karten und Lesepläne für AndBible, BibleTime, Xiphos und Phos.">
@@ -13,28 +20,28 @@
 <meta name="theme-color" content="#0b7a75">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/style.css">
-<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='de'&&l!=='en')l=/^de\b/i.test(navigator.language||'de')?'de':'en';d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
+<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(!/^(de|en|sv|sw)$/.test(l||'')){l=(navigator.language||'de').slice(0,2).toLowerCase();if(!/^(de|en|sv|sw)$/.test(l))l='en'}d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
 <script src="assets/site.js" defer></script>
 <script src="assets/catalog.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span></a>
+<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span><span data-l="sv">Hoppa till innehållet</span><span data-l="sw">Ruka hadi kwenye maudhui</span></a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">
       <span class="logo"><img src="assets/img/phos-icon.png" width="38" height="38" alt=""></span>
-      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span></small></span>
+      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span><span data-l="sv">App &amp; extra moduler</span><span data-l="sw">Programu &amp; moduli za ziada</span></small></span>
     </a>
     <nav class="nav" id="nav" aria-label="Hauptnavigation">
-      <a href="index.html"><span data-l="de">Start</span><span data-l="en">Home</span></a>
+      <a href="index.html"><span data-l="de">Start</span><span data-l="en">Home</span><span data-l="sv">Start</span><span data-l="sw">Mwanzo</span></a>
       <a href="phos.html">Phos</a>
-      <a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a>
-      <a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a>
-      <a href="modules.html" aria-current="page"><span data-l="de">Module</span><span data-l="en">Modules</span></a>
-      <a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a>
+      <a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a>
+      <a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a>
+      <a href="modules.html" aria-current="page"><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></a>
+      <a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a>
     </nav>
     <div class="tools">
-      <button type="button" id="lang-btn" class="icon-btn" aria-label="Switch to English">EN</button>
+      <select id="lang-sel" class="icon-btn lang-sel" aria-label="Sprache · Language · Språk · Lugha"><option value="de">DE</option><option value="en">EN</option><option value="sv">SV</option><option value="sw">SW</option></select>
       <button type="button" id="theme-btn" class="icon-btn" data-t="theme" aria-label="Darstellung wechseln">◐</button>
       <button type="button" id="menu-btn" class="icon-btn menu-btn" data-t="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
     </div>
@@ -45,8 +52,8 @@
   <div class="wrap" style="grid-template-columns:1fr">
     <div>
       <div class="eyebrow">German Sword Modules</div>
-      <h1><span data-l="de">Modulkatalog</span><span data-l="en">Module catalogue</span></h1>
-      <p class="lead"><span data-l="de">Alle Module, die derzeit in den Repositorien bei LUKI veröffentlicht sind. Ein Klick auf ein Modul zeigt Beschreibung, Lizenz, Vorlage und den Download.</span><span data-l="en">Every module currently published in the repositories at LUKI. Click a module for its description, licence, original source and download.</span></p>
+      <h1><span data-l="de">Modulkatalog</span><span data-l="en">Module catalogue</span><span data-l="sv">Modulkatalog</span><span data-l="sw">Katalogi ya moduli</span></h1>
+      <p class="lead"><span data-l="de">Alle Module, die derzeit in den Repositorien bei LUKI veröffentlicht sind. Ein Klick auf ein Modul zeigt Beschreibung, Lizenz, Vorlage und den Download.</span><span data-l="en">Every module currently published in the repositories at LUKI. Click a module for its description, licence, original source and download.</span><span data-l="sv">Alla moduler som för närvarande är publicerade i förråden hos LUKI. Klicka på en modul för beskrivning, licens, förlaga och nedladdning.</span><span data-l="sw">Moduli zote zilizochapishwa kwa sasa katika hazina za LUKI. Bofya moduli kuona maelezo yake, leseni, chanzo asili na upakuaji.</span></p>
     </div>
   </div>
 </section>
@@ -54,7 +61,7 @@
 <section style="padding-bottom:72px">
   <div class="wrap">
     <div class="filters" role="search">
-      <div class="search"><input id="f-q" type="search" autocomplete="off" aria-label="Suche / Search" placeholder="Titel, Autor oder Modulname …" data-ph-de="Titel, Autor oder Modulname …" data-ph-en="Title, author or module name …"></div>
+      <div class="search"><input id="f-q" type="search" autocomplete="off" aria-label="Suche / Search" placeholder="Titel, Autor oder Modulname …" data-ph-de="Titel, Autor oder Modulname …" data-ph-en="Title, author or module name …" data-ph-sv="Titel, författare eller modulnamn …" data-ph-sw="Kichwa, mwandishi au jina la moduli …"></div>
       <select id="f-repo" aria-label="Stufe / Stage"></select>
       <select id="f-lang" aria-label="Sprache / Language"></select>
       <select id="f-lic" aria-label="Lizenz / Licence"></select>
@@ -72,25 +79,25 @@
 <section class="section alt" id="install">
   <div class="wrap grid two" style="align-items:start">
     <div>
-      <div class="eyebrow"><span data-l="de">Installation</span><span data-l="en">Installation</span></div>
-      <h2><span data-l="de">Repository einrichten</span><span data-l="en">Set up the repository</span></h2>
+      <div class="eyebrow"><span data-l="de">Installation</span><span data-l="en">Installation</span><span data-l="sv">Installation</span><span data-l="sw">Usakinishaji</span></div>
+      <h2><span data-l="de">Repository einrichten</span><span data-l="en">Set up the repository</span><span data-l="sv">Lägg till förrådet</span><span data-l="sw">Weka hazina</span></h2>
       <ol class="steps">
         <li data-l="de">In der Bibelsoftware die <b>Modulverwaltung</b> bzw. die Liste der <b>Repositorien</b> öffnen.</li>
-        <li data-l="en">Open the <b>module manager</b> or the list of <b>repositories</b> in your Bible app.</li>
+        <li data-l="en">Open the <b>module manager</b> or the list of <b>repositories</b> in your Bible app.</li><li data-l="sv">Öppna <b>modulhanteraren</b> eller listan över <b>förråd</b> i din bibelapp.</li><li data-l="sw">Fungua <b>kidhibiti cha moduli</b> au orodha ya <b>hazina</b> katika programu yako ya Biblia.</li>
         <li data-l="de">Eine neue Quelle per <b>HTTPS</b> anlegen und die Adresse unten eintragen. Beta nur, wer auch unfertige Module sehen möchte.</li>
-        <li data-l="en">Add a new <b>HTTPS</b> source and enter the address below. Add beta only if you also want unfinished modules.</li>
+        <li data-l="en">Add a new <b>HTTPS</b> source and enter the address below. Add beta only if you also want unfinished modules.</li><li data-l="sv">Lägg till en ny <b>HTTPS</b>-källa och ange adressen nedan. Lägg bara till beta om du även vill se ofärdiga moduler.</li><li data-l="sw">Ongeza chanzo kipya cha <b>HTTPS</b> na uweke anwani iliyo hapa chini. Ongeza beta ikiwa tu unataka kuona pia moduli ambazo hazijakamilika.</li>
         <li data-l="de">Quelle aktualisieren und die gewünschten Module installieren.</li>
-        <li data-l="en">Refresh the source and install the modules you want.</li>
+        <li data-l="en">Refresh the source and install the modules you want.</li><li data-l="sv">Uppdatera källan och installera de moduler du vill ha.</li><li data-l="sw">Onyesha upya chanzo na usakinishe moduli unazotaka.</li>
       </ol>
-      <p class="small muted"><span data-l="de">In Phos sind beide Repositorien schon eingetragen. Einzelne Pakete lassen sich auch direkt im Katalog als ZIP laden und in den SWORD-Ordner entpacken.</span><span data-l="en">Both repositories are already set up in Phos. Single packages can also be downloaded as ZIP from the catalogue and unpacked into the SWORD folder.</span></p>
+      <p class="small muted"><span data-l="de">In Phos sind beide Repositorien schon eingetragen. Einzelne Pakete lassen sich auch direkt im Katalog als ZIP laden und in den SWORD-Ordner entpacken.</span><span data-l="en">Both repositories are already set up in Phos. Single packages can also be downloaded as ZIP from the catalogue and unpacked into the SWORD folder.</span><span data-l="sv">I Phos är båda förråden redan inlagda. Enskilda paket kan också laddas ner som ZIP i katalogen och packas upp i SWORD-mappen.</span><span data-l="sw">Katika Phos hazina zote mbili tayari zimewekwa. Vifurushi kimoja kimoja vinaweza pia kupakuliwa kama ZIP kutoka katalogi na kufunguliwa ndani ya folda ya SWORD.</span></p>
     </div>
     <div>
-      <div class="repo"><span class="tag">Alpha</span><code>https://sword.luki.org/alpha</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/alpha"><span data-l="de">Kopieren</span><span data-l="en">Copy</span></button></div>
-      <div class="repo"><span class="tag">Beta</span><code>https://sword.luki.org/beta</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/beta"><span data-l="de">Kopieren</span><span data-l="en">Copy</span></button></div>
+      <div class="repo"><span class="tag">Alpha</span><code>https://sword.luki.org/alpha</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/alpha"><span data-l="de">Kopieren</span><span data-l="en">Copy</span><span data-l="sv">Kopiera</span><span data-l="sw">Nakili</span></button></div>
+      <div class="repo"><span class="tag">Beta</span><code>https://sword.luki.org/beta</code><button type="button" class="icon-btn" data-copy="https://sword.luki.org/beta"><span data-l="de">Kopieren</span><span data-l="en">Copy</span><span data-l="sv">Kopiera</span><span data-l="sw">Nakili</span></button></div>
       <div class="card" style="margin-top:18px">
-        <h3 style="font-size:1.05rem"><span data-l="de">Server, Pfad, Protokoll</span><span data-l="en">Server, path, protocol</span></h3>
-        <p class="small" style="margin:0"><span data-l="de">Programme, die die Angaben einzeln abfragen:</span><span data-l="en">For apps that ask for each field separately:</span><br>
-        <code>HTTPS</code> · <code>sword.luki.org</code> · <code>/alpha</code> <span data-l="de">bzw.</span><span data-l="en">or</span> <code>/beta</code></p>
+        <h3 style="font-size:1.05rem"><span data-l="de">Server, Pfad, Protokoll</span><span data-l="en">Server, path, protocol</span><span data-l="sv">Server, sökväg, protokoll</span><span data-l="sw">Seva, njia, itifaki</span></h3>
+        <p class="small" style="margin:0"><span data-l="de">Programme, die die Angaben einzeln abfragen:</span><span data-l="en">For apps that ask for each field separately:</span><span data-l="sv">För appar som frågar efter varje fält för sig:</span><span data-l="sw">Kwa programu zinazouliza kila sehemu peke yake:</span><br>
+        <code>HTTPS</code> · <code>sword.luki.org</code> · <code>/alpha</code> <span data-l="de">bzw.</span><span data-l="en">or</span><span data-l="sv">eller</span><span data-l="sw">au</span> <code>/beta</code></p>
       </div>
     </div>
   </div>
@@ -108,11 +115,11 @@
         <a class="brand" href="index.html"><span class="logo"><img src="assets/img/phos-icon.png" width="38" height="38" alt=""></span><span>Phos <span class="greek">φῶς</span></span></a>
         <p style="margin-top:12px">
           <span data-l="de">Freie Bibelstudien-Software und deutsche SWORD-Module aus gemeinfreien und frei lizenzierten Quellen.</span>
-          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span>
+          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span><span data-l="sv">Fri programvara för bibelstudier och tyska SWORD-moduler från källor i allmän egendom eller med fri licens.</span><span data-l="sw">Programu huru ya kujifunza Biblia na moduli za SWORD za Kijerumani kutoka vyanzo huru kwa umma au vyenye leseni huru.</span>
         </p>
         <p class="small">
-          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span>
-          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span>
+          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span><span data-l="sv">Modulerna har vänligen fått sin plats hos</span><span data-l="sw">Moduli zinahifadhiwa kwa hisani na</span>
+          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span><span data-l="sv">Tack!</span><span data-l="sw">Asante!</span>
         </p>
       </div>
       <div>
@@ -121,26 +128,26 @@
           <li><a href="phos.html#desktop">Phos Desktop</a></li>
           <li><a href="phos.html#mobile">Phos Mobile</a></li>
           <li><a href="phos.html#nextcloud">Phos Nextcloud</a></li>
-          <li><a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a></li>
-          <li><a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a></li>
-          <li><a href="sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span></a></li>
+          <li><a href="features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a></li>
+          <li><a href="docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a></li>
+          <li><a href="sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span><span data-l="sv">Källor &amp; licenser</span><span data-l="sw">Vyanzo &amp; leseni</span></a></li>
           <li><a href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg</a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Module</span><span data-l="en">Modules</span></h4>
+        <h4><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></h4>
         <ul>
-          <li><a href="modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span></a></li>
-          <li><a href="modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span></a></li>
+          <li><a href="modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span><span data-l="sv">Katalog</span><span data-l="sw">Katalogi</span></a></li>
+          <li><a href="modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span><span data-l="sv">Installation</span><span data-l="sw">Usakinishaji</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span><span data-l="sv">Källor</span><span data-l="sw">Vyanzo</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span><span data-l="sv">Rapportera ett fel</span><span data-l="sw">Ripoti kosa</span></a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span></h4>
+        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span><span data-l="sv">Mer</span><span data-l="sw">Zaidi</span></h4>
         <ul>
-          <li><a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a></li>
-          <li><a href="contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span></a></li>
+          <li><a href="contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a></li>
+          <li><a href="contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span><span data-l="sv">Källor &amp; tack</span><span data-l="sw">Vyanzo &amp; shukrani</span></a></li>
           <li><a href="https://crosswire.org/sword/" rel="noopener">The SWORD Project</a></li>
           <li><a href="https://wiki.crosswire.org/Main_Page" rel="noopener">CrossWire Wiki</a></li>
         </ul>
@@ -148,7 +155,7 @@
     </div>
     <div class="copyright">
       <span data-l="de">Phos ist freie Software (AGPLv3 / GPLv2). Die Lizenz jedes Moduls steht im Katalog.</span>
-      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span>
+      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span><span data-l="sv">Phos är fri programvara (AGPLv3 / GPLv2). Varje moduls licens anges i katalogen.</span><span data-l="sw">Phos ni programu huru (AGPLv3 / GPLv2). Leseni ya kila moduli imeorodheshwa katika katalogi.</span>
     </div>
   </div>
 </footer>

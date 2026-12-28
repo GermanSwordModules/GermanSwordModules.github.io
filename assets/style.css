@@ -25,8 +25,14 @@
     --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 12px 32px rgba(0, 0, 0, .4); color-scheme: dark;
 }
 
-/* language switching: elements carry data-l="de" / data-l="en" */
-html[data-lang="en"] [data-l="de"], html[data-lang="de"] [data-l="en"] { display: none !important; }
+/* language switching: elements carry data-l="de|en|sv|sw"; where a sv/sw
+   version is missing, the build marks the English one data-fb="sv sw" */
+html[data-lang="de"] [data-l]:not([data-l="de"]),
+html[data-lang="en"] [data-l]:not([data-l="en"]),
+html[data-lang="sv"] [data-l]:not([data-l="sv"]):not([data-fb~="sv"]),
+html[data-lang="sw"] [data-l]:not([data-l="sw"]):not([data-fb~="sw"]) { display: none !important; }
+.lang-sel { appearance: none; -webkit-appearance: none; text-align: center; padding: 0 8px; }
+.lang-sel option { color: var(--ink); background: var(--surface); }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }

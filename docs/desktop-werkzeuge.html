@@ -3,81 +3,128 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Synopse, Atlas, Lesepläne · Phos Desktop · Phos φῶς</title>
-<meta name="title-de" content="Synopse, Atlas, Lesepläne · Phos Desktop · Phos φῶς">
-<meta name="title-en" content="Synopsis, atlas, reading plans · Phos Desktop · Phos φῶς">
-<meta name="description" content="Phos-Handbuch: Synopse, Atlas, Lesepläne (Phos Desktop)">
-<meta property="og:title" content="Synopse, Atlas, Lesepläne · Phos Desktop · Phos φῶς">
-<meta property="og:description" content="Phos-Handbuch: Synopse, Atlas, Lesepläne (Phos Desktop)">
+<title>Startseite, Lesepläne, Gebet, Synopse, Atlas · Phos Desktop · Phos φῶς</title>
+<meta name="title-de" content="Startseite, Lesepläne, Gebet, Synopse, Atlas · Phos Desktop · Phos φῶς">
+<meta name="title-en" content="Start page, reading plans, prayer, synopsis, atlas · Phos Desktop · Phos φῶς">
+<meta name="title-sv" content="Startsida, läsplaner, bön, synops, atlas · Phos Desktop · Phos φῶς">
+<meta name="title-sw" content="Ukurasa wa mwanzo, mipango ya kusoma, maombi, ulinganisho, atlasi · Phos Desktop · Phos φῶς">
+<link rel="alternate" hreflang="de" href="https://germanswordmodules.github.io/docs/desktop-werkzeuge.html?lang=de">
+<link rel="alternate" hreflang="en" href="https://germanswordmodules.github.io/docs/desktop-werkzeuge.html?lang=en">
+<link rel="alternate" hreflang="sv" href="https://germanswordmodules.github.io/docs/desktop-werkzeuge.html?lang=sv">
+<link rel="alternate" hreflang="sw" href="https://germanswordmodules.github.io/docs/desktop-werkzeuge.html?lang=sw">
+<link rel="alternate" hreflang="x-default" href="https://germanswordmodules.github.io/docs/desktop-werkzeuge.html">
+<meta name="description" content="Phos-Handbuch: Startseite, Lesepläne, Gebet, Synopse, Atlas (Phos Desktop)">
+<meta property="og:title" content="Startseite, Lesepläne, Gebet, Synopse, Atlas · Phos Desktop · Phos φῶς">
+<meta property="og:description" content="Phos-Handbuch: Startseite, Lesepläne, Gebet, Synopse, Atlas (Phos Desktop)">
 <meta property="og:image" content="https://germanswordmodules.github.io/assets/img/og-icon.png">
 <meta name="theme-color" content="#0b7a75">
 <link rel="icon" href="../assets/img/favicon.png" type="image/png">
 <link rel="stylesheet" href="../assets/style.css">
-<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='de'&&l!=='en')l=/^de\b/i.test(navigator.language||'de')?'de':'en';d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
+<script>(function(){var d=document.documentElement,l,t;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(!/^(de|en|sv|sw)$/.test(l||'')){l=(navigator.language||'de').slice(0,2).toLowerCase();if(!/^(de|en|sv|sw)$/.test(l))l='en'}d.setAttribute('data-lang',l);d.lang=l;if(t==='light'||t==='dark')d.setAttribute('data-theme',t)})()</script>
 <script src="../assets/site.js" defer></script>
 
 </head>
 <body>
-<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span></a>
+<a class="skip" href="#main"><span data-l="de">Zum Inhalt</span><span data-l="en">Skip to content</span><span data-l="sv">Hoppa till innehållet</span><span data-l="sw">Ruka hadi kwenye maudhui</span></a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="../index.html">
       <span class="logo"><img src="../assets/img/phos-icon.png" width="38" height="38" alt=""></span>
-      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span></small></span>
+      <span>Phos <span class="greek">φῶς</span><small><span data-l="de">App &amp; zusätzliche Module</span><span data-l="en">App &amp; additional modules</span><span data-l="sv">App &amp; extra moduler</span><span data-l="sw">Programu &amp; moduli za ziada</span></small></span>
     </a>
     <nav class="nav" id="nav" aria-label="Hauptnavigation">
-      <a href="../index.html"><span data-l="de">Start</span><span data-l="en">Home</span></a>
+      <a href="../index.html"><span data-l="de">Start</span><span data-l="en">Home</span><span data-l="sv">Start</span><span data-l="sw">Mwanzo</span></a>
       <a href="../phos.html">Phos</a>
-      <a href="../features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a>
-      <a href="../docs/index.html" aria-current="page"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a>
-      <a href="../modules.html"><span data-l="de">Module</span><span data-l="en">Modules</span></a>
-      <a href="../contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a>
+      <a href="../features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a>
+      <a href="../docs/index.html" aria-current="page"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a>
+      <a href="../modules.html"><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></a>
+      <a href="../contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a>
     </nav>
     <div class="tools">
-      <button type="button" id="lang-btn" class="icon-btn" aria-label="Switch to English">EN</button>
+      <select id="lang-sel" class="icon-btn lang-sel" aria-label="Sprache · Language · Språk · Lugha"><option value="de">DE</option><option value="en">EN</option><option value="sv">SV</option><option value="sw">SW</option></select>
       <button type="button" id="theme-btn" class="icon-btn" data-t="theme" aria-label="Darstellung wechseln">◐</button>
       <button type="button" id="menu-btn" class="icon-btn menu-btn" data-t="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
     </div>
   </div>
 </header>
 <main id="main">
-<div class="wrap docs"><nav class="docs-nav" aria-label="Handbuch / Guide"><details open><summary><span data-l="de">Kapitel</span><span data-l="en">Chapters</span></summary>
-<a href="index.html"><span data-l="de">Übersicht</span><span data-l="en">Overview</span></a>
+<div class="wrap docs"><nav class="docs-nav" aria-label="Handbuch / Guide"><details open><summary><span data-l="de">Kapitel</span><span data-l="en">Chapters</span><span data-l="sv">Kapitel</span><span data-l="sw">Sura</span></summary>
+<a href="index.html"><span data-l="de">Übersicht</span><span data-l="en">Overview</span><span data-l="sv">Översikt</span><span data-l="sw">Muhtasari</span></a>
 <div class="docs-group"><h4>Phos Desktop</h4>
-<a href="desktop-start.html"><span data-l="de">Erste Schritte</span><span data-l="en">Getting started</span></a>
-<a href="desktop-lesen.html"><span data-l="de">Lesen &amp; Bibliothek</span><span data-l="en">Reading &amp; library</span></a>
-<a href="desktop-suchen.html"><span data-l="de">Suchen &amp; Fakten</span><span data-l="en">Search &amp; facts</span></a>
-<a href="desktop-grundtext.html"><span data-l="de">Grundtext &amp; Wortstudie</span><span data-l="en">Original languages &amp; word study</span></a>
-<a href="desktop-werkzeuge.html" aria-current="page"><span data-l="de">Synopse, Atlas, Lesepläne</span><span data-l="en">Synopsis, atlas, reading plans</span></a>
-<a href="desktop-arbeiten.html"><span data-l="de">Exegese, Projekte, Predigt, Präsentation</span><span data-l="en">Exegesis, projects, sermons, slides</span></a>
-<a href="desktop-ki.html"><span data-l="de">KI-Assistent</span><span data-l="en">AI assistant</span></a>
-<a href="desktop-sync.html"><span data-l="de">Synchronisierung</span><span data-l="en">Synchronisation</span></a>
-<a href="desktop-einstellungen.html"><span data-l="de">Module &amp; Einstellungen</span><span data-l="en">Modules &amp; settings</span></a>
+<a href="desktop-start.html"><span data-l="de">Erste Schritte</span><span data-l="en">Getting started</span><span data-l="sv">Kom igång</span><span data-l="sw">Kuanza</span></a>
+<a href="desktop-oberflaeche.html"><span data-l="de">Oberfläche &amp; Tastenkürzel</span><span data-l="en">Interface &amp; shortcuts</span><span data-l="sv">Gränssnitt &amp; kortkommandon</span><span data-l="sw">Kiolesura &amp; njia za mkato</span></a>
+<a href="desktop-lesen.html"><span data-l="de">Lesen &amp; Bibliothek</span><span data-l="en">Reading &amp; library</span><span data-l="sv">Läsa &amp; bibliotek</span><span data-l="sw">Kusoma &amp; maktaba</span></a>
+<a href="desktop-suchen.html"><span data-l="de">Suchen &amp; Fakten</span><span data-l="en">Search &amp; facts</span><span data-l="sv">Sök &amp; fakta</span><span data-l="sw">Tafuta &amp; mambo muhimu</span></a>
+<a href="desktop-grundtext.html"><span data-l="de">Grundtext &amp; Wortstudie</span><span data-l="en">Original languages &amp; word study</span><span data-l="sv">Grundspråk &amp; ordstudie</span><span data-l="sw">Lugha asilia &amp; uchunguzi wa neno</span></a>
+<a href="desktop-werkzeuge.html" aria-current="page"><span data-l="de">Startseite, Lesepläne, Gebet, Synopse, Atlas</span><span data-l="en">Start page, reading plans, prayer, synopsis, atlas</span><span data-l="sv">Startsida, läsplaner, bön, synops, atlas</span><span data-l="sw">Ukurasa wa mwanzo, mipango ya kusoma, maombi, ulinganisho, atlasi</span></a>
+<a href="desktop-arbeiten.html"><span data-l="de">Exegese, Projekte, Predigt, Präsentation</span><span data-l="en">Exegesis, projects, sermons, slides</span><span data-l="sv">Exeges, projekt, predikningar, bilder</span><span data-l="sw">Ufafanuzi, miradi, mahubiri, slaidi</span></a>
+<a href="desktop-predigt.html"><span data-l="de">Predigt vorbereiten</span><span data-l="en">Preparing a sermon</span><span data-l="sv">Förbereda en predikan</span><span data-l="sw">Kuandaa hubiri</span></a>
+<a href="desktop-literatur.html"><span data-l="de">Literatur &amp; eigene Werke</span><span data-l="en">Literature &amp; my works</span><span data-l="sv">Litteratur &amp; egna verk</span><span data-l="sw">Maandiko ya rejea &amp; kazi zangu</span></a>
+<a href="desktop-ki.html"><span data-l="de">KI-Assistent</span><span data-l="en">AI assistant</span><span data-l="sv">AI-assistent</span><span data-l="sw">Msaidizi wa AI</span></a>
+<a href="desktop-sync.html"><span data-l="de">Synchronisierung</span><span data-l="en">Synchronisation</span><span data-l="sv">Synkronisering</span><span data-l="sw">Usawazishaji</span></a>
+<a href="desktop-einstellungen.html"><span data-l="de">Module &amp; Einstellungen</span><span data-l="en">Modules &amp; settings</span><span data-l="sv">Moduler &amp; inställningar</span><span data-l="sw">Moduli &amp; mipangilio</span></a>
+<a href="desktop-daten.html"><span data-l="de">Daten, Sicherung, Fehlersuche</span><span data-l="en">Data, backup, troubleshooting</span><span data-l="sv">Data, säkerhetskopia, felsökning</span><span data-l="sw">Data, nakala rudufu, utatuzi wa matatizo</span></a>
 </div>
 <div class="docs-group"><h4>Phos Mobile</h4>
-<a href="mobile-start.html"><span data-l="de">Erste Schritte</span><span data-l="en">Getting started</span></a>
-<a href="mobile-lesen.html"><span data-l="de">Lesen</span><span data-l="en">Reading</span></a>
-<a href="mobile-entdecken.html"><span data-l="de">Suchen &amp; Entdecken</span><span data-l="en">Search &amp; discover</span></a>
-<a href="mobile-daten.html"><span data-l="de">Meine Daten</span><span data-l="en">My data</span></a>
-<a href="mobile-sync.html"><span data-l="de">Synchronisation</span><span data-l="en">Synchronisation</span></a>
-<a href="mobile-einstellungen.html"><span data-l="de">Einstellungen &amp; Grenzen</span><span data-l="en">Settings &amp; limits</span></a>
+<a href="mobile-start.html"><span data-l="de">Erste Schritte</span><span data-l="en">Getting started</span><span data-l="sv">Kom igång</span><span data-l="sw">Kuanza</span></a>
+<a href="mobile-lesen.html"><span data-l="de">Lesen</span><span data-l="en">Reading</span><span data-l="sv">Läsa</span><span data-l="sw">Kusoma</span></a>
+<a href="mobile-entdecken.html"><span data-l="de">Suchen &amp; Entdecken</span><span data-l="en">Search &amp; discover</span><span data-l="sv">Sök &amp; upptäck</span><span data-l="sw">Tafuta &amp; gundua</span></a>
+<a href="mobile-daten.html"><span data-l="de">Meine Daten</span><span data-l="en">My data</span><span data-l="sv">Mina data</span><span data-l="sw">Data yangu</span></a>
+<a href="mobile-sync.html"><span data-l="de">Synchronisation</span><span data-l="en">Synchronisation</span><span data-l="sv">Synkronisering</span><span data-l="sw">Usawazishaji</span></a>
+<a href="mobile-einstellungen.html"><span data-l="de">Einstellungen &amp; Grenzen</span><span data-l="en">Settings &amp; limits</span><span data-l="sv">Inställningar &amp; begränsningar</span><span data-l="sw">Mipangilio &amp; mipaka</span></a>
 </div>
 <div class="docs-group"><h4>Phos Nextcloud</h4>
-<a href="nextcloud-installation.html"><span data-l="de">Installation (Admin)</span><span data-l="en">Installation (admin)</span></a>
-<a href="nextcloud-einrichten.html"><span data-l="de">Geräte verbinden</span><span data-l="en">Connecting devices</span></a>
-<a href="nextcloud-web.html"><span data-l="de">Die Weboberfläche</span><span data-l="en">The web interface</span></a>
-<a href="nextcloud-teilen.html"><span data-l="de">Teilen, Konflikte, Geräte</span><span data-l="en">Sharing, conflicts, devices</span></a>
-</div></details></nav><article class="doc"><div class="eyebrow">Phos Desktop</div><h1><span data-l="de">Synopse, Atlas, Lesepläne</span><span data-l="en">Synopsis, atlas, reading plans</span></h1>
+<a href="nextcloud-installation.html"><span data-l="de">Installation (Admin)</span><span data-l="en">Installation (admin)</span><span data-l="sv">Installation (admin)</span><span data-l="sw">Usakinishaji (msimamizi)</span></a>
+<a href="nextcloud-einrichten.html"><span data-l="de">Geräte verbinden</span><span data-l="en">Connecting devices</span><span data-l="sv">Ansluta enheter</span><span data-l="sw">Kuunganisha vifaa</span></a>
+<a href="nextcloud-web.html"><span data-l="de">Die Weboberfläche</span><span data-l="en">The web interface</span><span data-l="sv">Webbgränssnittet</span><span data-l="sw">Kiolesura cha wavuti</span></a>
+<a href="nextcloud-teilen.html"><span data-l="de">Teilen, Konflikte, Geräte</span><span data-l="en">Sharing, conflicts, devices</span><span data-l="sv">Dela, konflikter, enheter</span><span data-l="sw">Kushiriki, migongano, vifaa</span></a>
+</div>
+<div class="docs-group"><h4><span data-l="de">Für Modulautoren</span><span data-l="en">For module authors</span><span data-l="sv">För modulförfattare</span><span data-l="sw">Kwa waandishi wa moduli</span></h4>
+<a href="autoren.html"><span data-l="de">Eigene Module für Phos</span><span data-l="en">Your own modules for Phos</span><span data-l="sv">Egna moduler för Phos</span><span data-l="sw">Moduli zako mwenyewe kwa Phos</span></a>
+</div></details></nav><article class="doc"><div class="eyebrow">Phos Desktop</div><div class="note" data-l="sv"><p>Det här kapitlet finns ännu bara på tyska och engelska.</p></div><div class="note" data-l="sw"><p>Sura hii kwa sasa inapatikana kwa Kijerumani na Kiingereza tu.</p></div><h1><span data-l="de">Startseite, Lesepläne, Gebet, Synopse, Atlas</span><span data-l="en">Start page, reading plans, prayer, synopsis, atlas</span><span data-l="sv">Startsida, läsplaner, bön, synops, atlas</span><span data-l="sw">Ukurasa wa mwanzo, mipango ya kusoma, maombi, ulinganisho, atlasi</span></h1>
 
 <div data-l="de">
 <p class="lead">Werkzeuge, die den Text in Zusammenhänge stellen: Parallelen, Landkarten, handelnde Personen und das tägliche Lesen.</p>
 
-<h2>Bibellese (Startseite)</h2>
-<p><span class="ui">Bibellese</span> ist die Startansicht: links der Bibeltext, rechts Karten für den heutigen Leseplan, den Kommentar zur Stelle, passende Predigten und Medien. <span class="ui">Als gelesen markieren</span> hakt den Tag ab. Welche Karten erscheinen, hängt von der Wahl im Willkommensassistenten ab.</p>
+<h2>Startseite „Heute“</h2>
+<figure><img src="../assets/img/docs/desktop-today.webp" width="1440" height="900" alt="Startseite" loading="lazy"></figure>
+<p>Phos öffnet mit der <span class="ui">Startseite</span> (⌂ in der Seitenleiste). Sie zeigt auf einen Blick:</p>
+<ul>
+  <li><b>die heutige Bibellese</b> aus deinem Leseplan – Abschnitt lesen, abhaken, den Plan direkt auf der Karte wechseln;</li>
+  <li><b>den Vers des Tages</b> und <b>Impulse</b>: kurze Themenpläne über sieben Tage (etwa Hoffnung, Frieden, Vergebung), zu finden unter <span class="ui">Alle Pläne &amp; Themen</span>;</li>
+  <li><b>die heutige <span class="ui">Gebetszeit</span></b> mit einer kurzen Vorschau und <span class="ui">Jetzt beten ›</span>;</li>
+  <li><b>Heute beten für …</b> – die heute fälligen Gebetsanliegen;</li>
+  <li><span class="ui">Anstehende Termine</span> aus dem Planer und <span class="ui">Offene Projekte</span>.</li>
+</ul>
+<p><span class="ui">Startseite anpassen</span> blendet Bereiche ein und aus oder schaltet die Startseite ganz ab (dann beginnt Phos mit der Bibellese). Lesepläne, Fortschritt und die Auswahl der Bereiche gleichen sich über die Nextcloud mit Phos Mobile ab.</p>
+
+<h2>Bibellese</h2>
+<p><span class="ui">Bibellese</span>: links der Bibeltext, rechts Karten für den heutigen Leseplan, den Kommentar zur Stelle, passende Predigten und Medien. <span class="ui">Als gelesen markieren</span> hakt den Tag ab.</p>
 
 <h2>Leseplan / Tagesandacht</h2>
 <figure><img src="../assets/img/docs/desktop-readingplan.webp" width="1440" height="900" alt="Leseplan" loading="lazy"></figure>
 <p>Lesepläne sind eigene Module, etwa „Bibel in einem Jahr (M'Cheyne)“, „Das Johannesevangelium in 40 Tagen“ oder Andachtsreihen. Im Werkzeug wählst du einen Plan, siehst den heutigen Abschnitt und den Fortschritt. Weitere Pläne gibt es im <a href="../modules.html?kind=readingplan">Modulkatalog</a>.</p>
+
+<h2>Gebetszeit</h2>
+<figure><img src="../assets/img/docs/desktop-liturgy.webp" width="1440" height="900" alt="Gebetszeit" loading="lazy"></figure>
+<p><span class="ui">Gebetszeit</span> zeigt die Liturgie für jetzt – <span class="ui">Morgens</span>, <span class="ui">Mittags</span>, <span class="ui">Abends</span> oder <span class="ui">Nachts</span> – aus einem Liturgie-Buch. Ein solches Buch ist ein normales SWORD-Buch, gegliedert nach Datum, Kirchenjahr, Woche oder für jeden Tag; frei verfügbar ist z. B. „Lichtteilchen Liturgie“ (<span class="ui">Bücher</span> › <span class="ui">Deutsch</span> in der Modulverwaltung). Liturgien stehen in der Bibliothek in einem eigenen Ordner <span class="ui">Liturgie</span>.</p>
+<ul>
+  <li><span class="ui">Lesungen …</span> legt fest, woher die Lesungen kommen: <span class="ui">aus dem Liturgie-Buch</span>, aus einem <span class="ui">Leseplan</span>, aus der <span class="ui">Leseordnung (aus dem Planer)</span> oder aus einer <span class="ui">Eigenen Liste</span> (<span class="ui">Liste importieren …</span>).</li>
+  <li><span class="ui">Gebetszeiten (Uhrzeiten) …</span> stellt ein, ab wann morgens, mittags, abends und nachts gilt.</li>
+  <li><span class="ui">Zur Präsentation</span> hängt die Gebetszeit als Folien an die Präsentation an – etwa für eine Andacht im Gemeindehaus.</li>
+</ul>
+<figure><img src="../assets/img/docs/desktop-liturgy-slides.webp" width="1440" height="900" alt="Gebetszeit als Folien" loading="lazy"><figcaption>Die Nachtgebet-Liturgie als Folien in der Präsentation.</figcaption></figure>
+<p>Buch, Uhrzeiten und Lesungen gleichen sich mit Phos Mobile ab.</p>
+
+<h2>Gebetsanliegen</h2>
+<figure><img src="../assets/img/docs/desktop-prayer.webp" width="1440" height="900" alt="Gebetsanliegen" loading="lazy"></figure>
+<p><span class="ui">Gebetsanliegen</span> ist deine Gebetsliste. <span class="ui">+ Neu</span> legt ein Anliegen an: <span class="ui">Anliegen</span>, <span class="ui">Für wen</span>, <span class="ui">Worum es geht</span>, eine <span class="ui">Bibelstelle</span>, eine <span class="ui">Liste</span> und <span class="ui">Wie oft</span> (<span class="ui">täglich</span>, <span class="ui">wöchentlich</span> an bestimmten Tagen, <span class="ui">monatlich</span>, <span class="ui">einmalig</span> oder <span class="ui">bis erhört</span>).</p>
+<ul>
+  <li><span class="ui">✓ Heute gebetet</span> hakt ein Anliegen für heute ab; ist es erhört, hältst du unter <span class="ui">Wie Gott geantwortet hat</span> fest, was geschehen ist.</li>
+  <li><span class="ui">Im Kalender</span>: <span class="ui">nur in Phos</span>, <span class="ui">als Aufgabe</span> oder <span class="ui">als Termin</span> in deinem Nextcloud-Kalender.</li>
+  <li>Ein <span class="ui">Baustein</span> holt sich den nächsten passenden Termin aus dem Planer – mit Text, Thema und den eingeteilten Diensten –, etwa „Für den Gottesdienst beten“.</li>
+  <li><span class="ui">Liste teilen …</span> teilt eine ganze Liste mit anderen; <span class="ui">Exportieren …</span> erzeugt eine Tabelle (CSV, ODS, XLSX) oder ein PDF nach Tagen, nach Listen oder als Wochenübersicht, auf Wunsch mit Überschrift, Farbe und Logo der Gemeinde.</li>
+</ul>
 
 <h2>Bibel-Synopse</h2>
 <figure><img src="../assets/img/desktop-synopsis.webp" width="1440" height="900" alt="Bibel-Synopse" loading="lazy"></figure>
@@ -100,15 +147,48 @@
 <p><span class="ui">Studienblätter</span> sammeln Notizen und Bibelstellen zu einem Thema in einer eigenen, sortierbaren Liste, z. B. für einen Hauskreis-Abend. Grundlage sind deine Labels: jedes Label kann als Studienblatt geöffnet werden.</p>
 </div>
 
-<div data-l="en">
+<div data-l="en" data-fb="sv sw">
 <p class="lead">Tools that put the text into context: parallels, maps, the people involved and daily reading.</p>
 
-<h2>Bible Reading (start page)</h2>
-<p><span class="ui">Bible Reading</span> is the start view: the Bible text on the left, cards on the right for today's reading plan, the commentary for the passage, matching sermons and media. <span class="ui">Mark as read</span> ticks off the day. Which cards appear depends on your choice in the welcome wizard.</p>
+<h2>Start page “Today”</h2>
+<figure><img src="../assets/img/docs/desktop-today.webp" width="1440" height="900" alt="Start page" loading="lazy"></figure>
+<p>Phos opens on the <span class="ui">Home</span> page (⌂ in the sidebar). At a glance it shows:</p>
+<ul>
+  <li><b>today's Bible reading</b> from your reading plan – read the portion, tick it off, switch the plan right on the card;</li>
+  <li><b>the verse of the day</b> and <b>impulses</b>: short seven-day topic plans (such as hope, peace, forgiveness), found under <span class="ui">All plans &amp; themes</span>;</li>
+  <li><b>today's <span class="ui">Prayer time</span></b> with a short preview and <span class="ui">Pray now ›</span>;</li>
+  <li><b>Praying today for …</b> – the prayer requests due today;</li>
+  <li><span class="ui">Upcoming events</span> from the planner and <span class="ui">Open projects</span>.</li>
+</ul>
+<p><span class="ui">Customize start page</span> shows or hides sections or turns the start page off altogether (Phos then opens on Bible Reading). Reading plans, progress and the chosen sections sync with Phos Mobile through the Nextcloud.</p>
+
+<h2>Bible Reading</h2>
+<p><span class="ui">Bible Reading</span>: the Bible text on the left, cards on the right for today's reading plan, the commentary for the passage, matching sermons and media. <span class="ui">Mark as read</span> ticks off the day.</p>
 
 <h2>Reading plan / daily devotion</h2>
 <figure><img src="../assets/img/docs/desktop-readingplan.webp" width="1440" height="900" alt="Reading plan" loading="lazy"></figure>
 <p>Reading plans are modules of their own, such as “Bible in a year (M'Cheyne)”, “John in 40 days” or devotional series. In the tool you pick a plan and see today's portion and your progress. More plans are in the <a href="../modules.html?kind=readingplan">module catalogue</a>.</p>
+
+<h2>Prayer time</h2>
+<figure><img src="../assets/img/docs/desktop-liturgy.webp" width="1440" height="900" alt="Prayer time" loading="lazy"></figure>
+<p><span class="ui">Prayer time</span> shows the liturgy for now – <span class="ui">Morning</span>, <span class="ui">Midday</span>, <span class="ui">Evening</span> or <span class="ui">Night</span> – from a liturgy book. Such a book is an ordinary SWORD book, arranged by date, church year, week or for every day; a free one is “Lichtteilchen Liturgie” (<span class="ui">Books</span> › <span class="ui">German</span> in the module manager). In the library, liturgies have a folder of their own, <span class="ui">Liturgy</span>.</p>
+<ul>
+  <li><span class="ui">Readings …</span> sets where the readings come from: <span class="ui">from the liturgy book</span>, a <span class="ui">Reading plan</span>, the <span class="ui">Lectionary (from the planner)</span> or an <span class="ui">Own list</span> (<span class="ui">Import a list …</span>).</li>
+  <li><span class="ui">Prayer times (hours) …</span> sets when morning, midday, evening and night begin.</li>
+  <li><span class="ui">To presentation</span> appends the prayer time to the presentation as slides – for a devotion in the parish hall, say.</li>
+</ul>
+<figure><img src="../assets/img/docs/desktop-liturgy-slides.webp" width="1440" height="900" alt="Prayer time as slides" loading="lazy"><figcaption>The night prayer liturgy as slides in the presentation.</figcaption></figure>
+<p>Book, hours and readings sync with Phos Mobile.</p>
+
+<h2>Prayer requests</h2>
+<figure><img src="../assets/img/docs/desktop-prayer.webp" width="1440" height="900" alt="Prayer requests" loading="lazy"></figure>
+<p><span class="ui">Prayer requests</span> is your prayer list. <span class="ui">+ New</span> adds a request: <span class="ui">Request</span>, <span class="ui">For whom</span>, <span class="ui">What it is about</span>, a <span class="ui">Bible passage</span>, a <span class="ui">List</span> and <span class="ui">How often</span> (<span class="ui">daily</span>, <span class="ui">weekly</span> on certain days, <span class="ui">monthly</span>, <span class="ui">once</span> or <span class="ui">until answered</span>).</p>
+<ul>
+  <li><span class="ui">✓ Prayed today</span> ticks a request off for today; once it is answered, note under <span class="ui">How God answered</span> what happened.</li>
+  <li><span class="ui">In the calendar</span>: <span class="ui">only in Phos</span>, <span class="ui">as a task</span> or <span class="ui">as an event</span> in your Nextcloud calendar.</li>
+  <li>A <span class="ui">Building block</span> takes the next matching date from the planner – with text, topic and the people on duty –, such as “Pray for the service”.</li>
+  <li><span class="ui">Share list …</span> shares a whole list with others; <span class="ui">Export …</span> creates a table (CSV, ODS, XLSX) or a PDF by day, by list or as a week at a glance, optionally with your church's heading, colour and logo.</li>
+</ul>
 
 <h2>Gospel Synopsis</h2>
 <figure><img src="../assets/img/desktop-synopsis.webp" width="1440" height="900" alt="Gospel Synopsis" loading="lazy"></figure>
@@ -130,7 +210,7 @@
 <h2>Study sheets</h2>
 <p><span class="ui">Study sheets</span> collect notes and passages on one theme in their own sortable list, for example for a home group evening. They are based on your labels: every label can be opened as a study sheet.</p>
 </div>
-<div class="pager"><a class="prev" href="desktop-grundtext.html"><small><span data-l="de">Zurück</span><span data-l="en">Previous</span></small><span data-l="de">Grundtext &amp; Wortstudie</span><span data-l="en">Original languages &amp; word study</span></a><a class="next" href="desktop-arbeiten.html"><small><span data-l="de">Weiter</span><span data-l="en">Next</span></small><span data-l="de">Exegese, Projekte, Predigt, Präsentation</span><span data-l="en">Exegesis, projects, sermons, slides</span></a></div></article></div></main>
+<div class="pager"><a class="prev" href="desktop-grundtext.html"><small><span data-l="de">Zurück</span><span data-l="en">Previous</span><span data-l="sv">Föregående</span><span data-l="sw">Iliyotangulia</span></small><span data-l="de">Grundtext &amp; Wortstudie</span><span data-l="en">Original languages &amp; word study</span><span data-l="sv">Grundspråk &amp; ordstudie</span><span data-l="sw">Lugha asilia &amp; uchunguzi wa neno</span></a><a class="next" href="desktop-arbeiten.html"><small><span data-l="de">Weiter</span><span data-l="en">Next</span><span data-l="sv">Nästa</span><span data-l="sw">Inayofuata</span></small><span data-l="de">Exegese, Projekte, Predigt, Präsentation</span><span data-l="en">Exegesis, projects, sermons, slides</span><span data-l="sv">Exeges, projekt, predikningar, bilder</span><span data-l="sw">Ufafanuzi, miradi, mahubiri, slaidi</span></a></div></article></div></main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="cols">
@@ -138,11 +218,11 @@
         <a class="brand" href="../index.html"><span class="logo"><img src="../assets/img/phos-icon.png" width="38" height="38" alt=""></span><span>Phos <span class="greek">φῶς</span></span></a>
         <p style="margin-top:12px">
           <span data-l="de">Freie Bibelstudien-Software und deutsche SWORD-Module aus gemeinfreien und frei lizenzierten Quellen.</span>
-          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span>
+          <span data-l="en">Free Bible study software and German SWORD modules from public-domain and freely licensed sources.</span><span data-l="sv">Fri programvara för bibelstudier och tyska SWORD-moduler från källor i allmän egendom eller med fri licens.</span><span data-l="sw">Programu huru ya kujifunza Biblia na moduli za SWORD za Kijerumani kutoka vyanzo huru kwa umma au vyenye leseni huru.</span>
         </p>
         <p class="small">
-          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span>
-          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span>
+          <span data-l="de">Die Module werden freundlicherweise von</span><span data-l="en">The modules are kindly hosted by</span><span data-l="sv">Modulerna har vänligen fått sin plats hos</span><span data-l="sw">Moduli zinahifadhiwa kwa hisani na</span>
+          <a href="https://luki.org/" rel="noopener">LUKI e.V.</a><span data-l="de"> gehostet. Vielen Dank!</span><span data-l="en"> Thank you!</span><span data-l="sv">Tack!</span><span data-l="sw">Asante!</span>
         </p>
       </div>
       <div>
@@ -151,26 +231,26 @@
           <li><a href="../phos.html#desktop">Phos Desktop</a></li>
           <li><a href="../phos.html#mobile">Phos Mobile</a></li>
           <li><a href="../phos.html#nextcloud">Phos Nextcloud</a></li>
-          <li><a href="../features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span></a></li>
-          <li><a href="../docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span></a></li>
-          <li><a href="../sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span></a></li>
+          <li><a href="../features.html"><span data-l="de">Funktionen</span><span data-l="en">Features</span><span data-l="sv">Funktioner</span><span data-l="sw">Vipengele</span></a></li>
+          <li><a href="../docs/index.html"><span data-l="de">Handbuch</span><span data-l="en">Guide</span><span data-l="sv">Handbok</span><span data-l="sw">Mwongozo</span></a></li>
+          <li><a href="../sources.html"><span data-l="de">Quellen &amp; Lizenzen</span><span data-l="en">Sources &amp; licences</span><span data-l="sv">Källor &amp; licenser</span><span data-l="sw">Vyanzo &amp; leseni</span></a></li>
           <li><a href="https://codeberg.org/jens-s/Phos" rel="noopener">Codeberg</a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Module</span><span data-l="en">Modules</span></h4>
+        <h4><span data-l="de">Module</span><span data-l="en">Modules</span><span data-l="sv">Moduler</span><span data-l="sw">Moduli</span></h4>
         <ul>
-          <li><a href="../modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span></a></li>
-          <li><a href="../modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span></a></li>
-          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span></a></li>
+          <li><a href="../modules.html"><span data-l="de">Katalog</span><span data-l="en">Catalogue</span><span data-l="sv">Katalog</span><span data-l="sw">Katalogi</span></a></li>
+          <li><a href="../modules.html#install"><span data-l="de">Installation</span><span data-l="en">Installation</span><span data-l="sv">Installation</span><span data-l="sw">Usakinishaji</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules" rel="noopener"><span data-l="de">Quelltexte</span><span data-l="en">Sources</span><span data-l="sv">Källor</span><span data-l="sw">Vyanzo</span></a></li>
+          <li><a href="https://github.com/GermanSwordModules/GermanSwordModules/issues" rel="noopener"><span data-l="de">Fehler melden</span><span data-l="en">Report an error</span><span data-l="sv">Rapportera ett fel</span><span data-l="sw">Ripoti kosa</span></a></li>
         </ul>
       </div>
       <div>
-        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span></h4>
+        <h4><span data-l="de">Weiteres</span><span data-l="en">More</span><span data-l="sv">Mer</span><span data-l="sw">Zaidi</span></h4>
         <ul>
-          <li><a href="../contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span></a></li>
-          <li><a href="../contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span></a></li>
+          <li><a href="../contribute.html"><span data-l="de">Mitmachen</span><span data-l="en">Contribute</span><span data-l="sv">Delta</span><span data-l="sw">Changia</span></a></li>
+          <li><a href="../contribute.html#sources"><span data-l="de">Quellen &amp; Dank</span><span data-l="en">Sources &amp; thanks</span><span data-l="sv">Källor &amp; tack</span><span data-l="sw">Vyanzo &amp; shukrani</span></a></li>
           <li><a href="https://crosswire.org/sword/" rel="noopener">The SWORD Project</a></li>
           <li><a href="https://wiki.crosswire.org/Main_Page" rel="noopener">CrossWire Wiki</a></li>
         </ul>
@@ -178,7 +258,7 @@
     </div>
     <div class="copyright">
       <span data-l="de">Phos ist freie Software (AGPLv3 / GPLv2). Die Lizenz jedes Moduls steht im Katalog.</span>
-      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span>
+      <span data-l="en">Phos is free software (AGPLv3 / GPLv2). Each module's licence is listed in the catalogue.</span><span data-l="sv">Phos är fri programvara (AGPLv3 / GPLv2). Varje moduls licens anges i katalogen.</span><span data-l="sw">Phos ni programu huru (AGPLv3 / GPLv2). Leseni ya kila moduli imeorodheshwa katika katalogi.</span>
     </div>
   </div>
 </footer>
